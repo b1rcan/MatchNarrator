@@ -22,7 +22,6 @@ possession.csv
 teams*.csv
 events*.csv
 meta.json
-olaylar_zengin.json
 
 # push oncesi eklenenler: sanal ortamlar, ek video/model formatlari, gizli bilgi
 tts_venv/
@@ -45,3 +44,11 @@ assets/output_videos/*.mp4
 assets/temp/*
 venv/
 env/
+
+# --- TTS / piper: ortamlar, modeller, ses ciktilari (metin/cizelge JSON'lari izlenir) ---
+piper_venv/
+piper_modelleri/
+piper_ornekler/
+tts_cikti_*/
+*.wav
+*.log

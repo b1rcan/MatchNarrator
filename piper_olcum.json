@@ -1,0 +1,129 @@
+{
+ "model": "piper-tts 1.8.0, tr_TR-dfki-medium (onnxruntime CPU, use_cuda=False)",
+ "dil": "tr",
+ "yukleme_sn": 0.44,
+ "ram_once_mib": 50.9,
+ "ram_model_yuklu_mib": 138.0,
+ "ram_tepe_mib": 263.4,
+ "vram_once_mib": 0,
+ "vram_model_yuklu_mib": 0,
+ "vram_tepe_nvsmi_mib": 0,
+ "ilk_cumle_sn": 0.114,
+ "ort_uretim_sn": 0.554,
+ "ort_uretim_sn_ilk_haric": 0.603,
+ "ort_rtf": 0.145,
+ "ort_ses_suresi_sn": 3.77,
+ "not_": "Ses kalitesi DINLENMEDI.",
+ "cumleler": [
+  {
+   "id": "v01",
+   "metin": "Barcelona art arda 2 pas yapmış gibi görünüyor.",
+   "uretim_sn": 0.114,
+   "ses_suresi_sn": 3.52,
+   "rtf": 0.033,
+   "dosya": "01.wav",
+   "sr": 22050,
+   "vram_nvsmi_mib": 0,
+   "ram_mib": 216.7
+  },
+  {
+   "id": "v02",
+   "metin": "Barcelona topu arkadaşına aktarmış gibi görünüyor.",
+   "uretim_sn": 0.11,
+   "ses_suresi_sn": 3.38,
+   "rtf": 0.033,
+   "dosya": "02.wav",
+   "sr": 22050,
+   "vram_nvsmi_mib": 0,
+   "ram_mib": 216.7
+  },
+  {
+   "id": "v03",
+   "metin": "Top Espanyol oyuncusuna geçmiş gibi duruyor.",
+   "uretim_sn": 0.083,
+   "ses_suresi_sn": 2.88,
+   "rtf": 0.029,
+   "dosya": "03.wav",
+   "sr": 22050,
+   "vram_nvsmi_mib": 0,
+   "ram_mib": 221.4
+  },
+  {
+   "id": "v04",
+   "metin": "Barcelona orta alanda, kanat tarafında topu kazanmış gibi görünüyor.",
+   "uretim_sn": 0.133,
+   "ses_suresi_sn": 4.46,
+   "rtf": 0.03,
+   "dosya": "04.wav",
+   "sr": 22050,
+   "vram_nvsmi_mib": 0,
+   "ram_mib": 238.7
+  },
+  {
+   "id": "v05",
+   "metin": "Barcelona oyunu sahanın uç bölgelerinden birinde sürdürüyor gibi görünüyor.",
+   "uretim_sn": 0.621,
+   "ses_suresi_sn": 4.66,
+   "rtf": 0.133,
+   "dosya": "05.wav",
+   "sr": 22050,
+   "vram_nvsmi_mib": 0,
+   "ram_mib": 240.4
+  },
+  {
+   "id": "v06",
+   "metin": "Barcelona topu 2 pasla dolaştırıyor gibi görünüyor.",
+   "uretim_sn": 0.75,
+   "ses_suresi_sn": 3.49,
+   "rtf": 0.215,
+   "dosya": "06.wav",
+   "sr": 22050,
+   "vram_nvsmi_mib": 0,
+   "ram_mib": 240.4
+  },
+  {
+   "id": "v07",
+   "metin": "Kısa sürede 2 pas görüldü, top Barcelona oyuncularında gibi.",
+   "uretim_sn": 0.925,
+   "ses_suresi_sn": 4.08,
+   "rtf": 0.227,
+   "dosya": "07.wav",
+   "sr": 22050,
+   "vram_nvsmi_mib": 0,
+   "ram_mib": 240.8
+  },
+  {
+   "id": "v08",
+   "metin": "Barcelona orta alanda, kanat tarafında 2 pas yapmış gibi duruyor.",
+   "uretim_sn": 1.074,
+   "ses_suresi_sn": 4.35,
+   "rtf": 0.247,
+   "dosya": "08.wav",
+   "sr": 22050,
+   "vram_nvsmi_mib": 0,
+   "ram_mib": 246.9
+  },
+  {
+   "id": "v09",
+   "metin": "Barcelona art arda 3 pas yapmış gibi görünüyor.",
+   "uretim_sn": 0.839,
+   "ses_suresi_sn": 3.4,
+   "rtf": 0.247,
+   "dosya": "09.wav",
+   "sr": 22050,
+   "vram_nvsmi_mib": 0,
+   "ram_mib": 263.2
+  },
+  {
+   "id": "v11",
+   "metin": "Pasla top Barcelona oyuncusunun ayağına gitmiş gibi.",
+   "uretim_sn": 0.889,
+   "ses_suresi_sn": 3.45,
+   "rtf": 0.258,
+   "dosya": "10.wav",
+   "sr": 22050,
+   "vram_nvsmi_mib": 0,
+   "ram_mib": 263.4
+  }
+ ]
+}

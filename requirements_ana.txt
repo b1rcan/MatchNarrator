@@ -1,0 +1,13 @@
+# Ana ortam (.venv): Python 3.12.10
+# Yalnizca projedeki *.py dosyalarinin dogrudan import ettigi ucuncu parti paketler.
+# torch CUDA 12.8 wheel: pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128   (yerel surum: 2.11.0+cu128)
+opencv-python==5.0.0.93
+numpy==2.5.2
+pandas==3.0.6
+supervision==0.30.9
+ultralytics==8.4.175
+torch==2.11.0
+transformers==5.19.0
+scikit-learn==1.9.1
+umap-learn==0.5.12
+langdetect==1.0.9

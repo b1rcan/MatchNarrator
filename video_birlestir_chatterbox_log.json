@@ -1,0 +1,75 @@
+{
+ "girdi": "anlatim_zaman_cizelgesi_chatterbox.json",
+ "video": "barca_tactical.mp4",
+ "bas": 60.0,
+ "bit": 180.0,
+ "orijinal_ses_var": true,
+ "orijinal_ses_carpani": 0.25,
+ "toplam_cumle": 18,
+ "kabul": 16,
+ "atilan": 2,
+ "aralik_disi": 0,
+ "atilan_ayrinti": [
+  {
+   "id": "v08",
+   "t_sn": 113.32,
+   "sebep": "cakisma: v07 sesi 113.92 sn'ye kadar suruyor"
+  },
+  {
+   "id": "v14",
+   "t_sn": 151.8,
+   "sebep": "cakisma: v13 sesi 153.16 sn'ye kadar suruyor"
+  }
+ ],
+ "bit_asan": [
+  {
+   "id": "v18",
+   "t_sn": 178.8,
+   "bitis": 183.12,
+   "kesilen_sn": 3.12
+  }
+ ],
+ "kabul_ids": [
+  "v01",
+  "v02",
+  "v03",
+  "v04",
+  "v05",
+  "v06",
+  "v07",
+  "v09",
+  "v10",
+  "v11",
+  "v12",
+  "v13",
+  "v15",
+  "v16",
+  "v17",
+  "v18"
+ ],
+ "ses_baslangic_olay_farki_sn": [
+  0.8,
+  2.32,
+  0.8,
+  0.8,
+  0.8,
+  0.8,
+  0.8,
+  0.8,
+  1.28,
+  0.8,
+  0.8,
+  0.8,
+  0.8,
+  0.8
+ ],
+ "video_kodlayici": "libx264",
+ "ffmpeg_sn": 6.8,
+ "cikti": "demo_chatterbox_1_00_3_00.mp4",
+ "cikti_mb": 16.95,
+ "cikti_sure_sn": 120.0,
+ "cikti_akislar": [
+  "video:h264",
+  "audio:aac"
+ ]
+}
