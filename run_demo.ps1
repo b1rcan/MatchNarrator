@@ -1,6 +1,9 @@
-# run_demo.ps1 - Uctan uca demo: olaylar -> anlatim cizelgesi -> TTS -> video
+# run_demo.ps1 - Uctan uca demo: olaylar -> anlatim cizelgesi -> TTS -> (hizalama) -> video
 # Ornek: powershell -ExecutionPolicy Bypass -File .\run_demo.ps1 -Backend piper -Bas 60 -Bit 180
-#        powershell -ExecutionPolicy Bypass -File .\run_demo.ps1 -Backend chatterbox -Mod korumali -Model gemma3:4b
+#        powershell -ExecutionPolicy Bypass -File .\run_demo.ps1 -Backend piper -Etiket v2 -Cikti demo_piper_1_00_3_00_v2.mp4
+#        powershell -ExecutionPolicy Bypass -File .\run_demo.ps1 -Backend piper -Etiket hizali -Hizalama anahtar -Pay 0.2
+# -Etiket verilirse TUM ara ciktilar ayri adla yazilir (anlatim_zaman_cizelgesi_<etiket>.json, tts_cikti_<backend>_<etiket>/, ...);
+# verilmezse eski adlar kullanilir (OLCUM_16 ciktilarinin USTUNE yazar).
 param(
     [ValidateSet("chatterbox", "piper")][string]$Backend = "piper",
     [double]$Bas = 60,
@@ -8,6 +11,12 @@ param(
     [ValidateSet("sablon", "korumali")][string]$Mod = "sablon",
     [string]$Model = "gemma3:4b",
     [double]$Gecikme = 0.8,
+    [string]$Etiket = "",
+    [string]$Cikti = "",
+    [double]$Tolerans = 0.3,
+    [double]$Kuyruk = 3,
+    [ValidateSet("baslangic", "anahtar")][string]$Hizalama = "baslangic",
+    [double]$Pay = 0.0,
     [switch]$Nvenc
 )
 $ErrorActionPreference = "Stop"
@@ -17,27 +26,45 @@ $env:PYTHONIOENCODING = "utf-8"
 $inv = [System.Globalization.CultureInfo]::InvariantCulture
 
 function Format-Zaman([double]$s) { "{0}_{1:00}" -f [math]::Floor($s / 60), [math]::Floor($s % 60) }
-$Etiket = "$(Format-Zaman $Bas)_$(Format-Zaman $Bit)"
-$Cizelge = "anlatim_zaman_cizelgesi.json"
-$CizelgeTts = "anlatim_zaman_cizelgesi_$Backend.json"
-$Video = "demo_${Backend}_$Etiket.mp4"
+$Aralik = "$(Format-Zaman $Bas)_$(Format-Zaman $Bit)"
+$Sonek = ""
+if ($Etiket) { $Sonek = "_$Etiket" }
+$Cizelge = "anlatim_zaman_cizelgesi$Sonek.json"
+$CizelgeTts = "anlatim_zaman_cizelgesi_$Backend$Sonek.json"
+$CizelgeHizali = "anlatim_zaman_cizelgesi_$Backend${Sonek}_hizali.json"
+$Video = "demo_${Backend}_$Aralik$Sonek.mp4"
+if ($Cikti) { $Video = $Cikti }
 $BasS = $Bas.ToString($inv); $BitS = $Bit.ToString($inv); $GecS = $Gecikme.ToString($inv)
+$TolS = $Tolerans.ToString($inv); $KuyS = $Kuyruk.ToString($inv); $PayS = $Pay.ToString($inv)
+$Adim = 3
+if ($Hizalama -eq "anahtar") { $Adim = 4 }
 
 Push-Location $Proje
 try {
     $t0 = Get-Date
-    Write-Host "[1/3] spiker_akis.py ($Mod, $BasS-$BitS sn)"
+    Write-Host "[1/$Adim] spiker_akis.py ($Mod, $BasS-$BitS sn) -> $Cizelge"
     & $Py spiker_akis.py --bas $BasS --bit $BitS --mod $Mod --model $Model --gecikme $GecS --cikti $Cizelge
     if ($LASTEXITCODE -ne 0) { throw "spiker_akis.py basarisiz ($LASTEXITCODE)" }
 
-    Write-Host "[2/3] tts_uret.py ($Backend)"
-    & $Py tts_uret.py --backend $Backend --girdi $Cizelge
+    Write-Host "[2/$Adim] tts_uret.py ($Backend) -> $CizelgeTts"
+    $ttsEk = @()
+    if ($Etiket) { $ttsEk += @("--etiket", $Etiket) }
+    & $Py tts_uret.py --backend $Backend --girdi $Cizelge @ttsEk
     if ($LASTEXITCODE -ne 0) { throw "tts_uret.py basarisiz ($LASTEXITCODE)" }
 
-    Write-Host "[3/3] video_birlestir.py -> $Video"
+    $BirlestirGirdi = $CizelgeTts
+    if ($Hizalama -eq "anahtar") {
+        if (-not (Test-Path (Join-Path $Proje "hizala.py"))) { throw "hizala.py bulunamadi: -Hizalama anahtar icin gerekli" }
+        Write-Host "[3/$Adim] hizala.py (anahtar, pay $PayS sn) -> $CizelgeHizali"
+        & $Py hizala.py --girdi $CizelgeTts --cikti $CizelgeHizali --hizalama anahtar --pay $PayS
+        if ($LASTEXITCODE -ne 0) { throw "hizala.py basarisiz ($LASTEXITCODE)" }
+        $BirlestirGirdi = $CizelgeHizali
+    }
+
+    Write-Host "[$Adim/$Adim] video_birlestir.py -> $Video (tolerans $TolS sn, kuyruk $KuyS sn)"
     $ek = @()
     if ($Nvenc) { $ek += "--nvenc" }
-    & $Py video_birlestir.py --girdi $CizelgeTts --video barca_tactical.mp4 --bas $BasS --bit $BitS --cikti $Video --etiket $Backend @ek
+    & $Py video_birlestir.py --girdi $BirlestirGirdi --video barca_tactical.mp4 --bas $BasS --bit $BitS --cikti $Video --etiket "$Backend$Sonek" --tolerans $TolS --kuyruk $KuyS @ek
     if ($LASTEXITCODE -ne 0) { throw "video_birlestir.py basarisiz ($LASTEXITCODE)" }
 
     Write-Host ("BITTI: {0} ({1:N1} sn)" -f $Video, ((Get-Date) - $t0).TotalSeconds)

@@ -87,13 +87,15 @@ def main():
 
         t = time.time()
         L.sor(a.model, [{"role": "user", "content": "Merhaba"}], 0.3)     # yukleme
-        llm_meta = {"model": a.model, "yukleme_sn": round(time.time() - t, 2), "cumle_sn": [], "geri_donus": 0}
+        llm_meta = {"model": a.model, "yukleme_sn": round(time.time() - t, 2), "cumle_sn": [], "geri_donus": 0, "deneme_sayisi": [], "yeniden_deneme_toplam": 0}
         try:
             for it, s in zip(items, sablonlar):
                 t = time.time()
                 m, geri, n = korumali(s, it["olgu"])
                 llm_meta["cumle_sn"].append(round(time.time() - t, 2))
                 llm_meta["geri_donus"] += geri
+                llm_meta["deneme_sayisi"].append(n)
+                llm_meta["yeniden_deneme_toplam"] += n - 1
                 metinler.append(m)
                 kaynaklar.append("sablon_geri_donus" if geri else f"llm_{a.model}")
         finally:

@@ -11,3 +11,6 @@ transformers==5.19.0
 scikit-learn==1.9.1
 umap-learn==0.5.12
 langdetect==1.0.9
+# Arayuz (arayuz/app.py) ve telaffuz testi
+streamlit==1.67.0
+num2words==0.5.14

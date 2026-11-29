@@ -1,0 +1,1493 @@
+{
+ "ozet": {
+  "bas": 60.0,
+  "bit": 180.0,
+  "model": "gemma3:4b",
+  "tts": "piper tr_TR-dfki-medium (CPU, piper_venv)",
+  "hiz": 1.0,
+  "gecikme": 0.8,
+  "varsayim": "olay tespiti gecikmesi dahil degil; olay kendi zamaninda biliniyor",
+  "llm_yukleme_sn": 9.01,
+  "isinma_sn": 2.6,
+  "piper_yukleme_sn": 0.431,
+  "vram_model_yuklu_mib": 3697,
+  "vram_tepe_mib": 3705,
+  "vram_ort_mib": 3704,
+  "gpu_kullanim_tepe": 100,
+  "cumle": 18,
+  "geri_donus": 1,
+  "yeniden_deneme": 2,
+  "llm_sn": {
+   "n": 18,
+   "ort": 3.141,
+   "medyan": 2.824,
+   "min": 2.712,
+   "maks": 8.072
+  },
+  "tts_sn": {
+   "n": 18,
+   "ort": 0.453,
+   "medyan": 0.447,
+   "min": 0.35,
+   "maks": 0.632
+  },
+  "kuyruk_bekleme_sn": {
+   "n": 18,
+   "ort": 0.0,
+   "medyan": -0.0,
+   "min": -0.0,
+   "maks": 0.001
+  },
+  "llm_bekleme_sn": {
+   "n": 18,
+   "ort": 0.044,
+   "medyan": 0.001,
+   "min": 0.0,
+   "maks": 0.78
+  },
+  "isleme_sn": {
+   "n": 18,
+   "ort": 3.594,
+   "medyan": 3.265,
+   "min": 3.151,
+   "maks": 8.467
+  },
+  "gecikme_olay_ses_sn": {
+   "n": 15,
+   "ort": 3.87,
+   "medyan": 3.374,
+   "min": 3.152,
+   "maks": 8.469
+  },
+  "plandan_sapma_sn": {
+   "n": 18,
+   "ort": 2.864,
+   "medyan": 2.558,
+   "min": 2.352,
+   "maks": 7.669
+  },
+  "plan_sonrasi_hazir": 18
+ },
+ "cumleler": [
+  {
+   "id": "v01",
+   "tur": "olay_grup",
+   "olay_t": 66.68,
+   "t_plan": 67.48,
+   "bilgi_hazir_t": 66.68,
+   "metin": "Barcelona arka arkaya 2 pasla oyunu geliştirmiş gibi görünüyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 3.259,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.55,
+   "tts_isci_uretim_sn": 0.535,
+   "sure_sn": 4.296,
+   "ses_hazir_video_t": 70.49,
+   "isleme_sn": 3.809,
+   "ses_baslangic_t": 70.49,
+   "gecikme_olay_ses_sn": 3.81,
+   "plandan_sapma_sn": 3.01,
+   "llm_bekleme_sn": 0.001
+  },
+  {
+   "id": "v02",
+   "tur": "olay",
+   "olay_t": 69.16,
+   "t_plan": 71.48,
+   "bilgi_hazir_t": 69.16,
+   "metin": "Barcelona topu oyuncusuna pasla aktarmış gibi görünüyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.774,
+   "kuyruk_bekleme_sn": 0.001,
+   "tts_sn": 0.387,
+   "tts_isci_uretim_sn": 0.377,
+   "sure_sn": 3.634,
+   "ses_hazir_video_t": 73.102,
+   "isleme_sn": 3.162,
+   "ses_baslangic_t": 74.786,
+   "gecikme_olay_ses_sn": 5.626,
+   "plandan_sapma_sn": 3.306,
+   "llm_bekleme_sn": 0.78
+  },
+  {
+   "id": "v03",
+   "tur": "olay",
+   "olay_t": 76.28,
+   "t_plan": 77.08,
+   "bilgi_hazir_t": 76.28,
+   "metin": "Top Espanyol oyuncusuna geçmiş gibi duruyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.801,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.35,
+   "tts_isci_uretim_sn": 0.338,
+   "sure_sn": 2.763,
+   "ses_hazir_video_t": 79.432,
+   "isleme_sn": 3.151,
+   "ses_baslangic_t": 79.432,
+   "gecikme_olay_ses_sn": 3.152,
+   "plandan_sapma_sn": 2.352,
+   "llm_bekleme_sn": 0.001
+  },
+  {
+   "id": "v04",
+   "tur": "olay",
+   "olay_t": 81.0,
+   "t_plan": 81.8,
+   "bilgi_hazir_t": 81.0,
+   "metin": "Barcelona orta alanda, kanat tarafında topu elde etmiş gibi görünüyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.738,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.455,
+   "tts_isci_uretim_sn": 0.446,
+   "sure_sn": 4.435,
+   "ses_hazir_video_t": 84.194,
+   "isleme_sn": 3.193,
+   "ses_baslangic_t": 84.194,
+   "gecikme_olay_ses_sn": 3.194,
+   "plandan_sapma_sn": 2.394,
+   "llm_bekleme_sn": 0.001
+  },
+  {
+   "id": "v05",
+   "tur": "olay",
+   "olay_t": 90.36,
+   "t_plan": 91.16,
+   "bilgi_hazir_t": 90.36,
+   "metin": "Barcelona oyunu sahanın uç bölgelerinden birinde sürdürüyor gibi görünüyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.818,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.632,
+   "tts_isci_uretim_sn": 0.625,
+   "sure_sn": 4.748,
+   "ses_hazir_video_t": 93.811,
+   "isleme_sn": 3.45,
+   "ses_baslangic_t": 93.811,
+   "gecikme_olay_ses_sn": 3.451,
+   "plandan_sapma_sn": 2.651,
+   "llm_bekleme_sn": 0.001
+  },
+  {
+   "id": "v06",
+   "tur": "olay_grup",
+   "olay_t": 102.2,
+   "t_plan": 103.0,
+   "bilgi_hazir_t": 102.2,
+   "metin": "Barcelona topu 2 pasla dolaştırarak oyunu geliştiriyor gibi görünüyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.974,
+   "kuyruk_bekleme_sn": 0.0,
+   "tts_sn": 0.448,
+   "tts_isci_uretim_sn": 0.44,
+   "sure_sn": 4.574,
+   "ses_hazir_video_t": 105.623,
+   "isleme_sn": 3.422,
+   "ses_baslangic_t": 105.623,
+   "gecikme_olay_ses_sn": 3.423,
+   "plandan_sapma_sn": 2.623,
+   "llm_bekleme_sn": 0.001
+  },
+  {
+   "id": "v07",
+   "tur": "olay_grup",
+   "olay_t": 107.68,
+   "t_plan": 108.48,
+   "bilgi_hazir_t": 107.68,
+   "metin": "Kısa sürede 2 pas görüldü, top Barcelona oyuncularında gibiydi.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.891,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.483,
+   "tts_isci_uretim_sn": 0.475,
+   "sure_sn": 4.284,
+   "ses_hazir_video_t": 111.054,
+   "isleme_sn": 3.374,
+   "ses_baslangic_t": 111.054,
+   "gecikme_olay_ses_sn": 3.374,
+   "plandan_sapma_sn": 2.574,
+   "llm_bekleme_sn": 0.001
+  },
+  {
+   "id": "v08",
+   "tur": "olay_grup",
+   "olay_t": 112.52,
+   "t_plan": 113.32,
+   "bilgi_hazir_t": 112.52,
+   "metin": "Barcelona orta alanda, kanat tarafında 2 pas yapmış gibi duruyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.784,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.457,
+   "tts_isci_uretim_sn": 0.448,
+   "sure_sn": 4.4,
+   "ses_hazir_video_t": 115.76,
+   "isleme_sn": 3.241,
+   "ses_baslangic_t": 115.76,
+   "gecikme_olay_ses_sn": 3.24,
+   "plandan_sapma_sn": 2.44,
+   "llm_bekleme_sn": 0.0
+  },
+  {
+   "id": "v09",
+   "tur": "olay_grup",
+   "olay_t": 121.96,
+   "t_plan": 122.76,
+   "bilgi_hazir_t": 121.96,
+   "metin": "Barcelona arka arkaya 3 pasla oyunu geliştirmiş gibi görünüyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.769,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.425,
+   "tts_isci_uretim_sn": 0.414,
+   "sure_sn": 4.249,
+   "ses_hazir_video_t": 125.154,
+   "isleme_sn": 3.194,
+   "ses_baslangic_t": 125.154,
+   "gecikme_olay_ses_sn": 3.194,
+   "plandan_sapma_sn": 2.394,
+   "llm_bekleme_sn": 0.0
+  },
+  {
+   "id": "v10",
+   "tur": "olay_grup",
+   "olay_t": 125.48,
+   "t_plan": 126.76,
+   "bilgi_hazir_t": 125.48,
+   "metin": "Barcelona topu 2 pasla dolaştırarak oyunu geliştiriyor gibi görünüyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.888,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.445,
+   "tts_isci_uretim_sn": 0.432,
+   "sure_sn": 4.54,
+   "ses_hazir_video_t": 128.813,
+   "isleme_sn": 3.333,
+   "ses_baslangic_t": 129.403,
+   "gecikme_olay_ses_sn": 3.923,
+   "plandan_sapma_sn": 2.643,
+   "llm_bekleme_sn": 0.001
+  },
+  {
+   "id": "v11",
+   "tur": "olay",
+   "olay_t": 130.6,
+   "t_plan": 131.4,
+   "bilgi_hazir_t": 130.6,
+   "metin": "Pasla top Barcelona oyuncusunun ayağına ulaşmış gibi.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.864,
+   "kuyruk_bekleme_sn": 0.001,
+   "tts_sn": 0.4,
+   "tts_isci_uretim_sn": 0.391,
+   "sure_sn": 3.529,
+   "ses_hazir_video_t": 133.866,
+   "isleme_sn": 3.265,
+   "ses_baslangic_t": 133.943,
+   "gecikme_olay_ses_sn": 3.343,
+   "plandan_sapma_sn": 2.543,
+   "llm_bekleme_sn": 0.001
+  },
+  {
+   "id": "v12",
+   "tur": "pencere",
+   "olay_t": null,
+   "t_plan": 140.8,
+   "bilgi_hazir_t": 140.0,
+   "metin": "Son on saniyede top çoğunlukla Barcelona'da kalmış gibi görünüyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.785,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.424,
+   "tts_isci_uretim_sn": 0.417,
+   "sure_sn": 4.238,
+   "ses_hazir_video_t": 143.21,
+   "isleme_sn": 3.209,
+   "ses_baslangic_t": 143.21,
+   "gecikme_olay_ses_sn": null,
+   "plandan_sapma_sn": 2.41,
+   "llm_bekleme_sn": 0.001
+  },
+  {
+   "id": "v13",
+   "tur": "olay_grup",
+   "olay_t": 146.92,
+   "t_plan": 147.72,
+   "bilgi_hazir_t": 146.92,
+   "metin": "Kısa sürede 2 pas görüldü, top Barcelona oyuncularında gibiydi.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.835,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.421,
+   "tts_isci_uretim_sn": 0.413,
+   "sure_sn": 4.261,
+   "ses_hazir_video_t": 150.177,
+   "isleme_sn": 3.256,
+   "ses_baslangic_t": 150.177,
+   "gecikme_olay_ses_sn": 3.257,
+   "plandan_sapma_sn": 2.457,
+   "llm_bekleme_sn": 0.001
+  },
+  {
+   "id": "v14",
+   "tur": "pencere",
+   "olay_t": null,
+   "t_plan": 151.8,
+   "bilgi_hazir_t": 151.0,
+   "metin": "Bu bölümde top ağırlıklı olarak Barcelona'nın kontrolünde gibi.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.829,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.496,
+   "tts_isci_uretim_sn": 0.488,
+   "sure_sn": 3.959,
+   "ses_hazir_video_t": 154.325,
+   "isleme_sn": 3.325,
+   "ses_baslangic_t": 154.438,
+   "gecikme_olay_ses_sn": null,
+   "plandan_sapma_sn": 2.638,
+   "llm_bekleme_sn": 0.001
+  },
+  {
+   "id": "v15",
+   "tur": "olay",
+   "olay_t": 157.0,
+   "t_plan": 157.8,
+   "bilgi_hazir_t": 157.0,
+   "metin": "Barcelona topu oyuncusuna pasla aktarmış gibi görünüyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.967,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.412,
+   "tts_isci_uretim_sn": 0.403,
+   "sure_sn": 3.657,
+   "ses_hazir_video_t": 160.379,
+   "isleme_sn": 3.379,
+   "ses_baslangic_t": 160.379,
+   "gecikme_olay_ses_sn": 3.379,
+   "plandan_sapma_sn": 2.579,
+   "llm_bekleme_sn": 0.0
+  },
+  {
+   "id": "v16",
+   "tur": "pencere",
+   "olay_t": null,
+   "t_plan": 161.8,
+   "bilgi_hazir_t": 161.0,
+   "metin": "Son on saniyede Barcelona 1 pas, Espanyol ise 0 pas yapmış gibi görünüyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.778,
+   "kuyruk_bekleme_sn": -0.0,
+   "tts_sn": 0.487,
+   "tts_isci_uretim_sn": 0.477,
+   "sure_sn": 5.573,
+   "ses_hazir_video_t": 164.265,
+   "isleme_sn": 3.265,
+   "ses_baslangic_t": 164.265,
+   "gecikme_olay_ses_sn": null,
+   "plandan_sapma_sn": 2.465,
+   "llm_bekleme_sn": 0.0
+  },
+  {
+   "id": "v17",
+   "tur": "olay",
+   "olay_t": 169.04,
+   "t_plan": 169.84,
+   "bilgi_hazir_t": 169.04,
+   "metin": "Barcelona sahanın ortasında pas yapmış gibi görünüyor.",
+   "geri_donus": true,
+   "deneme": 3,
+   "llm_sn": 8.072,
+   "kuyruk_bekleme_sn": 0.0,
+   "tts_sn": 0.395,
+   "tts_isci_uretim_sn": 0.381,
+   "sure_sn": 3.611,
+   "ses_hazir_video_t": 177.509,
+   "isleme_sn": 8.467,
+   "ses_baslangic_t": 177.509,
+   "gecikme_olay_ses_sn": 8.469,
+   "plandan_sapma_sn": 7.669,
+   "llm_bekleme_sn": 0.001
+  },
+  {
+   "id": "v18",
+   "tur": "olay",
+   "olay_t": 178.0,
+   "t_plan": 178.8,
+   "bilgi_hazir_t": 178.0,
+   "metin": "Espanyol topu yaklaşık 24 metre ilerletmiş gibi duruyor.",
+   "geri_donus": false,
+   "deneme": 1,
+   "llm_sn": 2.712,
+   "kuyruk_bekleme_sn": 0.001,
+   "tts_sn": 0.492,
+   "tts_isci_uretim_sn": 0.484,
+   "sure_sn": 4.145,
+   "ses_hazir_video_t": 181.208,
+   "isleme_sn": 3.205,
+   "ses_baslangic_t": 181.208,
+   "gecikme_olay_ses_sn": 3.208,
+   "plandan_sapma_sn": 2.408,
+   "llm_bekleme_sn": 0.003
+  }
+ ],
+ "vram_ornekleri": [
+  [
+   0.06,
+   3697,
+   94
+  ],
+  [
+   0.63,
+   3697,
+   0
+  ],
+  [
+   1.22,
+   3697,
+   0
+  ],
+  [
+   1.8,
+   3697,
+   0
+  ],
+  [
+   2.39,
+   3697,
+   0
+  ],
+  [
+   2.98,
+   3697,
+   0
+  ],
+  [
+   3.56,
+   3697,
+   0
+  ],
+  [
+   4.17,
+   3697,
+   0
+  ],
+  [
+   4.73,
+   3697,
+   0
+  ],
+  [
+   5.33,
+   3697,
+   0
+  ],
+  [
+   5.91,
+   3697,
+   0
+  ],
+  [
+   6.51,
+   3697,
+   0
+  ],
+  [
+   7.11,
+   3697,
+   0
+  ],
+  [
+   7.69,
+   3697,
+   0
+  ],
+  [
+   8.29,
+   3697,
+   0
+  ],
+  [
+   8.89,
+   3705,
+   0
+  ],
+  [
+   9.44,
+   3705,
+   100
+  ],
+  [
+   10.01,
+   3705,
+   0
+  ],
+  [
+   10.59,
+   3705,
+   0
+  ],
+  [
+   11.16,
+   3705,
+   0
+  ],
+  [
+   11.76,
+   3705,
+   0
+  ],
+  [
+   12.3,
+   3705,
+   100
+  ],
+  [
+   12.87,
+   3705,
+   91
+  ],
+  [
+   13.45,
+   3705,
+   0
+  ],
+  [
+   14.05,
+   3705,
+   0
+  ],
+  [
+   14.64,
+   3705,
+   0
+  ],
+  [
+   15.24,
+   3705,
+   0
+  ],
+  [
+   15.85,
+   3705,
+   0
+  ],
+  [
+   16.43,
+   3705,
+   0
+  ],
+  [
+   17.04,
+   3705,
+   0
+  ],
+  [
+   17.58,
+   3705,
+   0
+  ],
+  [
+   18.18,
+   3705,
+   0
+  ],
+  [
+   18.74,
+   3705,
+   100
+  ],
+  [
+   19.33,
+   3705,
+   0
+  ],
+  [
+   19.9,
+   3705,
+   0
+  ],
+  [
+   20.5,
+   3705,
+   0
+  ],
+  [
+   21.11,
+   3705,
+   0
+  ],
+  [
+   21.72,
+   3705,
+   0
+  ],
+  [
+   22.33,
+   3705,
+   0
+  ],
+  [
+   22.94,
+   3705,
+   0
+  ],
+  [
+   23.52,
+   3705,
+   54
+  ],
+  [
+   24.09,
+   3705,
+   94
+  ],
+  [
+   24.67,
+   3705,
+   0
+  ],
+  [
+   25.25,
+   3705,
+   0
+  ],
+  [
+   25.85,
+   3705,
+   0
+  ],
+  [
+   26.42,
+   3705,
+   0
+  ],
+  [
+   27.0,
+   3705,
+   0
+  ],
+  [
+   27.57,
+   3705,
+   0
+  ],
+  [
+   28.17,
+   3705,
+   0
+  ],
+  [
+   28.75,
+   3705,
+   0
+  ],
+  [
+   29.34,
+   3705,
+   0
+  ],
+  [
+   29.93,
+   3705,
+   0
+  ],
+  [
+   30.51,
+   3705,
+   0
+  ],
+  [
+   31.11,
+   3705,
+   0
+  ],
+  [
+   31.7,
+   3705,
+   0
+  ],
+  [
+   32.28,
+   3705,
+   0
+  ],
+  [
+   32.82,
+   3705,
+   100
+  ],
+  [
+   33.38,
+   3705,
+   94
+  ],
+  [
+   33.96,
+   3705,
+   0
+  ],
+  [
+   34.54,
+   3705,
+   0
+  ],
+  [
+   35.11,
+   3705,
+   0
+  ],
+  [
+   35.71,
+   3705,
+   0
+  ],
+  [
+   36.31,
+   3705,
+   0
+  ],
+  [
+   36.91,
+   3705,
+   0
+  ],
+  [
+   37.48,
+   3705,
+   0
+  ],
+  [
+   38.06,
+   3705,
+   0
+  ],
+  [
+   38.68,
+   3705,
+   0
+  ],
+  [
+   39.27,
+   3705,
+   0
+  ],
+  [
+   39.83,
+   3705,
+   0
+  ],
+  [
+   40.42,
+   3705,
+   0
+  ],
+  [
+   40.99,
+   3705,
+   0
+  ],
+  [
+   41.56,
+   3705,
+   0
+  ],
+  [
+   42.14,
+   3705,
+   0
+  ],
+  [
+   42.73,
+   3705,
+   0
+  ],
+  [
+   43.28,
+   3705,
+   0
+  ],
+  [
+   43.89,
+   3705,
+   0
+  ],
+  [
+   44.46,
+   3705,
+   0
+  ],
+  [
+   45.02,
+   3705,
+   100
+  ],
+  [
+   45.6,
+   3705,
+   94
+  ],
+  [
+   46.18,
+   3705,
+   0
+  ],
+  [
+   46.78,
+   3705,
+   0
+  ],
+  [
+   47.36,
+   3705,
+   0
+  ],
+  [
+   47.91,
+   3705,
+   0
+  ],
+  [
+   48.51,
+   3705,
+   0
+  ],
+  [
+   49.1,
+   3705,
+   0
+  ],
+  [
+   49.7,
+   3705,
+   0
+  ],
+  [
+   50.26,
+   3705,
+   100
+  ],
+  [
+   50.84,
+   3705,
+   0
+  ],
+  [
+   51.41,
+   3705,
+   0
+  ],
+  [
+   52.02,
+   3705,
+   0
+  ],
+  [
+   52.62,
+   3705,
+   0
+  ],
+  [
+   53.22,
+   3705,
+   0
+  ],
+  [
+   53.8,
+   3705,
+   0
+  ],
+  [
+   54.39,
+   3705,
+   0
+  ],
+  [
+   54.99,
+   3705,
+   61
+  ],
+  [
+   55.57,
+   3705,
+   87
+  ],
+  [
+   56.15,
+   3705,
+   0
+  ],
+  [
+   56.71,
+   3705,
+   0
+  ],
+  [
+   57.28,
+   3705,
+   0
+  ],
+  [
+   57.85,
+   3705,
+   0
+  ],
+  [
+   58.42,
+   3705,
+   0
+  ],
+  [
+   59.02,
+   3705,
+   0
+  ],
+  [
+   59.6,
+   3705,
+   0
+  ],
+  [
+   60.19,
+   3705,
+   0
+  ],
+  [
+   60.81,
+   3705,
+   0
+  ],
+  [
+   61.4,
+   3705,
+   0
+  ],
+  [
+   61.98,
+   3705,
+   0
+  ],
+  [
+   62.59,
+   3705,
+   0
+  ],
+  [
+   63.18,
+   3705,
+   0
+  ],
+  [
+   63.79,
+   3705,
+   0
+  ],
+  [
+   64.34,
+   3705,
+   98
+  ],
+  [
+   64.92,
+   3705,
+   87
+  ],
+  [
+   65.5,
+   3705,
+   0
+  ],
+  [
+   66.11,
+   3705,
+   0
+  ],
+  [
+   66.72,
+   3705,
+   0
+  ],
+  [
+   67.32,
+   3705,
+   0
+  ],
+  [
+   67.88,
+   3705,
+   100
+  ],
+  [
+   68.44,
+   3705,
+   86
+  ],
+  [
+   69.02,
+   3705,
+   0
+  ],
+  [
+   69.62,
+   3705,
+   0
+  ],
+  [
+   70.21,
+   3705,
+   0
+  ],
+  [
+   70.81,
+   3705,
+   0
+  ],
+  [
+   71.39,
+   3705,
+   0
+  ],
+  [
+   72.0,
+   3705,
+   0
+  ],
+  [
+   72.59,
+   3705,
+   0
+  ],
+  [
+   73.15,
+   3705,
+   1
+  ],
+  [
+   73.73,
+   3705,
+   100
+  ],
+  [
+   74.31,
+   3705,
+   0
+  ],
+  [
+   74.91,
+   3705,
+   0
+  ],
+  [
+   75.52,
+   3705,
+   0
+  ],
+  [
+   76.12,
+   3705,
+   0
+  ],
+  [
+   76.72,
+   3705,
+   0
+  ],
+  [
+   77.33,
+   3705,
+   0
+  ],
+  [
+   77.92,
+   3705,
+   0
+  ],
+  [
+   78.49,
+   3705,
+   0
+  ],
+  [
+   79.03,
+   3705,
+   0
+  ],
+  [
+   79.6,
+   3705,
+   0
+  ],
+  [
+   80.17,
+   3705,
+   0
+  ],
+  [
+   80.73,
+   3705,
+   0
+  ],
+  [
+   81.33,
+   3705,
+   0
+  ],
+  [
+   81.95,
+   3705,
+   0
+  ],
+  [
+   82.49,
+   3705,
+   98
+  ],
+  [
+   83.07,
+   3705,
+   88
+  ],
+  [
+   83.65,
+   3705,
+   0
+  ],
+  [
+   84.23,
+   3705,
+   0
+  ],
+  [
+   84.82,
+   3705,
+   0
+  ],
+  [
+   85.39,
+   3705,
+   0
+  ],
+  [
+   85.95,
+   3705,
+   0
+  ],
+  [
+   86.56,
+   3705,
+   0
+  ],
+  [
+   87.13,
+   3705,
+   0
+  ],
+  [
+   87.7,
+   3705,
+   0
+  ],
+  [
+   88.3,
+   3705,
+   0
+  ],
+  [
+   88.87,
+   3705,
+   0
+  ],
+  [
+   89.43,
+   3705,
+   100
+  ],
+  [
+   90.02,
+   3705,
+   92
+  ],
+  [
+   90.6,
+   3705,
+   0
+  ],
+  [
+   91.19,
+   3705,
+   0
+  ],
+  [
+   91.8,
+   3705,
+   0
+  ],
+  [
+   92.41,
+   3705,
+   0
+  ],
+  [
+   93.01,
+   3705,
+   0
+  ],
+  [
+   93.58,
+   3705,
+   100
+  ],
+  [
+   94.16,
+   3705,
+   92
+  ],
+  [
+   94.74,
+   3705,
+   0
+  ],
+  [
+   95.35,
+   3705,
+   0
+  ],
+  [
+   95.95,
+   3705,
+   0
+  ],
+  [
+   96.55,
+   3705,
+   0
+  ],
+  [
+   97.15,
+   3705,
+   0
+  ],
+  [
+   97.74,
+   3705,
+   0
+  ],
+  [
+   98.34,
+   3705,
+   0
+  ],
+  [
+   98.9,
+   3705,
+   0
+  ],
+  [
+   99.44,
+   3705,
+   100
+  ],
+  [
+   100.0,
+   3705,
+   79
+  ],
+  [
+   100.57,
+   3705,
+   0
+  ],
+  [
+   101.17,
+   3705,
+   0
+  ],
+  [
+   101.76,
+   3705,
+   0
+  ],
+  [
+   102.33,
+   3705,
+   0
+  ],
+  [
+   102.9,
+   3705,
+   0
+  ],
+  [
+   103.46,
+   3705,
+   100
+  ],
+  [
+   104.04,
+   3705,
+   92
+  ],
+  [
+   104.62,
+   3705,
+   0
+  ],
+  [
+   105.25,
+   3705,
+   0
+  ],
+  [
+   105.85,
+   3705,
+   0
+  ],
+  [
+   106.45,
+   3705,
+   0
+  ],
+  [
+   107.03,
+   3705,
+   0
+  ],
+  [
+   107.6,
+   3705,
+   0
+  ],
+  [
+   108.2,
+   3705,
+   0
+  ],
+  [
+   108.84,
+   3705,
+   0
+  ],
+  [
+   109.41,
+   3705,
+   0
+  ],
+  [
+   110.01,
+   3705,
+   0
+  ],
+  [
+   110.61,
+   3705,
+   0
+  ],
+  [
+   111.18,
+   3705,
+   0
+  ],
+  [
+   111.74,
+   3705,
+   100
+  ],
+  [
+   112.33,
+   3705,
+   0
+  ],
+  [
+   112.94,
+   3705,
+   0
+  ],
+  [
+   113.5,
+   3705,
+   0
+  ],
+  [
+   114.06,
+   3705,
+   0
+  ],
+  [
+   114.64,
+   3705,
+   96
+  ],
+  [
+   115.25,
+   3705,
+   0
+  ],
+  [
+   115.84,
+   3705,
+   0
+  ],
+  [
+   116.41,
+   3705,
+   0
+  ],
+  [
+   116.97,
+   3705,
+   65
+  ],
+  [
+   117.55,
+   3705,
+   0
+  ],
+  [
+   118.11,
+   3705,
+   0
+  ],
+  [
+   118.72,
+   3705,
+   0
+  ],
+  [
+   119.31,
+   3705,
+   0
+  ],
+  [
+   119.92,
+   3705,
+   0
+  ],
+  [
+   120.48,
+   3705,
+   100
+  ],
+  [
+   121.06,
+   3705,
+   55
+  ]
+ ]
+}
