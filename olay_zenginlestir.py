@@ -27,9 +27,13 @@ _ap = argparse.ArgumentParser()
 _ap.add_argument("--config", default=os.path.join(HERE, "config_takimlar.json"),
                  help="takim adlari {\"A\": ..., \"B\": ...}; dosya yoksa takim adi alani EKLENMEZ (cikti eskisi gibi)")
 _ap.add_argument("--out", default=os.path.join(HERE, "olaylar_zengin.json"))
+_ap.add_argument("--kaynak", action="append", default=None, metavar="AD:KLASOR",
+                 help="OLCUM_19: ornek veri_540_720:veri_540_720 ; verilirse yalniz bu kaynaklar islenir (verilmezse eski iki kaynak)")
 _args = _ap.parse_args()
 TEAM_NAMES = json.load(open(_args.config, encoding="utf-8")) if os.path.exists(_args.config) else {}
 SOURCES = {"ana_60_360": HERE, "veri_360_540": os.path.join(HERE, "veri_360_540")}
+if _args.kaynak:
+    SOURCES = {k.split(":")[0]: os.path.join(HERE, k.split(":")[1]) for k in _args.kaynak}
 
 
 def mss(sec):

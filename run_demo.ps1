@@ -10,7 +10,7 @@ param(
     [double]$Bit = 180,
     [ValidateSet("sablon", "korumali")][string]$Mod = "sablon",
     [string]$Model = "gemma3:4b",
-    [double]$Gecikme = 0.8,
+    [string]$Gecikme = "",          # bos: spiker_akis varsayilani (v2 -> 0.8, v3 -> V3_GECIKME)
     [string]$Etiket = "",
     [string]$Cikti = "",
     [double]$Tolerans = 0.3,
@@ -18,8 +18,12 @@ param(
     [ValidateSet("baslangic", "anahtar")][string]$Hizalama = "baslangic",
     [double]$Pay = 0.0,
     [ValidateSet("v2", "v3")][string]$Sablon = "v2",
+    [string]$GrupZaman = "",        # bos | ilk | son (yalniz v3); bos: spiker_akis varsayilani
+    [string]$Olaylar = "",          # bos: olaylar_zengin.json
+    [string]$Pencere = "",          # bos: pencere_ozet.json
     [switch]$Nvenc
 )
+if ($GrupZaman -and @("ilk", "son") -notcontains $GrupZaman) { Write-Host "HATA: -GrupZaman ilk|son olmali" -ForegroundColor Red; exit 1 }
 $ErrorActionPreference = "Stop"
 $Proje = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Py = Join-Path $Proje ".venv\Scripts\python.exe"
@@ -35,7 +39,7 @@ $CizelgeTts = "anlatim_zaman_cizelgesi_$Backend$Sonek.json"
 $CizelgeHizali = "anlatim_zaman_cizelgesi_$Backend${Sonek}_hizali.json"
 $Video = "demo_${Backend}_$Aralik$Sonek.mp4"
 if ($Cikti) { $Video = $Cikti }
-$BasS = $Bas.ToString($inv); $BitS = $Bit.ToString($inv); $GecS = $Gecikme.ToString($inv)
+$BasS = $Bas.ToString($inv); $BitS = $Bit.ToString($inv)
 $TolS = $Tolerans.ToString($inv); $KuyS = $Kuyruk.ToString($inv); $PayS = $Pay.ToString($inv)
 $Adim = 3
 if ($Hizalama -eq "anahtar") { $Adim = 4 }
@@ -44,7 +48,12 @@ Push-Location $Proje
 try {
     $t0 = Get-Date
     Write-Host "[1/$Adim] spiker_akis.py ($Mod, sablon $Sablon, $BasS-$BitS sn) -> $Cizelge"
-    & $Py spiker_akis.py --bas $BasS --bit $BitS --mod $Mod --model $Model --gecikme $GecS --cikti $Cizelge --sablon $Sablon
+    $akisEk = @()
+    if ($Gecikme) { $akisEk += @("--gecikme", ([double]::Parse($Gecikme.Replace(",", "."), $inv)).ToString($inv)) }
+    if ($GrupZaman) { $akisEk += @("--grup-zaman", $GrupZaman) }
+    if ($Olaylar) { $akisEk += @("--olaylar", $Olaylar) }
+    if ($Pencere) { $akisEk += @("--pencere", $Pencere) }
+    & $Py spiker_akis.py --bas $BasS --bit $BitS --mod $Mod --model $Model --cikti $Cizelge --sablon $Sablon @akisEk
     if ($LASTEXITCODE -ne 0) { throw "spiker_akis.py basarisiz ($LASTEXITCODE)" }
 
     Write-Host "[2/$Adim] tts_uret.py ($Backend) -> $CizelgeTts"

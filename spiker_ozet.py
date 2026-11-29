@@ -15,8 +15,22 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FPS = 25.0
 WIN = 10
 SRC = {"ana_60_360": (HERE, 60, 360), "veri_360_540": (os.path.join(HERE, "veri_360_540"), 360, 540)}
-cfg = json.load(open(os.path.join(HERE, "config_takimlar.json"), encoding="utf-8"))
-rec = json.load(open(os.path.join(HERE, "olaylar_zengin.json"), encoding="utf-8"))
+# OLCUM_19: istege bagli parametreler (verilmezse eski davranis aynen: iki kaynak, olaylar_zengin.json, pencere_ozet.json)
+import argparse  # noqa: E402
+_ap = argparse.ArgumentParser()
+_ap.add_argument("--olaylar", default="olaylar_zengin.json")
+_ap.add_argument("--config", default="config_takimlar.json")
+_ap.add_argument("--kaynak", action="append", default=None, metavar="AD:KLASOR:T0:T1",
+                 help="ornek veri_540_720:veri_540_720:540:720 ; verilirse SRC yalniz bunlardan olusur")
+_ap.add_argument("--cikti", default="pencere_ozet.json")
+_a = _ap.parse_args() if __name__ == "__main__" else _ap.parse_args([])
+if _a.kaynak:
+    SRC = {}
+    for k in _a.kaynak:
+        ad, kl, t0, t1 = k.split(":")
+        SRC[ad] = (os.path.join(HERE, kl), int(t0), int(t1))
+cfg = json.load(open(os.path.join(HERE, _a.config), encoding="utf-8"))
+rec = json.load(open(os.path.join(HERE, _a.olaylar), encoding="utf-8"))
 
 
 def main():
@@ -53,8 +67,8 @@ def main():
                 w["fark_puan"] = round(fark, 1)
                 w["en_cok_topu_tutan"] = "dengeli" if fark < 10 else (cfg["A"] if ratio["A"] > ratio["B"] else cfg["B"])
             out.append(w)
-    json.dump(out, open(os.path.join(HERE, "pencere_ozet.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"{len(out)} pencere -> pencere_ozet.json")
+    json.dump(out, open(os.path.join(HERE, _a.cikti), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(out)} pencere -> {_a.cikti}")
     return out
 
 

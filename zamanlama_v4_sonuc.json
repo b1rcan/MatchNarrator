@@ -1,0 +1,3684 @@
+{
+ "not": "Sesler DINLENMEDI. Test seti kullanilmadi. Kelime zamani KARAKTER ORANIYLA kestirildi (Piper hizalama vermiyor). 'ilk' grup zamanlamasi tam canli uyumlu DEGIL: kova [s, s+4) kapanmadan 'N pas' bilinemez.",
+ "secim_olcutu": "yalniz gelistirme: max |hata|<=0.5 orani; esitlikte min medyan|hata|; sonra buyuk gecikme (canli islem payi)",
+ "izgara": {
+  "gelistirme|son|0.2": {
+   "tekil": {
+    "n": 6,
+    "medyan": 0.36,
+    "ort": 0.503,
+    "std": 0.581,
+    "abs_le_05": 0.5,
+    "abs_le_10": 0.667,
+    "medyan_abs": 0.405,
+    "min": -0.25,
+    "maks": 1.44
+   },
+   "grup_ilk": {
+    "n": 5,
+    "medyan": 3.007,
+    "ort": 2.694,
+    "std": 0.718,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.0,
+    "medyan_abs": 3.007,
+    "min": 1.367,
+    "maks": 3.408
+   },
+   "grup_sonraki": {
+    "n": 7,
+    "medyan": 0.408,
+    "ort": 0.7,
+    "std": 0.871,
+    "abs_le_05": 0.571,
+    "abs_le_10": 0.857,
+    "medyan_abs": 0.408,
+    "min": 0.167,
+    "maks": 2.792
+   },
+   "toplam": {
+    "n": 18,
+    "medyan": 0.584,
+    "ort": 1.188,
+    "std": 1.195,
+    "abs_le_05": 0.389,
+    "abs_le_10": 0.556,
+    "medyan_abs": 0.584,
+    "min": -0.25,
+    "maks": 3.408,
+    "anlatilan_olay": 23
+   },
+   "itilen_cumle": 2,
+   "cumle": 18,
+   "etiket": 41,
+   "kapsama": 0.885
+  },
+  "gelistirme|son|0.4": {
+   "tekil": {
+    "n": 6,
+    "medyan": 0.56,
+    "ort": 0.707,
+    "std": 0.58,
+    "abs_le_05": 0.5,
+    "abs_le_10": 0.667,
+    "medyan_abs": 0.56,
+    "min": -0.04,
+    "maks": 1.64
+   },
+   "grup_ilk": {
+    "n": 5,
+    "medyan": 3.208,
+    "ort": 2.895,
+    "std": 0.718,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.0,
+    "medyan_abs": 3.208,
+    "min": 1.567,
+    "maks": 3.609
+   },
+   "grup_sonraki": {
+    "n": 7,
+    "medyan": 0.612,
+    "ort": 0.902,
+    "std": 0.871,
+    "abs_le_05": 0.429,
+    "abs_le_10": 0.857,
+    "medyan_abs": 0.612,
+    "min": 0.368,
+    "maks": 2.995
+   },
+   "toplam": {
+    "n": 18,
+    "medyan": 0.784,
+    "ort": 1.39,
+    "std": 1.195,
+    "abs_le_05": 0.333,
+    "abs_le_10": 0.556,
+    "medyan_abs": 0.784,
+    "min": -0.04,
+    "maks": 3.609,
+    "anlatilan_olay": 23
+   },
+   "itilen_cumle": 2,
+   "cumle": 18,
+   "etiket": 41,
+   "kapsama": 0.885
+  },
+  "gelistirme|son|0.6": {
+   "tekil": {
+    "n": 6,
+    "medyan": 0.76,
+    "ort": 0.905,
+    "std": 0.581,
+    "abs_le_05": 0.333,
+    "abs_le_10": 0.667,
+    "medyan_abs": 0.76,
+    "min": 0.16,
+    "maks": 1.84
+   },
+   "grup_ilk": {
+    "n": 5,
+    "medyan": 3.407,
+    "ort": 3.094,
+    "std": 0.718,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.0,
+    "medyan_abs": 3.407,
+    "min": 1.768,
+    "maks": 3.811
+   },
+   "grup_sonraki": {
+    "n": 7,
+    "medyan": 0.81,
+    "ort": 1.103,
+    "std": 0.873,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.714,
+    "medyan_abs": 0.81,
+    "min": 0.567,
+    "maks": 3.202
+   },
+   "toplam": {
+    "n": 18,
+    "medyan": 0.985,
+    "ort": 1.59,
+    "std": 1.196,
+    "abs_le_05": 0.111,
+    "abs_le_10": 0.5,
+    "medyan_abs": 0.985,
+    "min": 0.16,
+    "maks": 3.811,
+    "anlatilan_olay": 23
+   },
+   "itilen_cumle": 2,
+   "cumle": 18,
+   "etiket": 41,
+   "kapsama": 0.885
+  },
+  "gelistirme|son|0.8": {
+   "tekil": {
+    "n": 6,
+    "medyan": 0.96,
+    "ort": 1.105,
+    "std": 0.582,
+    "abs_le_05": 0.167,
+    "abs_le_10": 0.5,
+    "medyan_abs": 0.96,
+    "min": 0.35,
+    "maks": 2.04
+   },
+   "grup_ilk": {
+    "n": 5,
+    "medyan": 3.607,
+    "ort": 3.297,
+    "std": 0.721,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.0,
+    "medyan_abs": 3.607,
+    "min": 1.968,
+    "maks": 4.02
+   },
+   "grup_sonraki": {
+    "n": 7,
+    "medyan": 1.017,
+    "ort": 1.302,
+    "std": 0.87,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.429,
+    "medyan_abs": 1.017,
+    "min": 0.767,
+    "maks": 3.392
+   },
+   "toplam": {
+    "n": 18,
+    "medyan": 1.19,
+    "ort": 1.791,
+    "std": 1.197,
+    "abs_le_05": 0.056,
+    "abs_le_10": 0.333,
+    "medyan_abs": 1.19,
+    "min": 0.35,
+    "maks": 4.02,
+    "anlatilan_olay": 23
+   },
+   "itilen_cumle": 2,
+   "cumle": 18,
+   "etiket": 41,
+   "kapsama": 0.885
+  },
+  "gelistirme|ilk|0.2": {
+   "tekil": {
+    "n": 6,
+    "medyan": 0.12,
+    "ort": 0.253,
+    "std": 0.429,
+    "abs_le_05": 0.667,
+    "abs_le_10": 0.833,
+    "medyan_abs": 0.2,
+    "min": -0.24,
+    "maks": 1.04
+   },
+   "grup_ilk": {
+    "n": 5,
+    "medyan": 0.075,
+    "ort": 0.16,
+    "std": 0.252,
+    "abs_le_05": 1.0,
+    "abs_le_10": 1.0,
+    "medyan_abs": 0.153,
+    "min": -0.153,
+    "maks": 0.5
+   },
+   "grup_sonraki": {
+    "n": 7,
+    "medyan": -2.3,
+    "ort": -2.107,
+    "std": 0.784,
+    "abs_le_05": 0.143,
+    "abs_le_10": 0.143,
+    "medyan_abs": 2.3,
+    "min": -3.037,
+    "maks": -0.437
+   },
+   "toplam": {
+    "n": 18,
+    "medyan": -0.116,
+    "ort": -0.69,
+    "std": 1.263,
+    "abs_le_05": 0.556,
+    "abs_le_10": 0.611,
+    "medyan_abs": 0.469,
+    "min": -3.037,
+    "maks": 1.04,
+    "anlatilan_olay": 23
+   },
+   "itilen_cumle": 0,
+   "cumle": 18,
+   "etiket": 41,
+   "kapsama": 0.885
+  },
+  "gelistirme|ilk|0.4": {
+   "tekil": {
+    "n": 6,
+    "medyan": 0.315,
+    "ort": 0.452,
+    "std": 0.43,
+    "abs_le_05": 0.667,
+    "abs_le_10": 0.833,
+    "medyan_abs": 0.315,
+    "min": -0.04,
+    "maks": 1.24
+   },
+   "grup_ilk": {
+    "n": 5,
+    "medyan": 0.275,
+    "ort": 0.358,
+    "std": 0.249,
+    "abs_le_05": 0.6,
+    "abs_le_10": 1.0,
+    "medyan_abs": 0.275,
+    "min": 0.048,
+    "maks": 0.689
+   },
+   "grup_sonraki": {
+    "n": 7,
+    "medyan": -2.111,
+    "ort": -1.909,
+    "std": 0.784,
+    "abs_le_05": 0.143,
+    "abs_le_10": 0.143,
+    "medyan_abs": 2.111,
+    "min": -2.838,
+    "maks": -0.238
+   },
+   "toplam": {
+    "n": 18,
+    "medyan": 0.084,
+    "ort": -0.493,
+    "std": 1.264,
+    "abs_le_05": 0.444,
+    "abs_le_10": 0.611,
+    "medyan_abs": 0.648,
+    "min": -2.838,
+    "maks": 1.24,
+    "anlatilan_olay": 23
+   },
+   "itilen_cumle": 0,
+   "cumle": 18,
+   "etiket": 41,
+   "kapsama": 0.885
+  },
+  "gelistirme|ilk|0.6": {
+   "tekil": {
+    "n": 6,
+    "medyan": 0.515,
+    "ort": 0.652,
+    "std": 0.43,
+    "abs_le_05": 0.5,
+    "abs_le_10": 0.833,
+    "medyan_abs": 0.515,
+    "min": 0.16,
+    "maks": 1.44
+   },
+   "grup_ilk": {
+    "n": 5,
+    "medyan": 0.477,
+    "ort": 0.562,
+    "std": 0.253,
+    "abs_le_05": 0.6,
+    "abs_le_10": 1.0,
+    "medyan_abs": 0.477,
+    "min": 0.248,
+    "maks": 0.898
+   },
+   "grup_sonraki": {
+    "n": 7,
+    "medyan": -1.902,
+    "ort": -1.708,
+    "std": 0.782,
+    "abs_le_05": 0.143,
+    "abs_le_10": 0.143,
+    "medyan_abs": 1.902,
+    "min": -2.648,
+    "maks": -0.048
+   },
+   "toplam": {
+    "n": 18,
+    "medyan": 0.284,
+    "ort": -0.291,
+    "std": 1.264,
+    "abs_le_05": 0.389,
+    "abs_le_10": 0.611,
+    "medyan_abs": 0.857,
+    "min": -2.648,
+    "maks": 1.44,
+    "anlatilan_olay": 23
+   },
+   "itilen_cumle": 0,
+   "cumle": 18,
+   "etiket": 41,
+   "kapsama": 0.885
+  },
+  "gelistirme|ilk|0.8": {
+   "tekil": {
+    "n": 6,
+    "medyan": 0.72,
+    "ort": 0.85,
+    "std": 0.433,
+    "abs_le_05": 0.167,
+    "abs_le_10": 0.667,
+    "medyan_abs": 0.72,
+    "min": 0.35,
+    "maks": 1.64
+   },
+   "grup_ilk": {
+    "n": 5,
+    "medyan": 0.679,
+    "ort": 0.758,
+    "std": 0.249,
+    "abs_le_05": 0.2,
+    "abs_le_10": 0.6,
+    "medyan_abs": 0.679,
+    "min": 0.447,
+    "maks": 1.089
+   },
+   "grup_sonraki": {
+    "n": 7,
+    "medyan": -1.711,
+    "ort": -1.508,
+    "std": 0.784,
+    "abs_le_05": 0.143,
+    "abs_le_10": 0.143,
+    "medyan_abs": 1.711,
+    "min": -2.438,
+    "maks": 0.162
+   },
+   "toplam": {
+    "n": 18,
+    "medyan": 0.479,
+    "ort": -0.093,
+    "std": 1.263,
+    "abs_le_05": 0.167,
+    "abs_le_10": 0.444,
+    "medyan_abs": 1.048,
+    "min": -2.438,
+    "maks": 1.64,
+    "anlatilan_olay": 23
+   },
+   "itilen_cumle": 0,
+   "cumle": 18,
+   "etiket": 41,
+   "kapsama": 0.885
+  },
+  "dogrulama|son|0.2": {
+   "tekil": {
+    "n": 5,
+    "medyan": 0.16,
+    "ort": 0.654,
+    "std": 0.755,
+    "abs_le_05": 0.6,
+    "abs_le_10": 0.6,
+    "medyan_abs": 0.16,
+    "min": 0.0,
+    "maks": 1.89
+   },
+   "grup_ilk": {
+    "n": 6,
+    "medyan": 3.604,
+    "ort": 3.727,
+    "std": 0.871,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.0,
+    "medyan_abs": 3.604,
+    "min": 2.735,
+    "maks": 5.213
+   },
+   "grup_sonraki": {
+    "n": 6,
+    "medyan": 0.304,
+    "ort": 0.274,
+    "std": 0.39,
+    "abs_le_05": 0.667,
+    "abs_le_10": 1.0,
+    "medyan_abs": 0.356,
+    "min": -0.341,
+    "maks": 0.774
+   },
+   "toplam": {
+    "n": 17,
+    "medyan": 0.774,
+    "ort": 1.604,
+    "std": 1.723,
+    "abs_le_05": 0.412,
+    "abs_le_10": 0.529,
+    "medyan_abs": 0.774,
+    "min": -0.341,
+    "maks": 5.213,
+    "anlatilan_olay": 29
+   },
+   "itilen_cumle": 3,
+   "cumle": 26,
+   "etiket": 41,
+   "kapsama": 0.784
+  },
+  "dogrulama|son|0.4": {
+   "tekil": {
+    "n": 5,
+    "medyan": 0.36,
+    "ort": 0.854,
+    "std": 0.755,
+    "abs_le_05": 0.6,
+    "abs_le_10": 0.6,
+    "medyan_abs": 0.36,
+    "min": 0.2,
+    "maks": 2.09
+   },
+   "grup_ilk": {
+    "n": 6,
+    "medyan": 3.801,
+    "ort": 3.926,
+    "std": 0.873,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.0,
+    "medyan_abs": 3.801,
+    "min": 2.934,
+    "maks": 5.413
+   },
+   "grup_sonraki": {
+    "n": 6,
+    "medyan": 0.501,
+    "ort": 0.476,
+    "std": 0.388,
+    "abs_le_05": 0.5,
+    "abs_le_10": 1.0,
+    "medyan_abs": 0.501,
+    "min": -0.14,
+    "maks": 0.969
+   },
+   "toplam": {
+    "n": 17,
+    "medyan": 0.969,
+    "ort": 1.805,
+    "std": 1.723,
+    "abs_le_05": 0.353,
+    "abs_le_10": 0.529,
+    "medyan_abs": 0.969,
+    "min": -0.14,
+    "maks": 5.413,
+    "anlatilan_olay": 29
+   },
+   "itilen_cumle": 3,
+   "cumle": 26,
+   "etiket": 41,
+   "kapsama": 0.784
+  },
+  "dogrulama|son|0.6": {
+   "tekil": {
+    "n": 5,
+    "medyan": 0.56,
+    "ort": 1.054,
+    "std": 0.755,
+    "abs_le_05": 0.4,
+    "abs_le_10": 0.6,
+    "medyan_abs": 0.56,
+    "min": 0.4,
+    "maks": 2.29
+   },
+   "grup_ilk": {
+    "n": 6,
+    "medyan": 4.008,
+    "ort": 4.127,
+    "std": 0.871,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.0,
+    "medyan_abs": 4.008,
+    "min": 3.133,
+    "maks": 5.613
+   },
+   "grup_sonraki": {
+    "n": 6,
+    "medyan": 0.708,
+    "ort": 0.674,
+    "std": 0.392,
+    "abs_le_05": 0.333,
+    "abs_le_10": 0.667,
+    "medyan_abs": 0.708,
+    "min": 0.05,
+    "maks": 1.173
+   },
+   "toplam": {
+    "n": 17,
+    "medyan": 1.173,
+    "ort": 2.004,
+    "std": 1.724,
+    "abs_le_05": 0.235,
+    "abs_le_10": 0.412,
+    "medyan_abs": 1.173,
+    "min": 0.05,
+    "maks": 5.613,
+    "anlatilan_olay": 29
+   },
+   "itilen_cumle": 3,
+   "cumle": 25,
+   "etiket": 41,
+   "kapsama": 0.784
+  },
+  "dogrulama|son|0.8": {
+   "tekil": {
+    "n": 5,
+    "medyan": 0.75,
+    "ort": 1.252,
+    "std": 0.757,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.6,
+    "medyan_abs": 0.75,
+    "min": 0.6,
+    "maks": 2.49
+   },
+   "grup_ilk": {
+    "n": 6,
+    "medyan": 4.204,
+    "ort": 4.329,
+    "std": 0.871,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.0,
+    "medyan_abs": 4.204,
+    "min": 3.344,
+    "maks": 5.813
+   },
+   "grup_sonraki": {
+    "n": 6,
+    "medyan": 0.903,
+    "ort": 0.876,
+    "std": 0.392,
+    "abs_le_05": 0.167,
+    "abs_le_10": 0.667,
+    "medyan_abs": 0.903,
+    "min": 0.252,
+    "maks": 1.373
+   },
+   "toplam": {
+    "n": 17,
+    "medyan": 1.373,
+    "ort": 2.205,
+    "std": 1.724,
+    "abs_le_05": 0.059,
+    "abs_le_10": 0.412,
+    "medyan_abs": 1.373,
+    "min": 0.252,
+    "maks": 5.813,
+    "anlatilan_olay": 29
+   },
+   "itilen_cumle": 3,
+   "cumle": 25,
+   "etiket": 41,
+   "kapsama": 0.784
+  },
+  "dogrulama|ilk|0.2": {
+   "tekil": {
+    "n": 5,
+    "medyan": 0.04,
+    "ort": 0.278,
+    "std": 0.455,
+    "abs_le_05": 0.8,
+    "abs_le_10": 0.8,
+    "medyan_abs": 0.04,
+    "min": 0.0,
+    "maks": 1.18
+   },
+   "grup_ilk": {
+    "n": 6,
+    "medyan": 0.422,
+    "ort": 0.635,
+    "std": 0.398,
+    "abs_le_05": 0.667,
+    "abs_le_10": 0.833,
+    "medyan_abs": 0.422,
+    "min": 0.25,
+    "maks": 1.374
+   },
+   "grup_sonraki": {
+    "n": 6,
+    "medyan": -2.236,
+    "ort": -2.34,
+    "std": 0.684,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.0,
+    "medyan_abs": 2.236,
+    "min": -3.29,
+    "maks": -1.471
+   },
+   "toplam": {
+    "n": 17,
+    "medyan": 0.04,
+    "ort": -0.52,
+    "std": 1.452,
+    "abs_le_05": 0.471,
+    "abs_le_10": 0.529,
+    "medyan_abs": 0.956,
+    "min": -3.29,
+    "maks": 1.374,
+    "anlatilan_olay": 29
+   },
+   "itilen_cumle": 0,
+   "cumle": 23,
+   "etiket": 41,
+   "kapsama": 0.784
+  },
+  "dogrulama|ilk|0.4": {
+   "tekil": {
+    "n": 5,
+    "medyan": 0.24,
+    "ort": 0.478,
+    "std": 0.455,
+    "abs_le_05": 0.8,
+    "abs_le_10": 0.8,
+    "medyan_abs": 0.24,
+    "min": 0.2,
+    "maks": 1.38
+   },
+   "grup_ilk": {
+    "n": 6,
+    "medyan": 0.627,
+    "ort": 0.837,
+    "std": 0.397,
+    "abs_le_05": 0.167,
+    "abs_le_10": 0.667,
+    "medyan_abs": 0.627,
+    "min": 0.459,
+    "maks": 1.573
+   },
+   "grup_sonraki": {
+    "n": 6,
+    "medyan": -2.034,
+    "ort": -2.139,
+    "std": 0.681,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.0,
+    "medyan_abs": 2.034,
+    "min": -3.09,
+    "maks": -1.271
+   },
+   "toplam": {
+    "n": 17,
+    "medyan": 0.24,
+    "ort": -0.319,
+    "std": 1.452,
+    "abs_le_05": 0.294,
+    "abs_le_10": 0.471,
+    "medyan_abs": 1.159,
+    "min": -3.09,
+    "maks": 1.573,
+    "anlatilan_olay": 29
+   },
+   "itilen_cumle": 0,
+   "cumle": 23,
+   "etiket": 41,
+   "kapsama": 0.784
+  },
+  "dogrulama|ilk|0.6": {
+   "tekil": {
+    "n": 5,
+    "medyan": 0.44,
+    "ort": 0.678,
+    "std": 0.455,
+    "abs_le_05": 0.6,
+    "abs_le_10": 0.8,
+    "medyan_abs": 0.44,
+    "min": 0.4,
+    "maks": 1.58
+   },
+   "grup_ilk": {
+    "n": 6,
+    "medyan": 0.821,
+    "ort": 1.034,
+    "std": 0.398,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.667,
+    "medyan_abs": 0.821,
+    "min": 0.652,
+    "maks": 1.773
+   },
+   "grup_sonraki": {
+    "n": 6,
+    "medyan": -1.83,
+    "ort": -1.938,
+    "std": 0.684,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.0,
+    "medyan_abs": 1.83,
+    "min": -2.891,
+    "maks": -1.069
+   },
+   "toplam": {
+    "n": 17,
+    "medyan": 0.44,
+    "ort": -0.119,
+    "std": 1.451,
+    "abs_le_05": 0.176,
+    "abs_le_10": 0.471,
+    "medyan_abs": 1.069,
+    "min": -2.891,
+    "maks": 1.773,
+    "anlatilan_olay": 29
+   },
+   "itilen_cumle": 0,
+   "cumle": 23,
+   "etiket": 41,
+   "kapsama": 0.784
+  },
+  "dogrulama|ilk|0.8": {
+   "tekil": {
+    "n": 5,
+    "medyan": 0.63,
+    "ort": 0.874,
+    "std": 0.456,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.8,
+    "medyan_abs": 0.63,
+    "min": 0.6,
+    "maks": 1.78
+   },
+   "grup_ilk": {
+    "n": 6,
+    "medyan": 1.027,
+    "ort": 1.236,
+    "std": 0.397,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.333,
+    "medyan_abs": 1.027,
+    "min": 0.859,
+    "maks": 1.975
+   },
+   "grup_sonraki": {
+    "n": 6,
+    "medyan": -1.635,
+    "ort": -1.738,
+    "std": 0.678,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.167,
+    "medyan_abs": 1.635,
+    "min": -2.681,
+    "maks": -0.871
+   },
+   "toplam": {
+    "n": 17,
+    "medyan": 0.63,
+    "ort": 0.08,
+    "std": 1.45,
+    "abs_le_05": 0.0,
+    "abs_le_10": 0.412,
+    "medyan_abs": 1.039,
+    "min": -2.681,
+    "maks": 1.975,
+    "anlatilan_olay": 29
+   },
+   "itilen_cumle": 0,
+   "cumle": 23,
+   "etiket": 41,
+   "kapsama": 0.784
+  }
+ },
+ "ayrinti": {
+  "gelistirme|son|0.2": [
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3076",
+    "tip": "PAS",
+    "olay_t": 123.04,
+    "kelime_t": 126.448,
+    "tur": "olay_grup",
+    "etiket_t": 123.04,
+    "hata_sn": 3.408
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_2991",
+    "tip": "PAS",
+    "olay_t": 119.64,
+    "kelime_t": 122.392,
+    "tur": "olay_grup",
+    "etiket_t": 119.6,
+    "hata_sn": 2.792
+   },
+   {
+    "cumle": "v15",
+    "olay": "ana_60_360_3925",
+    "tip": "PAS",
+    "olay_t": 157.0,
+    "kelime_t": 157.23999999999998,
+    "tur": "olay",
+    "etiket_t": 157.07999999999998,
+    "hata_sn": 0.16
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2555",
+    "tip": "PAS",
+    "olay_t": 102.2,
+    "kelime_t": 102.688,
+    "tur": "olay_grup",
+    "etiket_t": 102.28,
+    "hata_sn": 0.408
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2627",
+    "tip": "PAS",
+    "olay_t": 105.08,
+    "kelime_t": 108.167,
+    "tur": "olay_grup",
+    "etiket_t": 105.16,
+    "hata_sn": 3.007
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2813",
+    "tip": "PAS",
+    "olay_t": 112.52,
+    "kelime_t": 112.998,
+    "tur": "olay_grup",
+    "etiket_t": 112.44,
+    "hata_sn": 0.558
+   },
+   {
+    "cumle": "v17",
+    "olay": "ana_60_360_4226",
+    "tip": "PAS",
+    "olay_t": 169.04,
+    "kelime_t": 169.28,
+    "tur": "olay",
+    "etiket_t": 169.2,
+    "hata_sn": 0.08
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_3049",
+    "tip": "PAS",
+    "olay_t": 121.96,
+    "kelime_t": 122.392,
+    "tur": "olay_grup",
+    "etiket_t": 122.2,
+    "hata_sn": 0.192
+   },
+   {
+    "cumle": "v01",
+    "olay": "ana_60_360_1667",
+    "tip": "PAS",
+    "olay_t": 66.68,
+    "kelime_t": 67.175,
+    "tur": "olay_grup",
+    "etiket_t": 67.0,
+    "hata_sn": 0.175
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2692",
+    "tip": "PAS",
+    "olay_t": 107.68,
+    "kelime_t": 108.167,
+    "tur": "olay_grup",
+    "etiket_t": 108.0,
+    "hata_sn": 0.167
+   },
+   {
+    "cumle": "v02",
+    "olay": "ana_60_360_1729",
+    "tip": "PAS",
+    "olay_t": 69.16,
+    "kelime_t": 70.92,
+    "tur": "olay",
+    "etiket_t": 69.48,
+    "hata_sn": 1.44
+   },
+   {
+    "cumle": "v11",
+    "olay": "ana_60_360_3265",
+    "tip": "PAS",
+    "olay_t": 130.6,
+    "kelime_t": 130.8,
+    "tur": "olay",
+    "etiket_t": 130.24,
+    "hata_sn": 0.56
+   },
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3137",
+    "tip": "PAS",
+    "olay_t": 125.48,
+    "kelime_t": 126.448,
+    "tur": "olay_grup",
+    "etiket_t": 125.84,
+    "hata_sn": 0.608
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2751",
+    "tip": "PAS",
+    "olay_t": 110.04,
+    "kelime_t": 112.998,
+    "tur": "olay_grup",
+    "etiket_t": 110.44,
+    "hata_sn": 2.558
+   },
+   {
+    "cumle": "v05",
+    "olay": "ana_60_360_2259",
+    "tip": "PAS",
+    "olay_t": 90.36,
+    "kelime_t": 90.59,
+    "tur": "olay",
+    "etiket_t": 90.84,
+    "hata_sn": -0.25
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2476",
+    "tip": "PAS",
+    "olay_t": 99.04,
+    "kelime_t": 102.688,
+    "tur": "olay_grup",
+    "etiket_t": 99.56,
+    "hata_sn": 3.128
+   },
+   {
+    "cumle": "v13",
+    "olay": "ana_60_360_3635",
+    "tip": "PAS",
+    "olay_t": 145.4,
+    "kelime_t": 147.407,
+    "tur": "olay_grup",
+    "etiket_t": 146.04,
+    "hata_sn": 1.367
+   },
+   {
+    "cumle": "v18",
+    "olay": "ana_60_360_4450",
+    "tip": "PAS",
+    "olay_t": 178.0,
+    "kelime_t": 178.23,
+    "tur": "olay",
+    "etiket_t": 177.2,
+    "hata_sn": 1.03
+   }
+  ],
+  "gelistirme|son|0.4": [
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3076",
+    "tip": "PAS",
+    "olay_t": 123.04,
+    "kelime_t": 126.649,
+    "tur": "olay_grup",
+    "etiket_t": 123.04,
+    "hata_sn": 3.609
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_2991",
+    "tip": "PAS",
+    "olay_t": 119.64,
+    "kelime_t": 122.595,
+    "tur": "olay_grup",
+    "etiket_t": 119.6,
+    "hata_sn": 2.995
+   },
+   {
+    "cumle": "v15",
+    "olay": "ana_60_360_3925",
+    "tip": "PAS",
+    "olay_t": 157.0,
+    "kelime_t": 157.44,
+    "tur": "olay",
+    "etiket_t": 157.07999999999998,
+    "hata_sn": 0.36
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2555",
+    "tip": "PAS",
+    "olay_t": 102.2,
+    "kelime_t": 102.892,
+    "tur": "olay_grup",
+    "etiket_t": 102.28,
+    "hata_sn": 0.612
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2627",
+    "tip": "PAS",
+    "olay_t": 105.08,
+    "kelime_t": 108.368,
+    "tur": "olay_grup",
+    "etiket_t": 105.16,
+    "hata_sn": 3.208
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2813",
+    "tip": "PAS",
+    "olay_t": 112.52,
+    "kelime_t": 113.199,
+    "tur": "olay_grup",
+    "etiket_t": 112.44,
+    "hata_sn": 0.759
+   },
+   {
+    "cumle": "v17",
+    "olay": "ana_60_360_4226",
+    "tip": "PAS",
+    "olay_t": 169.04,
+    "kelime_t": 169.48,
+    "tur": "olay",
+    "etiket_t": 169.2,
+    "hata_sn": 0.28
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_3049",
+    "tip": "PAS",
+    "olay_t": 121.96,
+    "kelime_t": 122.595,
+    "tur": "olay_grup",
+    "etiket_t": 122.2,
+    "hata_sn": 0.395
+   },
+   {
+    "cumle": "v01",
+    "olay": "ana_60_360_1667",
+    "tip": "PAS",
+    "olay_t": 66.68,
+    "kelime_t": 67.374,
+    "tur": "olay_grup",
+    "etiket_t": 67.0,
+    "hata_sn": 0.374
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2692",
+    "tip": "PAS",
+    "olay_t": 107.68,
+    "kelime_t": 108.368,
+    "tur": "olay_grup",
+    "etiket_t": 108.0,
+    "hata_sn": 0.368
+   },
+   {
+    "cumle": "v02",
+    "olay": "ana_60_360_1729",
+    "tip": "PAS",
+    "olay_t": 69.16,
+    "kelime_t": 71.12,
+    "tur": "olay",
+    "etiket_t": 69.48,
+    "hata_sn": 1.64
+   },
+   {
+    "cumle": "v11",
+    "olay": "ana_60_360_3265",
+    "tip": "PAS",
+    "olay_t": 130.6,
+    "kelime_t": 131.0,
+    "tur": "olay",
+    "etiket_t": 130.24,
+    "hata_sn": 0.76
+   },
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3137",
+    "tip": "PAS",
+    "olay_t": 125.48,
+    "kelime_t": 126.649,
+    "tur": "olay_grup",
+    "etiket_t": 125.84,
+    "hata_sn": 0.809
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2751",
+    "tip": "PAS",
+    "olay_t": 110.04,
+    "kelime_t": 113.199,
+    "tur": "olay_grup",
+    "etiket_t": 110.44,
+    "hata_sn": 2.759
+   },
+   {
+    "cumle": "v05",
+    "olay": "ana_60_360_2259",
+    "tip": "PAS",
+    "olay_t": 90.36,
+    "kelime_t": 90.80000000000001,
+    "tur": "olay",
+    "etiket_t": 90.84,
+    "hata_sn": -0.04
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2476",
+    "tip": "PAS",
+    "olay_t": 99.04,
+    "kelime_t": 102.892,
+    "tur": "olay_grup",
+    "etiket_t": 99.56,
+    "hata_sn": 3.332
+   },
+   {
+    "cumle": "v13",
+    "olay": "ana_60_360_3635",
+    "tip": "PAS",
+    "olay_t": 145.4,
+    "kelime_t": 147.607,
+    "tur": "olay_grup",
+    "etiket_t": 146.04,
+    "hata_sn": 1.567
+   },
+   {
+    "cumle": "v18",
+    "olay": "ana_60_360_4450",
+    "tip": "PAS",
+    "olay_t": 178.0,
+    "kelime_t": 178.44,
+    "tur": "olay",
+    "etiket_t": 177.2,
+    "hata_sn": 1.24
+   }
+  ],
+  "gelistirme|son|0.6": [
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3076",
+    "tip": "PAS",
+    "olay_t": 123.04,
+    "kelime_t": 126.851,
+    "tur": "olay_grup",
+    "etiket_t": 123.04,
+    "hata_sn": 3.811
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_2991",
+    "tip": "PAS",
+    "olay_t": 119.64,
+    "kelime_t": 122.802,
+    "tur": "olay_grup",
+    "etiket_t": 119.6,
+    "hata_sn": 3.202
+   },
+   {
+    "cumle": "v15",
+    "olay": "ana_60_360_3925",
+    "tip": "PAS",
+    "olay_t": 157.0,
+    "kelime_t": 157.64,
+    "tur": "olay",
+    "etiket_t": 157.07999999999998,
+    "hata_sn": 0.56
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2555",
+    "tip": "PAS",
+    "olay_t": 102.2,
+    "kelime_t": 103.09,
+    "tur": "olay_grup",
+    "etiket_t": 102.28,
+    "hata_sn": 0.81
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2627",
+    "tip": "PAS",
+    "olay_t": 105.08,
+    "kelime_t": 108.56700000000001,
+    "tur": "olay_grup",
+    "etiket_t": 105.16,
+    "hata_sn": 3.407
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2813",
+    "tip": "PAS",
+    "olay_t": 112.52,
+    "kelime_t": 113.396,
+    "tur": "olay_grup",
+    "etiket_t": 112.44,
+    "hata_sn": 0.956
+   },
+   {
+    "cumle": "v17",
+    "olay": "ana_60_360_4226",
+    "tip": "PAS",
+    "olay_t": 169.04,
+    "kelime_t": 169.67,
+    "tur": "olay",
+    "etiket_t": 169.2,
+    "hata_sn": 0.47
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_3049",
+    "tip": "PAS",
+    "olay_t": 121.96,
+    "kelime_t": 122.802,
+    "tur": "olay_grup",
+    "etiket_t": 122.2,
+    "hata_sn": 0.602
+   },
+   {
+    "cumle": "v01",
+    "olay": "ana_60_360_1667",
+    "tip": "PAS",
+    "olay_t": 66.68,
+    "kelime_t": 67.574,
+    "tur": "olay_grup",
+    "etiket_t": 67.0,
+    "hata_sn": 0.574
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2692",
+    "tip": "PAS",
+    "olay_t": 107.68,
+    "kelime_t": 108.56700000000001,
+    "tur": "olay_grup",
+    "etiket_t": 108.0,
+    "hata_sn": 0.567
+   },
+   {
+    "cumle": "v02",
+    "olay": "ana_60_360_1729",
+    "tip": "PAS",
+    "olay_t": 69.16,
+    "kelime_t": 71.32000000000001,
+    "tur": "olay",
+    "etiket_t": 69.48,
+    "hata_sn": 1.84
+   },
+   {
+    "cumle": "v11",
+    "olay": "ana_60_360_3265",
+    "tip": "PAS",
+    "olay_t": 130.6,
+    "kelime_t": 131.2,
+    "tur": "olay",
+    "etiket_t": 130.24,
+    "hata_sn": 0.96
+   },
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3137",
+    "tip": "PAS",
+    "olay_t": 125.48,
+    "kelime_t": 126.851,
+    "tur": "olay_grup",
+    "etiket_t": 125.84,
+    "hata_sn": 1.011
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2751",
+    "tip": "PAS",
+    "olay_t": 110.04,
+    "kelime_t": 113.396,
+    "tur": "olay_grup",
+    "etiket_t": 110.44,
+    "hata_sn": 2.956
+   },
+   {
+    "cumle": "v05",
+    "olay": "ana_60_360_2259",
+    "tip": "PAS",
+    "olay_t": 90.36,
+    "kelime_t": 91.0,
+    "tur": "olay",
+    "etiket_t": 90.84,
+    "hata_sn": 0.16
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2476",
+    "tip": "PAS",
+    "olay_t": 99.04,
+    "kelime_t": 103.09,
+    "tur": "olay_grup",
+    "etiket_t": 99.56,
+    "hata_sn": 3.53
+   },
+   {
+    "cumle": "v13",
+    "olay": "ana_60_360_3635",
+    "tip": "PAS",
+    "olay_t": 145.4,
+    "kelime_t": 147.80800000000002,
+    "tur": "olay_grup",
+    "etiket_t": 146.04,
+    "hata_sn": 1.768
+   },
+   {
+    "cumle": "v18",
+    "olay": "ana_60_360_4450",
+    "tip": "PAS",
+    "olay_t": 178.0,
+    "kelime_t": 178.64,
+    "tur": "olay",
+    "etiket_t": 177.2,
+    "hata_sn": 1.44
+   }
+  ],
+  "gelistirme|son|0.8": [
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3076",
+    "tip": "PAS",
+    "olay_t": 123.04,
+    "kelime_t": 127.06,
+    "tur": "olay_grup",
+    "etiket_t": 123.04,
+    "hata_sn": 4.02
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_2991",
+    "tip": "PAS",
+    "olay_t": 119.64,
+    "kelime_t": 122.992,
+    "tur": "olay_grup",
+    "etiket_t": 119.6,
+    "hata_sn": 3.392
+   },
+   {
+    "cumle": "v15",
+    "olay": "ana_60_360_3925",
+    "tip": "PAS",
+    "olay_t": 157.0,
+    "kelime_t": 157.84,
+    "tur": "olay",
+    "etiket_t": 157.07999999999998,
+    "hata_sn": 0.76
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2555",
+    "tip": "PAS",
+    "olay_t": 102.2,
+    "kelime_t": 103.297,
+    "tur": "olay_grup",
+    "etiket_t": 102.28,
+    "hata_sn": 1.017
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2627",
+    "tip": "PAS",
+    "olay_t": 105.08,
+    "kelime_t": 108.76700000000001,
+    "tur": "olay_grup",
+    "etiket_t": 105.16,
+    "hata_sn": 3.607
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2813",
+    "tip": "PAS",
+    "olay_t": 112.52,
+    "kelime_t": 113.595,
+    "tur": "olay_grup",
+    "etiket_t": 112.44,
+    "hata_sn": 1.155
+   },
+   {
+    "cumle": "v17",
+    "olay": "ana_60_360_4226",
+    "tip": "PAS",
+    "olay_t": 169.04,
+    "kelime_t": 169.88,
+    "tur": "olay",
+    "etiket_t": 169.2,
+    "hata_sn": 0.68
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_3049",
+    "tip": "PAS",
+    "olay_t": 121.96,
+    "kelime_t": 122.992,
+    "tur": "olay_grup",
+    "etiket_t": 122.2,
+    "hata_sn": 0.792
+   },
+   {
+    "cumle": "v01",
+    "olay": "ana_60_360_1667",
+    "tip": "PAS",
+    "olay_t": 66.68,
+    "kelime_t": 67.774,
+    "tur": "olay_grup",
+    "etiket_t": 67.0,
+    "hata_sn": 0.774
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2692",
+    "tip": "PAS",
+    "olay_t": 107.68,
+    "kelime_t": 108.76700000000001,
+    "tur": "olay_grup",
+    "etiket_t": 108.0,
+    "hata_sn": 0.767
+   },
+   {
+    "cumle": "v02",
+    "olay": "ana_60_360_1729",
+    "tip": "PAS",
+    "olay_t": 69.16,
+    "kelime_t": 71.52000000000001,
+    "tur": "olay",
+    "etiket_t": 69.48,
+    "hata_sn": 2.04
+   },
+   {
+    "cumle": "v11",
+    "olay": "ana_60_360_3265",
+    "tip": "PAS",
+    "olay_t": 130.6,
+    "kelime_t": 131.4,
+    "tur": "olay",
+    "etiket_t": 130.24,
+    "hata_sn": 1.16
+   },
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3137",
+    "tip": "PAS",
+    "olay_t": 125.48,
+    "kelime_t": 127.06,
+    "tur": "olay_grup",
+    "etiket_t": 125.84,
+    "hata_sn": 1.22
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2751",
+    "tip": "PAS",
+    "olay_t": 110.04,
+    "kelime_t": 113.595,
+    "tur": "olay_grup",
+    "etiket_t": 110.44,
+    "hata_sn": 3.155
+   },
+   {
+    "cumle": "v05",
+    "olay": "ana_60_360_2259",
+    "tip": "PAS",
+    "olay_t": 90.36,
+    "kelime_t": 91.19,
+    "tur": "olay",
+    "etiket_t": 90.84,
+    "hata_sn": 0.35
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2476",
+    "tip": "PAS",
+    "olay_t": 99.04,
+    "kelime_t": 103.297,
+    "tur": "olay_grup",
+    "etiket_t": 99.56,
+    "hata_sn": 3.737
+   },
+   {
+    "cumle": "v13",
+    "olay": "ana_60_360_3635",
+    "tip": "PAS",
+    "olay_t": 145.4,
+    "kelime_t": 148.008,
+    "tur": "olay_grup",
+    "etiket_t": 146.04,
+    "hata_sn": 1.968
+   },
+   {
+    "cumle": "v18",
+    "olay": "ana_60_360_4450",
+    "tip": "PAS",
+    "olay_t": 178.0,
+    "kelime_t": 178.84,
+    "tur": "olay",
+    "etiket_t": 177.2,
+    "hata_sn": 1.64
+   }
+  ],
+  "gelistirme|ilk|0.2": [
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3076",
+    "tip": "PAS",
+    "olay_t": 123.04,
+    "kelime_t": 123.53999999999999,
+    "tur": "olay_grup",
+    "etiket_t": 123.04,
+    "hata_sn": 0.5
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_2991",
+    "tip": "PAS",
+    "olay_t": 119.64,
+    "kelime_t": 119.163,
+    "tur": "olay_grup",
+    "etiket_t": 119.6,
+    "hata_sn": -0.437
+   },
+   {
+    "cumle": "v15",
+    "olay": "ana_60_360_3925",
+    "tip": "PAS",
+    "olay_t": 157.0,
+    "kelime_t": 157.23999999999998,
+    "tur": "olay",
+    "etiket_t": 157.07999999999998,
+    "hata_sn": 0.16
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2555",
+    "tip": "PAS",
+    "olay_t": 102.2,
+    "kelime_t": 99.53099999999999,
+    "tur": "olay_grup",
+    "etiket_t": 102.28,
+    "hata_sn": -2.749
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2627",
+    "tip": "PAS",
+    "olay_t": 105.08,
+    "kelime_t": 105.56700000000001,
+    "tur": "olay_grup",
+    "etiket_t": 105.16,
+    "hata_sn": 0.407
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2813",
+    "tip": "PAS",
+    "olay_t": 112.52,
+    "kelime_t": 110.515,
+    "tur": "olay_grup",
+    "etiket_t": 112.44,
+    "hata_sn": -1.925
+   },
+   {
+    "cumle": "v17",
+    "olay": "ana_60_360_4226",
+    "tip": "PAS",
+    "olay_t": 169.04,
+    "kelime_t": 169.28,
+    "tur": "olay",
+    "etiket_t": 169.2,
+    "hata_sn": 0.08
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_3049",
+    "tip": "PAS",
+    "olay_t": 121.96,
+    "kelime_t": 119.163,
+    "tur": "olay_grup",
+    "etiket_t": 122.2,
+    "hata_sn": -3.037
+   },
+   {
+    "cumle": "v01",
+    "olay": "ana_60_360_1667",
+    "tip": "PAS",
+    "olay_t": 66.68,
+    "kelime_t": 65.135,
+    "tur": "olay_grup",
+    "etiket_t": 67.0,
+    "hata_sn": -1.865
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2692",
+    "tip": "PAS",
+    "olay_t": 107.68,
+    "kelime_t": 105.56700000000001,
+    "tur": "olay_grup",
+    "etiket_t": 108.0,
+    "hata_sn": -2.433
+   },
+   {
+    "cumle": "v02",
+    "olay": "ana_60_360_1729",
+    "tip": "PAS",
+    "olay_t": 69.16,
+    "kelime_t": 69.4,
+    "tur": "olay",
+    "etiket_t": 69.48,
+    "hata_sn": -0.08
+   },
+   {
+    "cumle": "v11",
+    "olay": "ana_60_360_3265",
+    "tip": "PAS",
+    "olay_t": 130.6,
+    "kelime_t": 130.8,
+    "tur": "olay",
+    "etiket_t": 130.24,
+    "hata_sn": 0.56
+   },
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3137",
+    "tip": "PAS",
+    "olay_t": 125.48,
+    "kelime_t": 123.53999999999999,
+    "tur": "olay_grup",
+    "etiket_t": 125.84,
+    "hata_sn": -2.3
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2751",
+    "tip": "PAS",
+    "olay_t": 110.04,
+    "kelime_t": 110.515,
+    "tur": "olay_grup",
+    "etiket_t": 110.44,
+    "hata_sn": 0.075
+   },
+   {
+    "cumle": "v05",
+    "olay": "ana_60_360_2259",
+    "tip": "PAS",
+    "olay_t": 90.36,
+    "kelime_t": 90.60000000000001,
+    "tur": "olay",
+    "etiket_t": 90.84,
+    "hata_sn": -0.24
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2476",
+    "tip": "PAS",
+    "olay_t": 99.04,
+    "kelime_t": 99.53099999999999,
+    "tur": "olay_grup",
+    "etiket_t": 99.56,
+    "hata_sn": -0.029
+   },
+   {
+    "cumle": "v13",
+    "olay": "ana_60_360_3635",
+    "tip": "PAS",
+    "olay_t": 145.4,
+    "kelime_t": 145.887,
+    "tur": "olay_grup",
+    "etiket_t": 146.04,
+    "hata_sn": -0.153
+   },
+   {
+    "cumle": "v18",
+    "olay": "ana_60_360_4450",
+    "tip": "PAS",
+    "olay_t": 178.0,
+    "kelime_t": 178.23999999999998,
+    "tur": "olay",
+    "etiket_t": 177.2,
+    "hata_sn": 1.04
+   }
+  ],
+  "gelistirme|ilk|0.4": [
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3076",
+    "tip": "PAS",
+    "olay_t": 123.04,
+    "kelime_t": 123.729,
+    "tur": "olay_grup",
+    "etiket_t": 123.04,
+    "hata_sn": 0.689
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_2991",
+    "tip": "PAS",
+    "olay_t": 119.64,
+    "kelime_t": 119.36200000000001,
+    "tur": "olay_grup",
+    "etiket_t": 119.6,
+    "hata_sn": -0.238
+   },
+   {
+    "cumle": "v15",
+    "olay": "ana_60_360_3925",
+    "tip": "PAS",
+    "olay_t": 157.0,
+    "kelime_t": 157.43,
+    "tur": "olay",
+    "etiket_t": 157.07999999999998,
+    "hata_sn": 0.35
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2555",
+    "tip": "PAS",
+    "olay_t": 102.2,
+    "kelime_t": 99.729,
+    "tur": "olay_grup",
+    "etiket_t": 102.28,
+    "hata_sn": -2.551
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2627",
+    "tip": "PAS",
+    "olay_t": 105.08,
+    "kelime_t": 105.76700000000001,
+    "tur": "olay_grup",
+    "etiket_t": 105.16,
+    "hata_sn": 0.607
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2813",
+    "tip": "PAS",
+    "olay_t": 112.52,
+    "kelime_t": 110.715,
+    "tur": "olay_grup",
+    "etiket_t": 112.44,
+    "hata_sn": -1.725
+   },
+   {
+    "cumle": "v17",
+    "olay": "ana_60_360_4226",
+    "tip": "PAS",
+    "olay_t": 169.04,
+    "kelime_t": 169.48,
+    "tur": "olay",
+    "etiket_t": 169.2,
+    "hata_sn": 0.28
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_3049",
+    "tip": "PAS",
+    "olay_t": 121.96,
+    "kelime_t": 119.36200000000001,
+    "tur": "olay_grup",
+    "etiket_t": 122.2,
+    "hata_sn": -2.838
+   },
+   {
+    "cumle": "v01",
+    "olay": "ana_60_360_1667",
+    "tip": "PAS",
+    "olay_t": 66.68,
+    "kelime_t": 65.33000000000001,
+    "tur": "olay_grup",
+    "etiket_t": 67.0,
+    "hata_sn": -1.67
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2692",
+    "tip": "PAS",
+    "olay_t": 107.68,
+    "kelime_t": 105.76700000000001,
+    "tur": "olay_grup",
+    "etiket_t": 108.0,
+    "hata_sn": -2.233
+   },
+   {
+    "cumle": "v02",
+    "olay": "ana_60_360_1729",
+    "tip": "PAS",
+    "olay_t": 69.16,
+    "kelime_t": 69.60000000000001,
+    "tur": "olay",
+    "etiket_t": 69.48,
+    "hata_sn": 0.12
+   },
+   {
+    "cumle": "v11",
+    "olay": "ana_60_360_3265",
+    "tip": "PAS",
+    "olay_t": 130.6,
+    "kelime_t": 131.0,
+    "tur": "olay",
+    "etiket_t": 130.24,
+    "hata_sn": 0.76
+   },
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3137",
+    "tip": "PAS",
+    "olay_t": 125.48,
+    "kelime_t": 123.729,
+    "tur": "olay_grup",
+    "etiket_t": 125.84,
+    "hata_sn": -2.111
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2751",
+    "tip": "PAS",
+    "olay_t": 110.04,
+    "kelime_t": 110.715,
+    "tur": "olay_grup",
+    "etiket_t": 110.44,
+    "hata_sn": 0.275
+   },
+   {
+    "cumle": "v05",
+    "olay": "ana_60_360_2259",
+    "tip": "PAS",
+    "olay_t": 90.36,
+    "kelime_t": 90.80000000000001,
+    "tur": "olay",
+    "etiket_t": 90.84,
+    "hata_sn": -0.04
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2476",
+    "tip": "PAS",
+    "olay_t": 99.04,
+    "kelime_t": 99.729,
+    "tur": "olay_grup",
+    "etiket_t": 99.56,
+    "hata_sn": 0.169
+   },
+   {
+    "cumle": "v13",
+    "olay": "ana_60_360_3635",
+    "tip": "PAS",
+    "olay_t": 145.4,
+    "kelime_t": 146.08800000000002,
+    "tur": "olay_grup",
+    "etiket_t": 146.04,
+    "hata_sn": 0.048
+   },
+   {
+    "cumle": "v18",
+    "olay": "ana_60_360_4450",
+    "tip": "PAS",
+    "olay_t": 178.0,
+    "kelime_t": 178.44,
+    "tur": "olay",
+    "etiket_t": 177.2,
+    "hata_sn": 1.24
+   }
+  ],
+  "gelistirme|ilk|0.6": [
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3076",
+    "tip": "PAS",
+    "olay_t": 123.04,
+    "kelime_t": 123.938,
+    "tur": "olay_grup",
+    "etiket_t": 123.04,
+    "hata_sn": 0.898
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_2991",
+    "tip": "PAS",
+    "olay_t": 119.64,
+    "kelime_t": 119.55199999999999,
+    "tur": "olay_grup",
+    "etiket_t": 119.6,
+    "hata_sn": -0.048
+   },
+   {
+    "cumle": "v15",
+    "olay": "ana_60_360_3925",
+    "tip": "PAS",
+    "olay_t": 157.0,
+    "kelime_t": 157.64,
+    "tur": "olay",
+    "etiket_t": 157.07999999999998,
+    "hata_sn": 0.56
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2555",
+    "tip": "PAS",
+    "olay_t": 102.2,
+    "kelime_t": 99.931,
+    "tur": "olay_grup",
+    "etiket_t": 102.28,
+    "hata_sn": -2.349
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2627",
+    "tip": "PAS",
+    "olay_t": 105.08,
+    "kelime_t": 105.977,
+    "tur": "olay_grup",
+    "etiket_t": 105.16,
+    "hata_sn": 0.817
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2813",
+    "tip": "PAS",
+    "olay_t": 112.52,
+    "kelime_t": 110.917,
+    "tur": "olay_grup",
+    "etiket_t": 112.44,
+    "hata_sn": -1.523
+   },
+   {
+    "cumle": "v17",
+    "olay": "ana_60_360_4226",
+    "tip": "PAS",
+    "olay_t": 169.04,
+    "kelime_t": 169.67,
+    "tur": "olay",
+    "etiket_t": 169.2,
+    "hata_sn": 0.47
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_3049",
+    "tip": "PAS",
+    "olay_t": 121.96,
+    "kelime_t": 119.55199999999999,
+    "tur": "olay_grup",
+    "etiket_t": 122.2,
+    "hata_sn": -2.648
+   },
+   {
+    "cumle": "v01",
+    "olay": "ana_60_360_1667",
+    "tip": "PAS",
+    "olay_t": 66.68,
+    "kelime_t": 65.535,
+    "tur": "olay_grup",
+    "etiket_t": 67.0,
+    "hata_sn": -1.465
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2692",
+    "tip": "PAS",
+    "olay_t": 107.68,
+    "kelime_t": 105.977,
+    "tur": "olay_grup",
+    "etiket_t": 108.0,
+    "hata_sn": -2.023
+   },
+   {
+    "cumle": "v02",
+    "olay": "ana_60_360_1729",
+    "tip": "PAS",
+    "olay_t": 69.16,
+    "kelime_t": 69.80000000000001,
+    "tur": "olay",
+    "etiket_t": 69.48,
+    "hata_sn": 0.32
+   },
+   {
+    "cumle": "v11",
+    "olay": "ana_60_360_3265",
+    "tip": "PAS",
+    "olay_t": 130.6,
+    "kelime_t": 131.2,
+    "tur": "olay",
+    "etiket_t": 130.24,
+    "hata_sn": 0.96
+   },
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3137",
+    "tip": "PAS",
+    "olay_t": 125.48,
+    "kelime_t": 123.938,
+    "tur": "olay_grup",
+    "etiket_t": 125.84,
+    "hata_sn": -1.902
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2751",
+    "tip": "PAS",
+    "olay_t": 110.04,
+    "kelime_t": 110.917,
+    "tur": "olay_grup",
+    "etiket_t": 110.44,
+    "hata_sn": 0.477
+   },
+   {
+    "cumle": "v05",
+    "olay": "ana_60_360_2259",
+    "tip": "PAS",
+    "olay_t": 90.36,
+    "kelime_t": 91.0,
+    "tur": "olay",
+    "etiket_t": 90.84,
+    "hata_sn": 0.16
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2476",
+    "tip": "PAS",
+    "olay_t": 99.04,
+    "kelime_t": 99.931,
+    "tur": "olay_grup",
+    "etiket_t": 99.56,
+    "hata_sn": 0.371
+   },
+   {
+    "cumle": "v13",
+    "olay": "ana_60_360_3635",
+    "tip": "PAS",
+    "olay_t": 145.4,
+    "kelime_t": 146.288,
+    "tur": "olay_grup",
+    "etiket_t": 146.04,
+    "hata_sn": 0.248
+   },
+   {
+    "cumle": "v18",
+    "olay": "ana_60_360_4450",
+    "tip": "PAS",
+    "olay_t": 178.0,
+    "kelime_t": 178.64,
+    "tur": "olay",
+    "etiket_t": 177.2,
+    "hata_sn": 1.44
+   }
+  ],
+  "gelistirme|ilk|0.8": [
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3076",
+    "tip": "PAS",
+    "olay_t": 123.04,
+    "kelime_t": 124.129,
+    "tur": "olay_grup",
+    "etiket_t": 123.04,
+    "hata_sn": 1.089
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_2991",
+    "tip": "PAS",
+    "olay_t": 119.64,
+    "kelime_t": 119.762,
+    "tur": "olay_grup",
+    "etiket_t": 119.6,
+    "hata_sn": 0.162
+   },
+   {
+    "cumle": "v15",
+    "olay": "ana_60_360_3925",
+    "tip": "PAS",
+    "olay_t": 157.0,
+    "kelime_t": 157.84,
+    "tur": "olay",
+    "etiket_t": 157.07999999999998,
+    "hata_sn": 0.76
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2555",
+    "tip": "PAS",
+    "olay_t": 102.2,
+    "kelime_t": 100.13000000000001,
+    "tur": "olay_grup",
+    "etiket_t": 102.28,
+    "hata_sn": -2.15
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2627",
+    "tip": "PAS",
+    "olay_t": 105.08,
+    "kelime_t": 106.167,
+    "tur": "olay_grup",
+    "etiket_t": 105.16,
+    "hata_sn": 1.007
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2813",
+    "tip": "PAS",
+    "olay_t": 112.52,
+    "kelime_t": 111.119,
+    "tur": "olay_grup",
+    "etiket_t": 112.44,
+    "hata_sn": -1.321
+   },
+   {
+    "cumle": "v17",
+    "olay": "ana_60_360_4226",
+    "tip": "PAS",
+    "olay_t": 169.04,
+    "kelime_t": 169.88,
+    "tur": "olay",
+    "etiket_t": 169.2,
+    "hata_sn": 0.68
+   },
+   {
+    "cumle": "v09",
+    "olay": "ana_60_360_3049",
+    "tip": "PAS",
+    "olay_t": 121.96,
+    "kelime_t": 119.762,
+    "tur": "olay_grup",
+    "etiket_t": 122.2,
+    "hata_sn": -2.438
+   },
+   {
+    "cumle": "v01",
+    "olay": "ana_60_360_1667",
+    "tip": "PAS",
+    "olay_t": 66.68,
+    "kelime_t": 65.734,
+    "tur": "olay_grup",
+    "etiket_t": 67.0,
+    "hata_sn": -1.266
+   },
+   {
+    "cumle": "v07",
+    "olay": "ana_60_360_2692",
+    "tip": "PAS",
+    "olay_t": 107.68,
+    "kelime_t": 106.167,
+    "tur": "olay_grup",
+    "etiket_t": 108.0,
+    "hata_sn": -1.833
+   },
+   {
+    "cumle": "v02",
+    "olay": "ana_60_360_1729",
+    "tip": "PAS",
+    "olay_t": 69.16,
+    "kelime_t": 69.99,
+    "tur": "olay",
+    "etiket_t": 69.48,
+    "hata_sn": 0.51
+   },
+   {
+    "cumle": "v11",
+    "olay": "ana_60_360_3265",
+    "tip": "PAS",
+    "olay_t": 130.6,
+    "kelime_t": 131.4,
+    "tur": "olay",
+    "etiket_t": 130.24,
+    "hata_sn": 1.16
+   },
+   {
+    "cumle": "v10",
+    "olay": "ana_60_360_3137",
+    "tip": "PAS",
+    "olay_t": 125.48,
+    "kelime_t": 124.129,
+    "tur": "olay_grup",
+    "etiket_t": 125.84,
+    "hata_sn": -1.711
+   },
+   {
+    "cumle": "v08",
+    "olay": "ana_60_360_2751",
+    "tip": "PAS",
+    "olay_t": 110.04,
+    "kelime_t": 111.119,
+    "tur": "olay_grup",
+    "etiket_t": 110.44,
+    "hata_sn": 0.679
+   },
+   {
+    "cumle": "v05",
+    "olay": "ana_60_360_2259",
+    "tip": "PAS",
+    "olay_t": 90.36,
+    "kelime_t": 91.19,
+    "tur": "olay",
+    "etiket_t": 90.84,
+    "hata_sn": 0.35
+   },
+   {
+    "cumle": "v06",
+    "olay": "ana_60_360_2476",
+    "tip": "PAS",
+    "olay_t": 99.04,
+    "kelime_t": 100.13000000000001,
+    "tur": "olay_grup",
+    "etiket_t": 99.56,
+    "hata_sn": 0.57
+   },
+   {
+    "cumle": "v13",
+    "olay": "ana_60_360_3635",
+    "tip": "PAS",
+    "olay_t": 145.4,
+    "kelime_t": 146.487,
+    "tur": "olay_grup",
+    "etiket_t": 146.04,
+    "hata_sn": 0.447
+   },
+   {
+    "cumle": "v18",
+    "olay": "ana_60_360_4450",
+    "tip": "PAS",
+    "olay_t": 178.0,
+    "kelime_t": 178.84,
+    "tur": "olay",
+    "etiket_t": 177.2,
+    "hata_sn": 1.64
+   }
+  ],
+  "dogrulama|son|0.2": [
+   {
+    "cumle": "v22",
+    "olay": "veri_360_540_12569",
+    "tip": "PAS",
+    "olay_t": 502.76,
+    "kelime_t": 507.15000000000003,
+    "tur": "olay_grup",
+    "etiket_t": 502.76,
+    "hata_sn": 4.39
+   },
+   {
+    "cumle": "v24",
+    "olay": "veri_360_540_12874",
+    "tip": "PAS",
+    "olay_t": 514.96,
+    "kelime_t": 517.775,
+    "tur": "olay_grup",
+    "etiket_t": 515.04,
+    "hata_sn": 2.735
+   },
+   {
+    "cumle": "v07",
+    "olay": "veri_360_540_10504",
+    "tip": "PAS",
+    "olay_t": 420.16,
+    "kelime_t": 420.40000000000003,
+    "tur": "olay",
+    "etiket_t": 420.24,
+    "hata_sn": 0.16
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10259",
+    "tip": "PAS",
+    "olay_t": 410.36,
+    "kelime_t": 413.294,
+    "tur": "olay_grup",
+    "etiket_t": 410.48,
+    "hata_sn": 2.814
+   },
+   {
+    "cumle": "v20",
+    "olay": "veri_360_540_12459",
+    "tip": "PAS",
+    "olay_t": 498.36,
+    "kelime_t": 498.85,
+    "tur": "olay_grup",
+    "etiket_t": 498.48,
+    "hata_sn": 0.37
+   },
+   {
+    "cumle": "v05",
+    "olay": "veri_360_540_10056",
+    "tip": "PAS",
+    "olay_t": 402.24,
+    "kelime_t": 402.48,
+    "tur": "olay",
+    "etiket_t": 402.44,
+    "hata_sn": 0.04
+   },
+   {
+    "cumle": "v08",
+    "olay": "veri_360_540_10657",
+    "tip": "PAS",
+    "olay_t": 426.28,
+    "kelime_t": 426.48,
+    "tur": "olay",
+    "etiket_t": 426.48,
+    "hata_sn": 0.0
+   },
+   {
+    "cumle": "v13",
+    "olay": "veri_360_540_11368",
+    "tip": "PAS",
+    "olay_t": 454.72,
+    "kelime_t": 455.19800000000004,
+    "tur": "olay_grup",
+    "etiket_t": 454.96,
+    "hata_sn": 0.238
+   },
+   {
+    "cumle": "v16",
+    "olay": "veri_360_540_11732",
+    "tip": "PAS",
+    "olay_t": 469.28,
+    "kelime_t": 471.41,
+    "tur": "olay",
+    "etiket_t": 469.52,
+    "hata_sn": 1.89
+   },
+   {
+    "cumle": "v20",
+    "olay": "veri_360_540_12371",
+    "tip": "PAS",
+    "olay_t": 494.84,
+    "kelime_t": 498.85,
+    "tur": "olay_grup",
+    "etiket_t": 495.08,
+    "hata_sn": 3.77
+   },
+   {
+    "cumle": "v22",
+    "olay": "veri_360_540_12668",
+    "tip": "PAS",
+    "olay_t": 506.72,
+    "kelime_t": 507.15000000000003,
+    "tur": "olay_grup",
+    "etiket_t": 506.48,
+    "hata_sn": 0.67
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10320",
+    "tip": "PAS",
+    "olay_t": 412.8,
+    "kelime_t": 413.294,
+    "tur": "olay_grup",
+    "etiket_t": 412.52,
+    "hata_sn": 0.774
+   },
+   {
+    "cumle": "v13",
+    "olay": "veri_360_540_11306",
+    "tip": "PAS",
+    "olay_t": 452.24,
+    "kelime_t": 455.19800000000004,
+    "tur": "olay_grup",
+    "etiket_t": 451.76,
+    "hata_sn": 3.438
+   },
+   {
+    "cumle": "v15",
+    "olay": "veri_360_540_11679",
+    "tip": "PAS",
+    "olay_t": 467.16,
+    "kelime_t": 467.65500000000003,
+    "tur": "olay_grup",
+    "etiket_t": 467.72,
+    "hata_sn": -0.065
+   },
+   {
+    "cumle": "v09",
+    "olay": "veri_360_540_10796",
+    "tip": "PAS",
+    "olay_t": 431.84,
+    "kelime_t": 432.339,
+    "tur": "olay_grup",
+    "etiket_t": 432.68,
+    "hata_sn": -0.341
+   },
+   {
+    "cumle": "v23",
+    "olay": "veri_360_540_12736",
+    "tip": "PAS",
+    "olay_t": 509.44,
+    "kelime_t": 513.773,
+    "tur": "olay_grup",
+    "etiket_t": 508.56,
+    "hata_sn": 5.213
+   },
+   {
+    "cumle": "v18",
+    "olay": "veri_360_540_12176",
+    "tip": "TOP KAYBI",
+    "olay_t": 487.04,
+    "kelime_t": 487.26,
+    "tur": "olay",
+    "etiket_t": 486.08,
+    "hata_sn": 1.18
+   }
+  ],
+  "dogrulama|son|0.4": [
+   {
+    "cumle": "v22",
+    "olay": "veri_360_540_12569",
+    "tip": "PAS",
+    "olay_t": 502.76,
+    "kelime_t": 507.359,
+    "tur": "olay_grup",
+    "etiket_t": 502.76,
+    "hata_sn": 4.599
+   },
+   {
+    "cumle": "v24",
+    "olay": "veri_360_540_12874",
+    "tip": "PAS",
+    "olay_t": 514.96,
+    "kelime_t": 517.9739999999999,
+    "tur": "olay_grup",
+    "etiket_t": 515.04,
+    "hata_sn": 2.934
+   },
+   {
+    "cumle": "v07",
+    "olay": "veri_360_540_10504",
+    "tip": "PAS",
+    "olay_t": 420.16,
+    "kelime_t": 420.6,
+    "tur": "olay",
+    "etiket_t": 420.24,
+    "hata_sn": 0.36
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10259",
+    "tip": "PAS",
+    "olay_t": 410.36,
+    "kelime_t": 413.489,
+    "tur": "olay_grup",
+    "etiket_t": 410.48,
+    "hata_sn": 3.009
+   },
+   {
+    "cumle": "v20",
+    "olay": "veri_360_540_12459",
+    "tip": "PAS",
+    "olay_t": 498.36,
+    "kelime_t": 499.048,
+    "tur": "olay_grup",
+    "etiket_t": 498.48,
+    "hata_sn": 0.568
+   },
+   {
+    "cumle": "v05",
+    "olay": "veri_360_540_10056",
+    "tip": "PAS",
+    "olay_t": 402.24,
+    "kelime_t": 402.68,
+    "tur": "olay",
+    "etiket_t": 402.44,
+    "hata_sn": 0.24
+   },
+   {
+    "cumle": "v08",
+    "olay": "veri_360_540_10657",
+    "tip": "PAS",
+    "olay_t": 426.28,
+    "kelime_t": 426.68,
+    "tur": "olay",
+    "etiket_t": 426.48,
+    "hata_sn": 0.2
+   },
+   {
+    "cumle": "v13",
+    "olay": "veri_360_540_11368",
+    "tip": "PAS",
+    "olay_t": 454.72,
+    "kelime_t": 455.394,
+    "tur": "olay_grup",
+    "etiket_t": 454.96,
+    "hata_sn": 0.434
+   },
+   {
+    "cumle": "v16",
+    "olay": "veri_360_540_11732",
+    "tip": "PAS",
+    "olay_t": 469.28,
+    "kelime_t": 471.61,
+    "tur": "olay",
+    "etiket_t": 469.52,
+    "hata_sn": 2.09
+   },
+   {
+    "cumle": "v20",
+    "olay": "veri_360_540_12371",
+    "tip": "PAS",
+    "olay_t": 494.84,
+    "kelime_t": 499.048,
+    "tur": "olay_grup",
+    "etiket_t": 495.08,
+    "hata_sn": 3.968
+   },
+   {
+    "cumle": "v22",
+    "olay": "veri_360_540_12668",
+    "tip": "PAS",
+    "olay_t": 506.72,
+    "kelime_t": 507.359,
+    "tur": "olay_grup",
+    "etiket_t": 506.48,
+    "hata_sn": 0.879
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10320",
+    "tip": "PAS",
+    "olay_t": 412.8,
+    "kelime_t": 413.489,
+    "tur": "olay_grup",
+    "etiket_t": 412.52,
+    "hata_sn": 0.969
+   },
+   {
+    "cumle": "v13",
+    "olay": "veri_360_540_11306",
+    "tip": "PAS",
+    "olay_t": 452.24,
+    "kelime_t": 455.394,
+    "tur": "olay_grup",
+    "etiket_t": 451.76,
+    "hata_sn": 3.634
+   },
+   {
+    "cumle": "v15",
+    "olay": "veri_360_540_11679",
+    "tip": "PAS",
+    "olay_t": 467.16,
+    "kelime_t": 467.864,
+    "tur": "olay_grup",
+    "etiket_t": 467.72,
+    "hata_sn": 0.144
+   },
+   {
+    "cumle": "v09",
+    "olay": "veri_360_540_10796",
+    "tip": "PAS",
+    "olay_t": 431.84,
+    "kelime_t": 432.54,
+    "tur": "olay_grup",
+    "etiket_t": 432.68,
+    "hata_sn": -0.14
+   },
+   {
+    "cumle": "v23",
+    "olay": "veri_360_540_12736",
+    "tip": "PAS",
+    "olay_t": 509.44,
+    "kelime_t": 513.973,
+    "tur": "olay_grup",
+    "etiket_t": 508.56,
+    "hata_sn": 5.413
+   },
+   {
+    "cumle": "v18",
+    "olay": "veri_360_540_12176",
+    "tip": "TOP KAYBI",
+    "olay_t": 487.04,
+    "kelime_t": 487.46,
+    "tur": "olay",
+    "etiket_t": 486.08,
+    "hata_sn": 1.38
+   }
+  ],
+  "dogrulama|son|0.6": [
+   {
+    "cumle": "v21",
+    "olay": "veri_360_540_12569",
+    "tip": "PAS",
+    "olay_t": 502.76,
+    "kelime_t": 507.549,
+    "tur": "olay_grup",
+    "etiket_t": 502.76,
+    "hata_sn": 4.789
+   },
+   {
+    "cumle": "v23",
+    "olay": "veri_360_540_12874",
+    "tip": "PAS",
+    "olay_t": 514.96,
+    "kelime_t": 518.173,
+    "tur": "olay_grup",
+    "etiket_t": 515.04,
+    "hata_sn": 3.133
+   },
+   {
+    "cumle": "v07",
+    "olay": "veri_360_540_10504",
+    "tip": "PAS",
+    "olay_t": 420.16,
+    "kelime_t": 420.8,
+    "tur": "olay",
+    "etiket_t": 420.24,
+    "hata_sn": 0.56
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10259",
+    "tip": "PAS",
+    "olay_t": 410.36,
+    "kelime_t": 413.693,
+    "tur": "olay_grup",
+    "etiket_t": 410.48,
+    "hata_sn": 3.213
+   },
+   {
+    "cumle": "v20",
+    "olay": "veri_360_540_12459",
+    "tip": "PAS",
+    "olay_t": 498.36,
+    "kelime_t": 499.251,
+    "tur": "olay_grup",
+    "etiket_t": 498.48,
+    "hata_sn": 0.771
+   },
+   {
+    "cumle": "v05",
+    "olay": "veri_360_540_10056",
+    "tip": "PAS",
+    "olay_t": 402.24,
+    "kelime_t": 402.88,
+    "tur": "olay",
+    "etiket_t": 402.44,
+    "hata_sn": 0.44
+   },
+   {
+    "cumle": "v08",
+    "olay": "veri_360_540_10657",
+    "tip": "PAS",
+    "olay_t": 426.28,
+    "kelime_t": 426.88,
+    "tur": "olay",
+    "etiket_t": 426.48,
+    "hata_sn": 0.4
+   },
+   {
+    "cumle": "v13",
+    "olay": "veri_360_540_11368",
+    "tip": "PAS",
+    "olay_t": 454.72,
+    "kelime_t": 455.605,
+    "tur": "olay_grup",
+    "etiket_t": 454.96,
+    "hata_sn": 0.645
+   },
+   {
+    "cumle": "v16",
+    "olay": "veri_360_540_11732",
+    "tip": "PAS",
+    "olay_t": 469.28,
+    "kelime_t": 471.81,
+    "tur": "olay",
+    "etiket_t": 469.52,
+    "hata_sn": 2.29
+   },
+   {
+    "cumle": "v20",
+    "olay": "veri_360_540_12371",
+    "tip": "PAS",
+    "olay_t": 494.84,
+    "kelime_t": 499.251,
+    "tur": "olay_grup",
+    "etiket_t": 495.08,
+    "hata_sn": 4.171
+   },
+   {
+    "cumle": "v21",
+    "olay": "veri_360_540_12668",
+    "tip": "PAS",
+    "olay_t": 506.72,
+    "kelime_t": 507.549,
+    "tur": "olay_grup",
+    "etiket_t": 506.48,
+    "hata_sn": 1.069
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10320",
+    "tip": "PAS",
+    "olay_t": 412.8,
+    "kelime_t": 413.693,
+    "tur": "olay_grup",
+    "etiket_t": 412.52,
+    "hata_sn": 1.173
+   },
+   {
+    "cumle": "v13",
+    "olay": "veri_360_540_11306",
+    "tip": "PAS",
+    "olay_t": 452.24,
+    "kelime_t": 455.605,
+    "tur": "olay_grup",
+    "etiket_t": 451.76,
+    "hata_sn": 3.845
+   },
+   {
+    "cumle": "v15",
+    "olay": "veri_360_540_11679",
+    "tip": "PAS",
+    "olay_t": 467.16,
+    "kelime_t": 468.054,
+    "tur": "olay_grup",
+    "etiket_t": 467.72,
+    "hata_sn": 0.334
+   },
+   {
+    "cumle": "v09",
+    "olay": "veri_360_540_10796",
+    "tip": "PAS",
+    "olay_t": 431.84,
+    "kelime_t": 432.73,
+    "tur": "olay_grup",
+    "etiket_t": 432.68,
+    "hata_sn": 0.05
+   },
+   {
+    "cumle": "v22",
+    "olay": "veri_360_540_12736",
+    "tip": "PAS",
+    "olay_t": 509.44,
+    "kelime_t": 514.173,
+    "tur": "olay_grup",
+    "etiket_t": 508.56,
+    "hata_sn": 5.613
+   },
+   {
+    "cumle": "v18",
+    "olay": "veri_360_540_12176",
+    "tip": "TOP KAYBI",
+    "olay_t": 487.04,
+    "kelime_t": 487.65999999999997,
+    "tur": "olay",
+    "etiket_t": 486.08,
+    "hata_sn": 1.58
+   }
+  ],
+  "dogrulama|son|0.8": [
+   {
+    "cumle": "v21",
+    "olay": "veri_360_540_12569",
+    "tip": "PAS",
+    "olay_t": 502.76,
+    "kelime_t": 507.76,
+    "tur": "olay_grup",
+    "etiket_t": 502.76,
+    "hata_sn": 5.0
+   },
+   {
+    "cumle": "v23",
+    "olay": "veri_360_540_12874",
+    "tip": "PAS",
+    "olay_t": 514.96,
+    "kelime_t": 518.384,
+    "tur": "olay_grup",
+    "etiket_t": 515.04,
+    "hata_sn": 3.344
+   },
+   {
+    "cumle": "v07",
+    "olay": "veri_360_540_10504",
+    "tip": "PAS",
+    "olay_t": 420.16,
+    "kelime_t": 420.98999999999995,
+    "tur": "olay",
+    "etiket_t": 420.24,
+    "hata_sn": 0.75
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10259",
+    "tip": "PAS",
+    "olay_t": 410.36,
+    "kelime_t": 413.89300000000003,
+    "tur": "olay_grup",
+    "etiket_t": 410.48,
+    "hata_sn": 3.413
+   },
+   {
+    "cumle": "v20",
+    "olay": "veri_360_540_12459",
+    "tip": "PAS",
+    "olay_t": 498.36,
+    "kelime_t": 499.452,
+    "tur": "olay_grup",
+    "etiket_t": 498.48,
+    "hata_sn": 0.972
+   },
+   {
+    "cumle": "v05",
+    "olay": "veri_360_540_10056",
+    "tip": "PAS",
+    "olay_t": 402.24,
+    "kelime_t": 403.08000000000004,
+    "tur": "olay",
+    "etiket_t": 402.44,
+    "hata_sn": 0.64
+   },
+   {
+    "cumle": "v08",
+    "olay": "veri_360_540_10657",
+    "tip": "PAS",
+    "olay_t": 426.28,
+    "kelime_t": 427.08,
+    "tur": "olay",
+    "etiket_t": 426.48,
+    "hata_sn": 0.6
+   },
+   {
+    "cumle": "v13",
+    "olay": "veri_360_540_11368",
+    "tip": "PAS",
+    "olay_t": 454.72,
+    "kelime_t": 455.79499999999996,
+    "tur": "olay_grup",
+    "etiket_t": 454.96,
+    "hata_sn": 0.835
+   },
+   {
+    "cumle": "v16",
+    "olay": "veri_360_540_11732",
+    "tip": "PAS",
+    "olay_t": 469.28,
+    "kelime_t": 472.01,
+    "tur": "olay",
+    "etiket_t": 469.52,
+    "hata_sn": 2.49
+   },
+   {
+    "cumle": "v20",
+    "olay": "veri_360_540_12371",
+    "tip": "PAS",
+    "olay_t": 494.84,
+    "kelime_t": 499.452,
+    "tur": "olay_grup",
+    "etiket_t": 495.08,
+    "hata_sn": 4.372
+   },
+   {
+    "cumle": "v21",
+    "olay": "veri_360_540_12668",
+    "tip": "PAS",
+    "olay_t": 506.72,
+    "kelime_t": 507.76,
+    "tur": "olay_grup",
+    "etiket_t": 506.48,
+    "hata_sn": 1.28
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10320",
+    "tip": "PAS",
+    "olay_t": 412.8,
+    "kelime_t": 413.89300000000003,
+    "tur": "olay_grup",
+    "etiket_t": 412.52,
+    "hata_sn": 1.373
+   },
+   {
+    "cumle": "v13",
+    "olay": "veri_360_540_11306",
+    "tip": "PAS",
+    "olay_t": 452.24,
+    "kelime_t": 455.79499999999996,
+    "tur": "olay_grup",
+    "etiket_t": 451.76,
+    "hata_sn": 4.035
+   },
+   {
+    "cumle": "v15",
+    "olay": "veri_360_540_11679",
+    "tip": "PAS",
+    "olay_t": 467.16,
+    "kelime_t": 468.26399999999995,
+    "tur": "olay_grup",
+    "etiket_t": 467.72,
+    "hata_sn": 0.544
+   },
+   {
+    "cumle": "v09",
+    "olay": "veri_360_540_10796",
+    "tip": "PAS",
+    "olay_t": 431.84,
+    "kelime_t": 432.93199999999996,
+    "tur": "olay_grup",
+    "etiket_t": 432.68,
+    "hata_sn": 0.252
+   },
+   {
+    "cumle": "v22",
+    "olay": "veri_360_540_12736",
+    "tip": "PAS",
+    "olay_t": 509.44,
+    "kelime_t": 514.373,
+    "tur": "olay_grup",
+    "etiket_t": 508.56,
+    "hata_sn": 5.813
+   },
+   {
+    "cumle": "v18",
+    "olay": "veri_360_540_12176",
+    "tip": "TOP KAYBI",
+    "olay_t": 487.04,
+    "kelime_t": 487.85999999999996,
+    "tur": "olay",
+    "etiket_t": 486.08,
+    "hata_sn": 1.78
+   }
+  ],
+  "dogrulama|ilk|0.2": [
+   {
+    "cumle": "v19",
+    "olay": "veri_360_540_12569",
+    "tip": "PAS",
+    "olay_t": 502.76,
+    "kelime_t": 503.19,
+    "tur": "olay_grup",
+    "etiket_t": 502.76,
+    "hata_sn": 0.43
+   },
+   {
+    "cumle": "v21",
+    "olay": "veri_360_540_12874",
+    "tip": "PAS",
+    "olay_t": 514.96,
+    "kelime_t": 515.454,
+    "tur": "olay_grup",
+    "etiket_t": 515.04,
+    "hata_sn": 0.414
+   },
+   {
+    "cumle": "v07",
+    "olay": "veri_360_540_10504",
+    "tip": "PAS",
+    "olay_t": 420.16,
+    "kelime_t": 420.40000000000003,
+    "tur": "olay",
+    "etiket_t": 420.24,
+    "hata_sn": 0.16
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10259",
+    "tip": "PAS",
+    "olay_t": 410.36,
+    "kelime_t": 410.865,
+    "tur": "olay_grup",
+    "etiket_t": 410.48,
+    "hata_sn": 0.385
+   },
+   {
+    "cumle": "v18",
+    "olay": "veri_360_540_12459",
+    "tip": "PAS",
+    "olay_t": 498.36,
+    "kelime_t": 495.33000000000004,
+    "tur": "olay_grup",
+    "etiket_t": 498.48,
+    "hata_sn": -3.15
+   },
+   {
+    "cumle": "v05",
+    "olay": "veri_360_540_10056",
+    "tip": "PAS",
+    "olay_t": 402.24,
+    "kelime_t": 402.48,
+    "tur": "olay",
+    "etiket_t": 402.44,
+    "hata_sn": 0.04
+   },
+   {
+    "cumle": "v08",
+    "olay": "veri_360_540_10657",
+    "tip": "PAS",
+    "olay_t": 426.28,
+    "kelime_t": 426.48,
+    "tur": "olay",
+    "etiket_t": 426.48,
+    "hata_sn": 0.0
+   },
+   {
+    "cumle": "v12",
+    "olay": "veri_360_540_11368",
+    "tip": "PAS",
+    "olay_t": 454.72,
+    "kelime_t": 452.716,
+    "tur": "olay_grup",
+    "etiket_t": 454.96,
+    "hata_sn": -2.244
+   },
+   {
+    "cumle": "v15",
+    "olay": "veri_360_540_11732",
+    "tip": "PAS",
+    "olay_t": 469.28,
+    "kelime_t": 469.53000000000003,
+    "tur": "olay",
+    "etiket_t": 469.52,
+    "hata_sn": 0.01
+   },
+   {
+    "cumle": "v18",
+    "olay": "veri_360_540_12371",
+    "tip": "PAS",
+    "olay_t": 494.84,
+    "kelime_t": 495.33000000000004,
+    "tur": "olay_grup",
+    "etiket_t": 495.08,
+    "hata_sn": 0.25
+   },
+   {
+    "cumle": "v19",
+    "olay": "veri_360_540_12668",
+    "tip": "PAS",
+    "olay_t": 506.72,
+    "kelime_t": 503.19,
+    "tur": "olay_grup",
+    "etiket_t": 506.48,
+    "hata_sn": -3.29
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10320",
+    "tip": "PAS",
+    "olay_t": 412.8,
+    "kelime_t": 410.865,
+    "tur": "olay_grup",
+    "etiket_t": 412.52,
+    "hata_sn": -1.655
+   },
+   {
+    "cumle": "v12",
+    "olay": "veri_360_540_11306",
+    "tip": "PAS",
+    "olay_t": 452.24,
+    "kelime_t": 452.716,
+    "tur": "olay_grup",
+    "etiket_t": 451.76,
+    "hata_sn": 0.956
+   },
+   {
+    "cumle": "v14",
+    "olay": "veri_360_540_11679",
+    "tip": "PAS",
+    "olay_t": 467.16,
+    "kelime_t": 465.49199999999996,
+    "tur": "olay_grup",
+    "etiket_t": 467.72,
+    "hata_sn": -2.228
+   },
+   {
+    "cumle": "v09",
+    "olay": "veri_360_540_10796",
+    "tip": "PAS",
+    "olay_t": 431.84,
+    "kelime_t": 431.209,
+    "tur": "olay_grup",
+    "etiket_t": 432.68,
+    "hata_sn": -1.471
+   },
+   {
+    "cumle": "v20",
+    "olay": "veri_360_540_12736",
+    "tip": "PAS",
+    "olay_t": 509.44,
+    "kelime_t": 509.93399999999997,
+    "tur": "olay_grup",
+    "etiket_t": 508.56,
+    "hata_sn": 1.374
+   },
+   {
+    "cumle": "v17",
+    "olay": "veri_360_540_12176",
+    "tip": "TOP KAYBI",
+    "olay_t": 487.04,
+    "kelime_t": 487.26,
+    "tur": "olay",
+    "etiket_t": 486.08,
+    "hata_sn": 1.18
+   }
+  ],
+  "dogrulama|ilk|0.4": [
+   {
+    "cumle": "v19",
+    "olay": "veri_360_540_12569",
+    "tip": "PAS",
+    "olay_t": 502.76,
+    "kelime_t": 503.39000000000004,
+    "tur": "olay_grup",
+    "etiket_t": 502.76,
+    "hata_sn": 0.63
+   },
+   {
+    "cumle": "v21",
+    "olay": "veri_360_540_12874",
+    "tip": "PAS",
+    "olay_t": 514.96,
+    "kelime_t": 515.664,
+    "tur": "olay_grup",
+    "etiket_t": 515.04,
+    "hata_sn": 0.624
+   },
+   {
+    "cumle": "v07",
+    "olay": "veri_360_540_10504",
+    "tip": "PAS",
+    "olay_t": 420.16,
+    "kelime_t": 420.6,
+    "tur": "olay",
+    "etiket_t": 420.24,
+    "hata_sn": 0.36
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10259",
+    "tip": "PAS",
+    "olay_t": 410.36,
+    "kelime_t": 411.057,
+    "tur": "olay_grup",
+    "etiket_t": 410.48,
+    "hata_sn": 0.577
+   },
+   {
+    "cumle": "v18",
+    "olay": "veri_360_540_12459",
+    "tip": "PAS",
+    "olay_t": 498.36,
+    "kelime_t": 495.539,
+    "tur": "olay_grup",
+    "etiket_t": 498.48,
+    "hata_sn": -2.941
+   },
+   {
+    "cumle": "v05",
+    "olay": "veri_360_540_10056",
+    "tip": "PAS",
+    "olay_t": 402.24,
+    "kelime_t": 402.68,
+    "tur": "olay",
+    "etiket_t": 402.44,
+    "hata_sn": 0.24
+   },
+   {
+    "cumle": "v08",
+    "olay": "veri_360_540_10657",
+    "tip": "PAS",
+    "olay_t": 426.28,
+    "kelime_t": 426.68,
+    "tur": "olay",
+    "etiket_t": 426.48,
+    "hata_sn": 0.2
+   },
+   {
+    "cumle": "v12",
+    "olay": "veri_360_540_11368",
+    "tip": "PAS",
+    "olay_t": 454.72,
+    "kelime_t": 452.919,
+    "tur": "olay_grup",
+    "etiket_t": 454.96,
+    "hata_sn": -2.041
+   },
+   {
+    "cumle": "v15",
+    "olay": "veri_360_540_11732",
+    "tip": "PAS",
+    "olay_t": 469.28,
+    "kelime_t": 469.73,
+    "tur": "olay",
+    "etiket_t": 469.52,
+    "hata_sn": 0.21
+   },
+   {
+    "cumle": "v18",
+    "olay": "veri_360_540_12371",
+    "tip": "PAS",
+    "olay_t": 494.84,
+    "kelime_t": 495.539,
+    "tur": "olay_grup",
+    "etiket_t": 495.08,
+    "hata_sn": 0.459
+   },
+   {
+    "cumle": "v19",
+    "olay": "veri_360_540_12668",
+    "tip": "PAS",
+    "olay_t": 506.72,
+    "kelime_t": 503.39000000000004,
+    "tur": "olay_grup",
+    "etiket_t": 506.48,
+    "hata_sn": -3.09
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10320",
+    "tip": "PAS",
+    "olay_t": 412.8,
+    "kelime_t": 411.057,
+    "tur": "olay_grup",
+    "etiket_t": 412.52,
+    "hata_sn": -1.463
+   },
+   {
+    "cumle": "v12",
+    "olay": "veri_360_540_11306",
+    "tip": "PAS",
+    "olay_t": 452.24,
+    "kelime_t": 452.919,
+    "tur": "olay_grup",
+    "etiket_t": 451.76,
+    "hata_sn": 1.159
+   },
+   {
+    "cumle": "v14",
+    "olay": "veri_360_540_11679",
+    "tip": "PAS",
+    "olay_t": 467.16,
+    "kelime_t": 465.693,
+    "tur": "olay_grup",
+    "etiket_t": 467.72,
+    "hata_sn": -2.027
+   },
+   {
+    "cumle": "v09",
+    "olay": "veri_360_540_10796",
+    "tip": "PAS",
+    "olay_t": 431.84,
+    "kelime_t": 431.409,
+    "tur": "olay_grup",
+    "etiket_t": 432.68,
+    "hata_sn": -1.271
+   },
+   {
+    "cumle": "v20",
+    "olay": "veri_360_540_12736",
+    "tip": "PAS",
+    "olay_t": 509.44,
+    "kelime_t": 510.133,
+    "tur": "olay_grup",
+    "etiket_t": 508.56,
+    "hata_sn": 1.573
+   },
+   {
+    "cumle": "v17",
+    "olay": "veri_360_540_12176",
+    "tip": "TOP KAYBI",
+    "olay_t": 487.04,
+    "kelime_t": 487.46,
+    "tur": "olay",
+    "etiket_t": 486.08,
+    "hata_sn": 1.38
+   }
+  ],
+  "dogrulama|ilk|0.6": [
+   {
+    "cumle": "v19",
+    "olay": "veri_360_540_12569",
+    "tip": "PAS",
+    "olay_t": 502.76,
+    "kelime_t": 503.589,
+    "tur": "olay_grup",
+    "etiket_t": 502.76,
+    "hata_sn": 0.829
+   },
+   {
+    "cumle": "v21",
+    "olay": "veri_360_540_12874",
+    "tip": "PAS",
+    "olay_t": 514.96,
+    "kelime_t": 515.853,
+    "tur": "olay_grup",
+    "etiket_t": 515.04,
+    "hata_sn": 0.813
+   },
+   {
+    "cumle": "v07",
+    "olay": "veri_360_540_10504",
+    "tip": "PAS",
+    "olay_t": 420.16,
+    "kelime_t": 420.8,
+    "tur": "olay",
+    "etiket_t": 420.24,
+    "hata_sn": 0.56
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10259",
+    "tip": "PAS",
+    "olay_t": 410.36,
+    "kelime_t": 411.26099999999997,
+    "tur": "olay_grup",
+    "etiket_t": 410.48,
+    "hata_sn": 0.781
+   },
+   {
+    "cumle": "v18",
+    "olay": "veri_360_540_12459",
+    "tip": "PAS",
+    "olay_t": 498.36,
+    "kelime_t": 495.73199999999997,
+    "tur": "olay_grup",
+    "etiket_t": 498.48,
+    "hata_sn": -2.748
+   },
+   {
+    "cumle": "v05",
+    "olay": "veri_360_540_10056",
+    "tip": "PAS",
+    "olay_t": 402.24,
+    "kelime_t": 402.88,
+    "tur": "olay",
+    "etiket_t": 402.44,
+    "hata_sn": 0.44
+   },
+   {
+    "cumle": "v08",
+    "olay": "veri_360_540_10657",
+    "tip": "PAS",
+    "olay_t": 426.28,
+    "kelime_t": 426.88,
+    "tur": "olay",
+    "etiket_t": 426.48,
+    "hata_sn": 0.4
+   },
+   {
+    "cumle": "v12",
+    "olay": "veri_360_540_11368",
+    "tip": "PAS",
+    "olay_t": 454.72,
+    "kelime_t": 453.118,
+    "tur": "olay_grup",
+    "etiket_t": 454.96,
+    "hata_sn": -1.842
+   },
+   {
+    "cumle": "v15",
+    "olay": "veri_360_540_11732",
+    "tip": "PAS",
+    "olay_t": 469.28,
+    "kelime_t": 469.93,
+    "tur": "olay",
+    "etiket_t": 469.52,
+    "hata_sn": 0.41
+   },
+   {
+    "cumle": "v18",
+    "olay": "veri_360_540_12371",
+    "tip": "PAS",
+    "olay_t": 494.84,
+    "kelime_t": 495.73199999999997,
+    "tur": "olay_grup",
+    "etiket_t": 495.08,
+    "hata_sn": 0.652
+   },
+   {
+    "cumle": "v19",
+    "olay": "veri_360_540_12668",
+    "tip": "PAS",
+    "olay_t": 506.72,
+    "kelime_t": 503.589,
+    "tur": "olay_grup",
+    "etiket_t": 506.48,
+    "hata_sn": -2.891
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10320",
+    "tip": "PAS",
+    "olay_t": 412.8,
+    "kelime_t": 411.26099999999997,
+    "tur": "olay_grup",
+    "etiket_t": 412.52,
+    "hata_sn": -1.259
+   },
+   {
+    "cumle": "v12",
+    "olay": "veri_360_540_11306",
+    "tip": "PAS",
+    "olay_t": 452.24,
+    "kelime_t": 453.118,
+    "tur": "olay_grup",
+    "etiket_t": 451.76,
+    "hata_sn": 1.358
+   },
+   {
+    "cumle": "v14",
+    "olay": "veri_360_540_11679",
+    "tip": "PAS",
+    "olay_t": 467.16,
+    "kelime_t": 465.90200000000004,
+    "tur": "olay_grup",
+    "etiket_t": 467.72,
+    "hata_sn": -1.818
+   },
+   {
+    "cumle": "v09",
+    "olay": "veri_360_540_10796",
+    "tip": "PAS",
+    "olay_t": 431.84,
+    "kelime_t": 431.611,
+    "tur": "olay_grup",
+    "etiket_t": 432.68,
+    "hata_sn": -1.069
+   },
+   {
+    "cumle": "v20",
+    "olay": "veri_360_540_12736",
+    "tip": "PAS",
+    "olay_t": 509.44,
+    "kelime_t": 510.333,
+    "tur": "olay_grup",
+    "etiket_t": 508.56,
+    "hata_sn": 1.773
+   },
+   {
+    "cumle": "v17",
+    "olay": "veri_360_540_12176",
+    "tip": "TOP KAYBI",
+    "olay_t": 487.04,
+    "kelime_t": 487.65999999999997,
+    "tur": "olay",
+    "etiket_t": 486.08,
+    "hata_sn": 1.58
+   }
+  ],
+  "dogrulama|ilk|0.8": [
+   {
+    "cumle": "v19",
+    "olay": "veri_360_540_12569",
+    "tip": "PAS",
+    "olay_t": 502.76,
+    "kelime_t": 503.799,
+    "tur": "olay_grup",
+    "etiket_t": 502.76,
+    "hata_sn": 1.039
+   },
+   {
+    "cumle": "v21",
+    "olay": "veri_360_540_12874",
+    "tip": "PAS",
+    "olay_t": 514.96,
+    "kelime_t": 516.055,
+    "tur": "olay_grup",
+    "etiket_t": 515.04,
+    "hata_sn": 1.015
+   },
+   {
+    "cumle": "v07",
+    "olay": "veri_360_540_10504",
+    "tip": "PAS",
+    "olay_t": 420.16,
+    "kelime_t": 420.98999999999995,
+    "tur": "olay",
+    "etiket_t": 420.24,
+    "hata_sn": 0.75
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10259",
+    "tip": "PAS",
+    "olay_t": 410.36,
+    "kelime_t": 411.45500000000004,
+    "tur": "olay_grup",
+    "etiket_t": 410.48,
+    "hata_sn": 0.975
+   },
+   {
+    "cumle": "v18",
+    "olay": "veri_360_540_12459",
+    "tip": "PAS",
+    "olay_t": 498.36,
+    "kelime_t": 495.93899999999996,
+    "tur": "olay_grup",
+    "etiket_t": 498.48,
+    "hata_sn": -2.541
+   },
+   {
+    "cumle": "v05",
+    "olay": "veri_360_540_10056",
+    "tip": "PAS",
+    "olay_t": 402.24,
+    "kelime_t": 403.07,
+    "tur": "olay",
+    "etiket_t": 402.44,
+    "hata_sn": 0.63
+   },
+   {
+    "cumle": "v08",
+    "olay": "veri_360_540_10657",
+    "tip": "PAS",
+    "olay_t": 426.28,
+    "kelime_t": 427.08,
+    "tur": "olay",
+    "etiket_t": 426.48,
+    "hata_sn": 0.6
+   },
+   {
+    "cumle": "v12",
+    "olay": "veri_360_540_11368",
+    "tip": "PAS",
+    "olay_t": 454.72,
+    "kelime_t": 453.31600000000003,
+    "tur": "olay_grup",
+    "etiket_t": 454.96,
+    "hata_sn": -1.644
+   },
+   {
+    "cumle": "v15",
+    "olay": "veri_360_540_11732",
+    "tip": "PAS",
+    "olay_t": 469.28,
+    "kelime_t": 470.13,
+    "tur": "olay",
+    "etiket_t": 469.52,
+    "hata_sn": 0.61
+   },
+   {
+    "cumle": "v18",
+    "olay": "veri_360_540_12371",
+    "tip": "PAS",
+    "olay_t": 494.84,
+    "kelime_t": 495.93899999999996,
+    "tur": "olay_grup",
+    "etiket_t": 495.08,
+    "hata_sn": 0.859
+   },
+   {
+    "cumle": "v19",
+    "olay": "veri_360_540_12668",
+    "tip": "PAS",
+    "olay_t": 506.72,
+    "kelime_t": 503.799,
+    "tur": "olay_grup",
+    "etiket_t": 506.48,
+    "hata_sn": -2.681
+   },
+   {
+    "cumle": "v06",
+    "olay": "veri_360_540_10320",
+    "tip": "PAS",
+    "olay_t": 412.8,
+    "kelime_t": 411.45500000000004,
+    "tur": "olay_grup",
+    "etiket_t": 412.52,
+    "hata_sn": -1.065
+   },
+   {
+    "cumle": "v12",
+    "olay": "veri_360_540_11306",
+    "tip": "PAS",
+    "olay_t": 452.24,
+    "kelime_t": 453.31600000000003,
+    "tur": "olay_grup",
+    "etiket_t": 451.76,
+    "hata_sn": 1.556
+   },
+   {
+    "cumle": "v14",
+    "olay": "veri_360_540_11679",
+    "tip": "PAS",
+    "olay_t": 467.16,
+    "kelime_t": 466.093,
+    "tur": "olay_grup",
+    "etiket_t": 467.72,
+    "hata_sn": -1.627
+   },
+   {
+    "cumle": "v09",
+    "olay": "veri_360_540_10796",
+    "tip": "PAS",
+    "olay_t": 431.84,
+    "kelime_t": 431.80899999999997,
+    "tur": "olay_grup",
+    "etiket_t": 432.68,
+    "hata_sn": -0.871
+   },
+   {
+    "cumle": "v20",
+    "olay": "veri_360_540_12736",
+    "tip": "PAS",
+    "olay_t": 509.44,
+    "kelime_t": 510.535,
+    "tur": "olay_grup",
+    "etiket_t": 508.56,
+    "hata_sn": 1.975
+   },
+   {
+    "cumle": "v17",
+    "olay": "veri_360_540_12176",
+    "tip": "TOP KAYBI",
+    "olay_t": 487.04,
+    "kelime_t": 487.85999999999996,
+    "tur": "olay",
+    "etiket_t": 486.08,
+    "hata_sn": 1.78
+   }
+  ]
+ },
+ "secilen": {
+  "grup_zaman": "ilk",
+  "gecikme": 0.2,
+  "gelistirme": {
+   "n": 18,
+   "medyan": -0.116,
+   "ort": -0.69,
+   "std": 1.263,
+   "abs_le_05": 0.556,
+   "abs_le_10": 0.611,
+   "medyan_abs": 0.469,
+   "min": -3.037,
+   "maks": 1.04,
+   "anlatilan_olay": 23
+  },
+  "dogrulama": {
+   "n": 17,
+   "medyan": 0.04,
+   "ort": -0.52,
+   "std": 1.452,
+   "abs_le_05": 0.471,
+   "abs_le_10": 0.529,
+   "medyan_abs": 0.956,
+   "min": -3.29,
+   "maks": 1.374,
+   "anlatilan_olay": 29
+  }
+ }
+}

@@ -38,7 +38,16 @@ FEWSHOT_V3 = [                                     # v3 (olay-once) sablon ornek
 ]
 
 
+V3_GECIKME = 0.2          # --sablon v3 varsayilan gecikme: OLCUM_19 taramasi, YALNIZ gelistirmede secildi (zamanlama_v4_sonuc.json; 'son' izgarasinda en iyi)
+V3_GRUP_ZAMAN = "son"     # --sablon v3 varsayilan: canli uyumlu 'son'. 'ilk' gelistirmede daha iyi ama cumle kovadaki sonraki paslardan ONCE
+                          # soylenir (canli yayinda 'N pas' henuz bilinemez) -> yalniz sonradan uretim icin: --grup-zaman ilk (ana ajan karari, OLCUM_19)
+                          # (kova kapanmadan 'N pas' bilinemez); canli kullanim icin --grup-zaman son verin.
+KAYNAK_ARALIK = {"ana_60_360": (60.0, 360.0), "veri_360_540": (360.0, 540.0), "veri_540_720": (540.0, 720.0)}
+
+
 def kaynak_sec(bas):
+    if bas >= 540:
+        return "veri_540_720"
     return "veri_360_540" if bas >= 360 else "ana_60_360"
 
 
@@ -57,20 +66,51 @@ def main():
     ap.add_argument("--bit", type=float, default=180.0, help="bitis (video sn)")
     ap.add_argument("--mod", choices=["sablon", "korumali"], default="sablon")
     ap.add_argument("--model", default="gemma3:4b", help="korumali modda Ollama modeli")
-    ap.add_argument("--gecikme", type=float, default=0.8, help="cumle zamani = olay zamani + gecikme (sn)")
+    ap.add_argument("--gecikme", type=float, default=None,
+                    help=f"cumle zamani = olay zamani + gecikme (sn); verilmezse v2 -> 0.8, v3 -> {V3_GECIKME}")
     ap.add_argument("--cikti", default="anlatim_zaman_cizelgesi.json")
     ap.add_argument("--sablon", choices=["v2", "v3"], default="v2",
                     help="v2: eski sablonlar (davranis AYNEN); v3: olay-once sablonlar (spiker_sablon_v3) + v3 LLM istemi/dogrulamasi")
+    ap.add_argument("--grup-zaman", choices=["ilk", "son"], default=None,
+                    help=f"v3: birlesik pas cumlesi kovadaki ilk ya da son olaya gore (vars. {V3_GRUP_ZAMAN}); v2 her zaman 'son'")
+    ap.add_argument("--olaylar", default="olaylar_zengin.json", help="zengin olay JSON'u (yeni segment icin ayri dosya)")
+    ap.add_argument("--pencere", default="pencere_ozet.json", help="10 sn pencere ozetleri JSON'u (yoksa/bos ise ozet cumlesi uretilmez)")
+    ap.add_argument("--kaynak", default=None, help="olay kaynagi (vars. bas'a gore: <360 ana_60_360, <540 veri_360_540, aksi veri_540_720)")
     a = ap.parse_args()
 
-    kaynak = kaynak_sec(a.bas)
+    gecikme = a.gecikme if a.gecikme is not None else (V3_GECIKME if a.sablon == "v3" else 0.8)
+    grup_zaman = "son" if a.sablon == "v2" else (a.grup_zaman or V3_GRUP_ZAMAN)
+    if a.sablon == "v2" and a.grup_zaman == "ilk":
+        print("UYARI: --grup-zaman ilk yalniz --sablon v3 ile kullanilir; v2 eski davranisla (son) calisiyor.", flush=True)
+
+    def yol(p):
+        return p if os.path.isabs(p) else os.path.join(HERE, p)
+
+    varsayilan_veri = (os.path.normcase(yol(a.olaylar)) == os.path.normcase(yol("olaylar_zengin.json"))
+                       and os.path.normcase(yol(a.pencere)) == os.path.normcase(yol("pencere_ozet.json")))
+    rec_liste = so.REC if varsayilan_veri else json.load(open(yol(a.olaylar), encoding="utf-8"))
+    if varsayilan_veri:
+        win_liste = so.WIN
+    elif os.path.isfile(yol(a.pencere)):
+        win_liste = json.load(open(yol(a.pencere), encoding="utf-8"))
+    else:
+        print(f"UYARI: pencere ozeti dosyasi yok ({a.pencere}); 10 sn ozet cumlesi uretilmeyecek.", flush=True)
+        win_liste = []
+
+    kaynak = a.kaynak or kaynak_sec(a.bas)
     if kaynak == "ana_60_360" and a.bit > 180:
         print(f"UYARI: --bit {a.bit} > 180: TEST SETINE (180+ sn) girildi; sonuclar gelistirme olcumu sayilmamali.", flush=True)
-    if kaynak == "veri_360_540" and a.bit > 540 or kaynak == "ana_60_360" and a.bit > 360:
+    if kaynak in KAYNAK_ARALIK and a.bit > KAYNAK_ARALIK[kaynak][1]:
         print(f"UYARI: --bit {a.bit} kaynagin ({kaynak}) olay araligini asiyor; o kisimda olay yok.", flush=True)
 
-    so.GECIKME = a.gecikme                      # yalniz calisma aninda; dosyadaki sabit (0.5) degismez
-    items, ev, _ = so.takvim_v2([(kaynak, a.bas, a.bit)])
+    if a.sablon == "v2":
+        so.GECIKME = gecikme                    # yalniz calisma aninda; dosyadaki sabit (0.5) degismez
+        if not varsayilan_veri:
+            so.REC, so.WIN = rec_liste, win_liste
+        items, ev, _ = so.takvim_v2([(kaynak, a.bas, a.bit)])
+    else:
+        import spiker_ortak_v3 as so3
+        items, ev, _ = so3.takvim_v3([(kaynak, a.bas, a.bit)], gecikme, grup_zaman, rec_liste, win_liste)
 
     if a.sablon == "v3":
         import spiker_sablon_v3 as sv
@@ -152,12 +192,16 @@ def main():
             subprocess.run(["ollama", "stop", a.model], capture_output=True)
             print(f"ollama stop {a.model} calistirildi", flush=True)
 
-    rec = {r["id"]: r for r in so.REC}
+    rec = {r["id"]: r for r in rec_liste}
     cikti = []
     for it, m, kay in zip(items, metinler, kaynaklar):
-        olay_t = max(rec[i]["zaman_sn"] for i in it["kaynak_olay_ids"]) if it["tur"] in ("olay", "olay_grup") else None
+        olay_ici = it["tur"] in ("olay", "olay_grup")
+        olay_t = max(rec[i]["zaman_sn"] for i in it["kaynak_olay_ids"]) if olay_ici else None
+        olay_ilk_t = min(rec[i]["zaman_sn"] for i in it["kaynak_olay_ids"]) if olay_ici else None
+        ref = it.get("zaman_referansi") or ("son_olay" if it["tur"] == "olay_grup" else ("olay" if olay_ici else "pencere"))
         cikti.append(dict(t_sn=it["zaman_sn"], metin=m, kaynak=kay, olay_tipi=olay_tipi(it), id=it["id"], tur=it["tur"],
-                          kaynak_olay_ids=it["kaynak_olay_ids"], olay_t_sn=olay_t, sablon_surumu=a.sablon))
+                          kaynak_olay_ids=it["kaynak_olay_ids"], olay_t_sn=olay_t, olay_ilk_t_sn=olay_ilk_t, zaman_referansi=ref,
+                          sablon_surumu=a.sablon, gecikme=gecikme, grup_zaman=grup_zaman))
 
     # >= MIN_ARA kurali dogrulamasi
     aralar = [round(b["t_sn"] - x["t_sn"], 3) for x, b in zip(cikti, cikti[1:])]
@@ -167,7 +211,8 @@ def main():
 
     gec = [c["t_sn"] - c["olay_t_sn"] for c in cikti if c["olay_t_sn"] is not None]
     kap = so.kapsama(items, ev)
-    ozet = dict(bas=a.bas, bit=a.bit, kaynak_segment=kaynak, mod=a.mod, sablon_surumu=a.sablon, gecikme=a.gecikme, min_ara=so.MIN_ARA,
+    ozet = dict(bas=a.bas, bit=a.bit, kaynak_segment=kaynak, mod=a.mod, sablon_surumu=a.sablon, gecikme=gecikme, grup_zaman=grup_zaman,
+                olaylar=os.path.relpath(yol(a.olaylar), HERE).replace("\\", "/"), pencere_ozeti_sayisi=len(win_liste), min_ara=so.MIN_ARA,
                 cumle_sayisi=len(cikti), tur_dagilimi={t: sum(c["tur"] == t for c in cikti) for t in ("olay", "olay_grup", "pencere")},
                 olay_sayisi=kap["olay"], temsil_edilen_olay=kap["temsil_edilen_olay"], kapsama=round(kap["kapsama"], 3),
                 olay_basina_cumle=round((kap["olay_slot"]) / max(kap["olay"], 1), 3),
