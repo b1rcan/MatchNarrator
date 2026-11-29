@@ -1,0 +1,57 @@
+Aralik 9:00.00-12:00.00 | tol +/-1.0 sn | etiket 32 | tahmin 28 (aralik disi 0 yok sayildi)
+     grup  TP  FP  FN     P     R    F1  F1_CI95_alt  F1_CI95_ust
+    GENEL  13  15  19 0.464 0.406 0.433        0.259        0.597
+      PAS  12   9  14 0.571 0.462 0.511        0.333        0.679
+TOP KAYBI   1   6   5 0.143 0.167 0.154        0.000        0.400
+(F1_CI95: TP/FP/FN birimleri yerine koyarak 1000x bootstrap, yuzdelik %95 araligi)
+Isaretli zaman farki (tahmin-gercek, n=13): medyan -0.28 | ort -0.32 | std 0.15 | mutlak ort 0.32 sn
+Tip karisikligi (4): [('11:14.56', 'PAS', 'TOP KAYBI', '11:14.36'), ('10:59.04', 'PAS', 'TOP KAYBI', '10:58.68'), ('11:51.16', 'PAS', 'TOP KAYBI', '11:51.72'), ('11:15.80', 'PAS', 'TOP KAYBI', '11:16.60')]
+
+FN:
+  9:02.24  PAS        Top kaybolmus
+  9:02.48  PAS        Top kaybolmus
+  10:22.84  PAS        Top kaybolmus
+  10:27.28  TOP KAYBI  Yanlis takim atamasi
+  10:36.36  TOP KAYBI  Yanlis takim atamasi
+  10:53.76  PAS        Atlanan pas (alicida sahiplik yok)
+  10:59.04  PAS        Yanlis takim atamasi
+  11:09.68  PAS        Top kaybolmus
+  11:11.36  PAS        Top kaybolmus
+  11:12.92  PAS        Top kaybolmus
+  11:14.56  PAS        Yanlis takim atamasi
+  11:15.80  PAS        Yanlis takim atamasi
+  11:20.32  PAS        Atlanan pas (alicida sahiplik yok)
+  11:37.76  TOP KAYBI  Yanlis takim atamasi
+  11:39.32  PAS        Zamanlama farki (1-3 sn)
+  11:43.08  PAS        Cok kisa sahiplik (filtre)
+  11:46.52  TOP KAYBI  Yanlis takim atamasi
+  11:51.16  PAS        Yanlis takim atamasi
+  11:55.84  TOP KAYBI  Yanlis takim atamasi
+FP:
+  9:14.24  PAS        363->661  Etiket yok / karsiliksiz tespit
+  9:19.08  PAS        521->866  Etiket yok / karsiliksiz tespit
+  9:31.68  PAS        1073->863  Etiket yok / karsiliksiz tespit
+  9:37.12  TOP KAYBI  518->1351  Etiket yok / karsiliksiz tespit
+  9:39.60  PAS        1351->1378  Etiket yok / karsiliksiz tespit
+  9:41.64  PAS        1378->1415  Etiket yok / karsiliksiz tespit
+  9:51.00  PAS        1415->1660  Etiket yok / karsiliksiz tespit
+  9:53.80  PAS        1660->1673  Etiket yok / karsiliksiz tespit
+  10:02.76  TOP KAYBI  1891->2012  Etiket yok / karsiliksiz tespit
+  10:18.88  PAS        1914->2312  Cift sayim
+  10:58.68  TOP KAYBI  2875->2817  Yanlis takim atamasi
+  11:14.36  TOP KAYBI  2686->4109  Yanlis takim atamasi
+  11:16.60  TOP KAYBI  4109->2665  Yanlis takim atamasi
+  11:41.20  PAS        3836->4837  Zamanlama farki (1-3 sn)
+  11:51.72  TOP KAYBI  5236->5277  Yanlis takim atamasi
+
+Kategori sayilari:
+tur                                 FN  FP  All
+kategori                                       
+Atlanan pas (alicida sahiplik yok)   2   0    2
+Cift sayim                           0   1    1
+Cok kisa sahiplik (filtre)           1   0    1
+Etiket yok / karsiliksiz tespit      0   9    9
+Top kaybolmus                        6   0    6
+Yanlis takim atamasi                 9   4   13
+Zamanlama farki (1-3 sn)             1   1    2
+All                                 19  15   34

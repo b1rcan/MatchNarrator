@@ -1,0 +1,504 @@
+{
+ "events": "veri_540_720/events.csv",
+ "labels": "gercek_olaylar_final.csv",
+ "start": 540.0,
+ "end": 720.0,
+ "tol": 1.0,
+ "bootstrap": 1000,
+ "bootstrap_seed": 0,
+ "etiket": 32,
+ "tahmin": 28,
+ "tablo": [
+  {
+   "grup": "GENEL",
+   "TP": 13,
+   "FP": 15,
+   "FN": 19,
+   "P": 0.464,
+   "R": 0.406,
+   "F1": 0.433,
+   "F1_CI95_alt": 0.259,
+   "F1_CI95_ust": 0.597
+  },
+  {
+   "grup": "PAS",
+   "TP": 12,
+   "FP": 9,
+   "FN": 14,
+   "P": 0.571,
+   "R": 0.462,
+   "F1": 0.511,
+   "F1_CI95_alt": 0.333,
+   "F1_CI95_ust": 0.679
+  },
+  {
+   "grup": "TOP KAYBI",
+   "TP": 1,
+   "FP": 6,
+   "FN": 5,
+   "P": 0.143,
+   "R": 0.167,
+   "F1": 0.154,
+   "F1_CI95_alt": 0.0,
+   "F1_CI95_ust": 0.4
+  }
+ ],
+ "fark": {
+  "n": 13,
+  "medyan": -0.2800000000000864,
+  "ort": -0.3230769230769353,
+  "std": 0.1455669728672817,
+  "mutlak_ort": 0.3230769230769353
+ },
+ "haric": [],
+ "haric_tahmin": [],
+ "haric_aralikta_etiket": [],
+ "karisiklik": [
+  [
+   "11:14.56",
+   "PAS",
+   "TOP KAYBI",
+   "11:14.36"
+  ],
+  [
+   "10:59.04",
+   "PAS",
+   "TOP KAYBI",
+   "10:58.68"
+  ],
+  [
+   "11:51.16",
+   "PAS",
+   "TOP KAYBI",
+   "11:51.72"
+  ],
+  [
+   "11:15.80",
+   "PAS",
+   "TOP KAYBI",
+   "11:16.60"
+  ]
+ ],
+ "fn": [
+  {
+   "zaman": "9:02.24",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "9:02.48",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "10:22.84",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "10:27.28",
+   "tip": "TOP KAYBI"
+  },
+  {
+   "zaman": "10:36.36",
+   "tip": "TOP KAYBI"
+  },
+  {
+   "zaman": "10:53.76",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "10:59.04",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "11:09.68",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "11:11.36",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "11:12.92",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "11:14.56",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "11:15.80",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "11:20.32",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "11:37.76",
+   "tip": "TOP KAYBI"
+  },
+  {
+   "zaman": "11:39.32",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "11:43.08",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "11:46.52",
+   "tip": "TOP KAYBI"
+  },
+  {
+   "zaman": "11:51.16",
+   "tip": "PAS"
+  },
+  {
+   "zaman": "11:55.84",
+   "tip": "TOP KAYBI"
+  }
+ ],
+ "fp": [
+  {
+   "zaman": "9:14.24",
+   "tip": "PAS",
+   "kimden": 363,
+   "kime": 661
+  },
+  {
+   "zaman": "9:19.08",
+   "tip": "PAS",
+   "kimden": 521,
+   "kime": 866
+  },
+  {
+   "zaman": "9:31.68",
+   "tip": "PAS",
+   "kimden": 1073,
+   "kime": 863
+  },
+  {
+   "zaman": "9:37.12",
+   "tip": "TOP KAYBI",
+   "kimden": 518,
+   "kime": 1351
+  },
+  {
+   "zaman": "9:39.60",
+   "tip": "PAS",
+   "kimden": 1351,
+   "kime": 1378
+  },
+  {
+   "zaman": "9:41.64",
+   "tip": "PAS",
+   "kimden": 1378,
+   "kime": 1415
+  },
+  {
+   "zaman": "9:51.00",
+   "tip": "PAS",
+   "kimden": 1415,
+   "kime": 1660
+  },
+  {
+   "zaman": "9:53.80",
+   "tip": "PAS",
+   "kimden": 1660,
+   "kime": 1673
+  },
+  {
+   "zaman": "10:02.76",
+   "tip": "TOP KAYBI",
+   "kimden": 1891,
+   "kime": 2012
+  },
+  {
+   "zaman": "10:18.88",
+   "tip": "PAS",
+   "kimden": 1914,
+   "kime": 2312
+  },
+  {
+   "zaman": "10:58.68",
+   "tip": "TOP KAYBI",
+   "kimden": 2875,
+   "kime": 2817
+  },
+  {
+   "zaman": "11:14.36",
+   "tip": "TOP KAYBI",
+   "kimden": 2686,
+   "kime": 4109
+  },
+  {
+   "zaman": "11:16.60",
+   "tip": "TOP KAYBI",
+   "kimden": 4109,
+   "kime": 2665
+  },
+  {
+   "zaman": "11:41.20",
+   "tip": "PAS",
+   "kimden": 3836,
+   "kime": 4837
+  },
+  {
+   "zaman": "11:51.72",
+   "tip": "TOP KAYBI",
+   "kimden": 5236,
+   "kime": 5277
+  }
+ ],
+ "tp": [
+  {
+   "etiket": "10:18.28",
+   "tahmin": "10:18.20",
+   "tip": "PAS",
+   "fark_sn": -0.08
+  },
+  {
+   "etiket": "11:26.48",
+   "tahmin": "11:26.28",
+   "tip": "PAS",
+   "fark_sn": -0.2
+  },
+  {
+   "etiket": "11:04.52",
+   "tahmin": "11:04.28",
+   "tip": "PAS",
+   "fark_sn": -0.24
+  },
+  {
+   "etiket": "11:58.32",
+   "tahmin": "11:58.08",
+   "tip": "PAS",
+   "fark_sn": -0.24
+  },
+  {
+   "etiket": "11:31.68",
+   "tahmin": "11:31.40",
+   "tip": "PAS",
+   "fark_sn": -0.28
+  },
+  {
+   "etiket": "11:53.48",
+   "tahmin": "11:53.20",
+   "tip": "PAS",
+   "fark_sn": -0.28
+  },
+  {
+   "etiket": "11:25.08",
+   "tahmin": "11:24.80",
+   "tip": "PAS",
+   "fark_sn": -0.28
+  },
+  {
+   "etiket": "11:37.00",
+   "tahmin": "11:36.68",
+   "tip": "PAS",
+   "fark_sn": -0.32
+  },
+  {
+   "etiket": "10:20.44",
+   "tahmin": "10:20.08",
+   "tip": "PAS",
+   "fark_sn": -0.36
+  },
+  {
+   "etiket": "11:34.12",
+   "tahmin": "11:33.76",
+   "tip": "PAS",
+   "fark_sn": -0.36
+  },
+  {
+   "etiket": "11:08.08",
+   "tahmin": "11:07.68",
+   "tip": "PAS",
+   "fark_sn": -0.4
+  },
+  {
+   "etiket": "11:42.08",
+   "tahmin": "11:41.60",
+   "tip": "PAS",
+   "fark_sn": -0.48
+  },
+  {
+   "etiket": "10:30.12",
+   "tahmin": "10:29.44",
+   "tip": "TOP KAYBI",
+   "fark_sn": -0.68
+  }
+ ],
+ "kategori": [
+  {
+   "tur": "FN",
+   "zaman": "9:02.24",
+   "kategori": "Top kaybolmus"
+  },
+  {
+   "tur": "FN",
+   "zaman": "9:02.48",
+   "kategori": "Top kaybolmus"
+  },
+  {
+   "tur": "FN",
+   "zaman": "10:22.84",
+   "kategori": "Top kaybolmus"
+  },
+  {
+   "tur": "FN",
+   "zaman": "10:27.28",
+   "kategori": "Yanlis takim atamasi"
+  },
+  {
+   "tur": "FN",
+   "zaman": "10:36.36",
+   "kategori": "Yanlis takim atamasi"
+  },
+  {
+   "tur": "FN",
+   "zaman": "10:53.76",
+   "kategori": "Atlanan pas (alicida sahiplik yok)"
+  },
+  {
+   "tur": "FN",
+   "zaman": "10:59.04",
+   "kategori": "Yanlis takim atamasi"
+  },
+  {
+   "tur": "FN",
+   "zaman": "11:09.68",
+   "kategori": "Top kaybolmus"
+  },
+  {
+   "tur": "FN",
+   "zaman": "11:11.36",
+   "kategori": "Top kaybolmus"
+  },
+  {
+   "tur": "FN",
+   "zaman": "11:12.92",
+   "kategori": "Top kaybolmus"
+  },
+  {
+   "tur": "FN",
+   "zaman": "11:14.56",
+   "kategori": "Yanlis takim atamasi"
+  },
+  {
+   "tur": "FN",
+   "zaman": "11:15.80",
+   "kategori": "Yanlis takim atamasi"
+  },
+  {
+   "tur": "FN",
+   "zaman": "11:20.32",
+   "kategori": "Atlanan pas (alicida sahiplik yok)"
+  },
+  {
+   "tur": "FN",
+   "zaman": "11:37.76",
+   "kategori": "Yanlis takim atamasi"
+  },
+  {
+   "tur": "FN",
+   "zaman": "11:39.32",
+   "kategori": "Zamanlama farki (1-3 sn)"
+  },
+  {
+   "tur": "FN",
+   "zaman": "11:43.08",
+   "kategori": "Cok kisa sahiplik (filtre)"
+  },
+  {
+   "tur": "FN",
+   "zaman": "11:46.52",
+   "kategori": "Yanlis takim atamasi"
+  },
+  {
+   "tur": "FN",
+   "zaman": "11:51.16",
+   "kategori": "Yanlis takim atamasi"
+  },
+  {
+   "tur": "FN",
+   "zaman": "11:55.84",
+   "kategori": "Yanlis takim atamasi"
+  },
+  {
+   "tur": "FP",
+   "zaman": "9:14.24",
+   "kategori": "Etiket yok / karsiliksiz tespit"
+  },
+  {
+   "tur": "FP",
+   "zaman": "9:19.08",
+   "kategori": "Etiket yok / karsiliksiz tespit"
+  },
+  {
+   "tur": "FP",
+   "zaman": "9:31.68",
+   "kategori": "Etiket yok / karsiliksiz tespit"
+  },
+  {
+   "tur": "FP",
+   "zaman": "9:37.12",
+   "kategori": "Etiket yok / karsiliksiz tespit"
+  },
+  {
+   "tur": "FP",
+   "zaman": "9:39.60",
+   "kategori": "Etiket yok / karsiliksiz tespit"
+  },
+  {
+   "tur": "FP",
+   "zaman": "9:41.64",
+   "kategori": "Etiket yok / karsiliksiz tespit"
+  },
+  {
+   "tur": "FP",
+   "zaman": "9:51.00",
+   "kategori": "Etiket yok / karsiliksiz tespit"
+  },
+  {
+   "tur": "FP",
+   "zaman": "9:53.80",
+   "kategori": "Etiket yok / karsiliksiz tespit"
+  },
+  {
+   "tur": "FP",
+   "zaman": "10:02.76",
+   "kategori": "Etiket yok / karsiliksiz tespit"
+  },
+  {
+   "tur": "FP",
+   "zaman": "10:18.88",
+   "kategori": "Cift sayim"
+  },
+  {
+   "tur": "FP",
+   "zaman": "10:58.68",
+   "kategori": "Yanlis takim atamasi"
+  },
+  {
+   "tur": "FP",
+   "zaman": "11:14.36",
+   "kategori": "Yanlis takim atamasi"
+  },
+  {
+   "tur": "FP",
+   "zaman": "11:16.60",
+   "kategori": "Yanlis takim atamasi"
+  },
+  {
+   "tur": "FP",
+   "zaman": "11:41.20",
+   "kategori": "Zamanlama farki (1-3 sn)"
+  },
+  {
+   "tur": "FP",
+   "zaman": "11:51.72",
+   "kategori": "Yanlis takim atamasi"
+  }
+ ]
+}

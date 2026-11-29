@@ -1,0 +1,105 @@
+[
+ {
+  "set": "Gelistirme (60-180 sn)",
+  "etiket": 41,
+  "TP": 21,
+  "FP": 5,
+  "FN": 20,
+  "precision": 0.808,
+  "recall": 0.512,
+  "F1": 0.627,
+  "ga_alt": 0.492,
+  "ga_ust": 0.757,
+  "kaynak": "OLCUM_09 §3 (tablo); OLCUM_11 §1 (commit taslagi: F1 0.627)",
+  "ga_rapor": [
+   0.49,
+   0.76
+  ]
+ },
+ {
+  "set": "Test (180-300 sn)",
+  "etiket": 24,
+  "TP": 10,
+  "FP": 12,
+  "FN": 14,
+  "precision": 0.455,
+  "recall": 0.417,
+  "F1": 0.435,
+  "ga_alt": 0.244,
+  "ga_ust": 0.588,
+  "kaynak": "OLCUM_09 §3 (tablo); OLCUM_11 §1 (commit taslagi)",
+  "ga_rapor": [
+   0.24,
+   0.59
+  ]
+ },
+ {
+  "set": "Dogrulama (360-540 sn)",
+  "etiket": 41,
+  "TP": 19,
+  "FP": 20,
+  "FN": 22,
+  "precision": 0.487,
+  "recall": 0.463,
+  "F1": 0.475,
+  "ga_alt": 0.329,
+  "ga_ust": 0.598,
+  "kaynak": "OLCUM_09 §3 (tablo); OLCUM_09 §2 (taban sutunu); OLCUM_11 §1",
+  "ga_rapor": [
+   0.33,
+   0.6
+  ]
+ },
+ {
+  "set": "Nihai taze 540-720 (A, kati/birincil)",
+  "etiket": 32,
+  "TP": 13,
+  "FP": 15,
+  "FN": 19,
+  "precision": 0.464,
+  "recall": 0.406,
+  "F1": 0.433,
+  "ga_alt": 0.259,
+  "ga_ust": 0.597,
+  "kaynak": "OLCUM_20 A: nihai_test/A_kati.json"
+ },
+ {
+  "set": "Nihai taze 540-720 (B, oyun ici/yardimci)",
+  "etiket": 32,
+  "TP": 13,
+  "FP": 6,
+  "FN": 19,
+  "precision": 0.684,
+  "recall": 0.406,
+  "F1": 0.51,
+  "ga_alt": 0.348,
+  "ga_ust": 0.667,
+  "kaynak": "OLCUM_20 B: nihai_test/B_oyun_ici.json (543.24-617.28 tahminleri haric)"
+ },
+ {
+  "set": "Yalniz bagimsiz setler (test + nihai taze A)",
+  "etiket": 56,
+  "TP": 23,
+  "FP": 27,
+  "FN": 33,
+  "precision": 0.46,
+  "recall": 0.411,
+  "F1": 0.434,
+  "ga_alt": 0.306,
+  "ga_ust": 0.544,
+  "kaynak": "mikro toplam; GA bootstrap 1000x seed 0"
+ },
+ {
+  "set": "Hepsi (gelistirme + test + dogrulama + nihai taze A)",
+  "etiket": 138,
+  "TP": 63,
+  "FP": 52,
+  "FN": 75,
+  "precision": 0.548,
+  "recall": 0.457,
+  "F1": 0.498,
+  "ga_alt": 0.423,
+  "ga_ust": 0.566,
+  "kaynak": "mikro toplam; GA bootstrap 1000x seed 0"
+ }
+]
