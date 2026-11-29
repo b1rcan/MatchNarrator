@@ -1,0 +1,62 @@
+[
+ {
+  "id": "v01",
+  "zaman": "6:10.50",
+  "tur": "pencere",
+  "metin": "Son on saniyede topa daha çok Barcelona sahip olmuş gibi görünüyor.",
+  "kaynak_olay_ids": [],
+  "sablon_surumu": "v3"
+ },
+ {
+  "id": "v02",
+  "zaman": "6:16.66",
+  "tur": "olay",
+  "metin": "Top kaybı, Espanyol topu kaybetmiş, Barcelona almış gibi görünüyor.",
+  "kaynak_olay_ids": [
+   "veri_360_540_9404"
+  ],
+  "sablon_surumu": "v3"
+ },
+ {
+  "id": "v03",
+  "zaman": "6:22.78",
+  "tur": "olay",
+  "metin": "Top kaybı, top Barcelona oyuncusuna geçmiş gibi duruyor.",
+  "kaynak_olay_ids": [
+   "veri_360_540_9557"
+  ],
+  "sablon_surumu": "v3"
+ },
+ {
+  "id": "v04",
+  "zaman": "6:30.50",
+  "tur": "pencere",
+  "metin": "Bu bölümde top ağırlıklı olarak Barcelona tarafında gibi.",
+  "kaynak_olay_ids": [
+   "veri_360_540_9557",
+   "veri_360_540_9614"
+  ],
+  "sablon_surumu": "v3"
+ },
+ {
+  "id": "v05",
+  "zaman": "6:42.74",
+  "tur": "olay",
+  "metin": "Pas, Barcelona topu yaklaşık 20 metre taşımış gibi duruyor.",
+  "kaynak_olay_ids": [
+   "veri_360_540_10056"
+  ],
+  "sablon_surumu": "v3"
+ },
+ {
+  "id": "v06",
+  "zaman": "6:53.30",
+  "tur": "olay_grup",
+  "metin": "2 pas art arda, Barcelona yapmış gibi görünüyor.",
+  "kaynak_olay_ids": [
+   "veri_360_540_10259",
+   "veri_360_540_10320"
+  ],
+  "sablon_surumu": "v3"
+ }
+]

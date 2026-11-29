@@ -1,0 +1,27 @@
+{
+ "bas": 360.0,
+ "bit": 530.0,
+ "kaynak_segment": "veri_360_540",
+ "mod": "sablon",
+ "sablon_surumu": "v2",
+ "gecikme": 0.8,
+ "min_ara": 4.0,
+ "cumle_sayisi": 25,
+ "tur_dagilimi": {
+  "olay": 10,
+  "olay_grup": 9,
+  "pencere": 6
+ },
+ "olay_sayisi": 37,
+ "temsil_edilen_olay": 29,
+ "kapsama": 0.784,
+ "olay_basina_cumle": 0.514,
+ "cumle_olay_farki_ort_sn": 1.02,
+ "cumle_olay_farki_maks_sn": 2.68,
+ "min_aralik_sn": 4.0,
+ "min_ara_ihlali": 0,
+ "kaynak_dagilimi": {
+  "sablon_uretildi": 25
+ },
+ "llm": null
+}

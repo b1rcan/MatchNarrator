@@ -1,0 +1,42 @@
+{
+ "_aciklama": "Sozlukte olmayan, buyuk harfle baslayan kelimeler (olasi yabanci/ozel ad). cumle_basi=True: yalniz cumle basinda goruldu (cogunlukla siradan kelime). Gerekirse telaffuz_sozlugu.json 'kelimeler' ya da 'bilinen_ozel_adlar' alanina ekleyin.",
+ "sozluk": "telaffuz_sozlugu.json",
+ "girdi": "anlatim_zaman_cizelgesi_olayonce_korumali.json",
+ "kelimeler": [
+  {
+   "kelime": "Pas",
+   "kac_kez": 5,
+   "ornek_id": "v02",
+   "ornek_cumle": "Pas, Barcelona topu takım arkadaşına aktarmış gibi görünüyor.",
+   "cumle_basi": true
+  },
+  {
+   "kelime": "Son",
+   "kac_kez": 2,
+   "ornek_id": "v12",
+   "ornek_cumle": "Son on saniyede top çoğunlukla Barcelona'da kalmış gibi görünüyor.",
+   "cumle_basi": true
+  },
+  {
+   "kelime": "Top",
+   "kac_kez": 2,
+   "ornek_id": "v03",
+   "ornek_cumle": "Top kaybı, top Espanyol oyuncusuna geçmiş gibi duruyor.",
+   "cumle_basi": true
+  },
+  {
+   "kelime": "Bu",
+   "kac_kez": 1,
+   "ornek_id": "v14",
+   "ornek_cumle": "Bu bölümde top ağırlıklı olarak Barcelona tarafında kalmış gibi.",
+   "cumle_basi": true
+  },
+  {
+   "kelime": "Pasla",
+   "kac_kez": 1,
+   "ornek_id": "v11",
+   "ornek_cumle": "Pasla top, Barcelona oyuncusunun ayağına ulaşmış gibi.",
+   "cumle_basi": true
+  }
+ ]
+}

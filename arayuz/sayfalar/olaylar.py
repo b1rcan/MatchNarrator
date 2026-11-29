@@ -9,6 +9,7 @@ import streamlit as st
 import ortak
 from ortak import KOK
 
+ortak.varsayilanlar()
 st.title("Olaylar")
 
 olaylar, hata = ortak.json_oku(KOK / "olaylar_zengin.json")
@@ -83,6 +84,7 @@ st.caption(f"{len(fdf)} / {len(df)} olay. Videoya gitmek icin bir satir secin.")
 secim = st.dataframe(fdf, width="stretch", hide_index=True, on_select="rerun",
                      selection_mode="single-row", key="olay_tablo")
 secili = secim.selection.rows if secim is not None else []
+secili = [r for r in secili if 0 <= r < len(fdf)]        # filtre degisince eski secim gecersiz kalabilir
 if secili:
     o = fdf.iloc[secili[0]]
     zaman = float(o["zaman_sn"])

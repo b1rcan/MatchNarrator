@@ -52,3 +52,6 @@ piper_ornekler/
 tts_cikti_*/
 *.wav
 *.log
+
+# arayuz uretim loglari (arka plan sureci)
+arayuz_calisma/

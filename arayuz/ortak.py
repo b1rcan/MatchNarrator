@@ -11,6 +11,23 @@ if str(KOK) not in sys.path:
     sys.path.append(str(KOK))
 
 
+VARSAYILAN = {
+    "bas": 60.0, "bit": 180.0, "backend": "piper", "mod": "sablon", "model": "gemma3:4b",
+    "zamanlama": "olayonce", "pay": 0.1,
+    "f_tip": None, "f_takim": None,          # Olaylar filtreleri: None = tumu (sayfa kendisi doldurur)
+}
+
+
+def varsayilanlar():
+    """Her sayfanin basinda cagrilir: sayfa dogrudan URL ile acilsa da (baska sayfa hic calismamis olsa da)
+    gerekli oturum anahtarlari varsayilan degerleriyle hazir olur."""
+    import uuid
+    for k, v in VARSAYILAN.items():
+        if v is not None:
+            st.session_state.setdefault(k, v)
+    st.session_state.setdefault("_oturum_kimligi", uuid.uuid4().hex)
+
+
 def json_oku(yol):
     """(veri, hata) dondurur; coker degil."""
     yol = Path(yol)
@@ -114,4 +131,6 @@ def demo_sec(anahtar):
     if not demolar:
         st.info("Henuz demo_*.mp4 yok. 'Anlatimli Izleme' sayfasindan uretebilirsin.")
         return None
+    if anahtar in st.session_state and st.session_state[anahtar] not in demolar:
+        del st.session_state[anahtar]        # silinmis/yeniden adlandirilmis klip secili kalmasin
     return st.selectbox("Demo klibi (en yeni ustte)", demolar, format_func=lambda p: p.name, key=anahtar)

@@ -17,6 +17,7 @@ param(
     [double]$Kuyruk = 3,
     [ValidateSet("baslangic", "anahtar")][string]$Hizalama = "baslangic",
     [double]$Pay = 0.0,
+    [ValidateSet("v2", "v3")][string]$Sablon = "v2",
     [switch]$Nvenc
 )
 $ErrorActionPreference = "Stop"
@@ -42,8 +43,8 @@ if ($Hizalama -eq "anahtar") { $Adim = 4 }
 Push-Location $Proje
 try {
     $t0 = Get-Date
-    Write-Host "[1/$Adim] spiker_akis.py ($Mod, $BasS-$BitS sn) -> $Cizelge"
-    & $Py spiker_akis.py --bas $BasS --bit $BitS --mod $Mod --model $Model --gecikme $GecS --cikti $Cizelge
+    Write-Host "[1/$Adim] spiker_akis.py ($Mod, sablon $Sablon, $BasS-$BitS sn) -> $Cizelge"
+    & $Py spiker_akis.py --bas $BasS --bit $BitS --mod $Mod --model $Model --gecikme $GecS --cikti $Cizelge --sablon $Sablon
     if ($LASTEXITCODE -ne 0) { throw "spiker_akis.py basarisiz ($LASTEXITCODE)" }
 
     Write-Host "[2/$Adim] tts_uret.py ($Backend) -> $CizelgeTts"

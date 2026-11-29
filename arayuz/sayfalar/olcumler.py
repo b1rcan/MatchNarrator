@@ -9,6 +9,7 @@ import streamlit as st
 import ortak
 from ortak import KOK
 
+ortak.varsayilanlar()
 st.title("Olcumler")
 
 # ---- F1 ----

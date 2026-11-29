@@ -27,6 +27,35 @@ SAYI_KELIME = {"sıfır": 0, "iki": 2, "üç": 3, "dört": 4, "beş": 5, "altı"
                "yirmi": 20, "otuz": 30, "kırk": 40, "elli": 50, "altmış": 60, "yetmiş": 70, "seksen": 80, "doksan": 90, "yüz": 100}
 HEDGE = r"gibi|sanki|görünüyor|duruyor|olabilir|galiba|muhtemelen|herhalde"
 
+# --- OLCUM_18 eklemeleri (yalniz kontrol(..., olay_once=True) ya da yardimci fonksiyonlarla; varsayilan kontrol sonucu DEGISMEZ) ---
+# g) YON / HUCUM iddiasi: hucum yonu bilinmedigi icin yon, ileri/geri hareket, hucum/savunma rolu soylenemez.
+#    Karar: yalin 'kanat' (kanat tarafinda = saha eninin kenar seridi, bolge_metni'nden gelir) YON SAYILMAZ; 'sol kanat'/'sağ kanat' yasak.
+#    'uç bölge' (x ekseninin uclari) yon degil, serbest; 'öne'/'önden' yasak; 'sağ'/'sol' yalniz yon bicimleriyle (sağlam/sağladı/solgun gibi kelimeler degil).
+YON_GENIS = (r"\bileri\w*|\bilerle\w*|\bgeri\b|\bgeriye\b|\bgeriden\b|\bgeride\b|\bgeriler\w*|\bgerile\w*"
+             r"|\bhücum\w*|\bhucum\w*|\bsavunma\w*|\bsavun\w*|\batak\w*|\bkontra\w*|\bofansif\w*|\bdefansif\w*|\bderin\w*"
+             r"|\bkale\w*\s+(?:doğru|yön\w*)|\bkale yön\w*|\bkaleye\b"
+             r"|\b(?:sol|sağ)\s+kanat\w*|\b(?:sol|sola|soldan|solda|solunda|soluna|sağ|sağa|sağdan|sağda|sağında|sağına)\b"
+             r"|\böne\b|\bönden\b|\böne doğru\b|\bçapraz\w*|\bdikine\b|\bderinlemesine\b")
+OLAY_KELIME = r"^(?:pas\w*|paslar\w*|paslaş\w*|kaybı\w*|kayb\w*)$"
+
+
+def _kucuk(s):
+    return s.replace("İ", "i").replace("I", "ı").lower()
+
+
+def yon_eslesmeleri(metin):
+    """g_yon: metindeki yon/hucum iddiasi eslesmeleri (bos liste = temiz)."""
+    return [m.group(0) for m in re.finditer(YON_GENIS, _kucuk(metin))]
+
+
+def olay_basta(metin, tur):
+    """f_olay_basta: tekil olay / birlesik pas cumlesinde olay kelimesi (pas, paslar, pasla, top kaybı ...) ilk 3 kelime icinde mi.
+    Pencere ozetleri icin her zaman True."""
+    if tur not in ("olay", "olay_grup"):
+        return True
+    w = kelimeler(_kucuk(metin))[:3]
+    return any(re.match(OLAY_KELIME, x) for x in w)
+
 
 def kelimeler(s):
     return re.findall(r"[\wçğıöşüÇĞİÖŞÜ]+", s)
@@ -53,8 +82,13 @@ def sayilar(s):
     return out
 
 
-def kontrol(metin, olgu):
+def kontrol(metin, olgu, olay_once=False):
+    """olay_once=True: ek alanlar f_olay_basta (olay kelimesi ilk 3 kelimede degil = 1) ve g_yon (yon/hucum iddiasi = 1) eklenir.
+    Varsayilan (False) sonuc OLCUM_13/14 ile birebir aynidir."""
     res = dict(a_takim_adi=0, b_yasak=0, c_olgu=0, d_uzunluk=0, e_turkce_degil=0, temkin_yok=0)
+    if olay_once:
+        res["f_olay_basta"] = 0 if olay_basta(metin, olgu.get("tur")) else 1
+        res["g_yon"] = 1 if yon_eslesmeleri(metin) else 0
     ml = metin.lower()
     if re.search(BASKA_TAKIM, metin if "A takım" in metin or "B takım" in metin else ml, re.I):
         res["a_takim_adi"] = 1
