@@ -52,7 +52,7 @@ def prf(tp, fp, fn):
     return p, r, (2 * p * r / (p + r) if p + r else 0.0)
 
 
-def run(events, labels, start, end, tol, diagnose=False, quiet=False, n_boot=1000):
+def run(events, labels, start, end, tol, diagnose=False, quiet=False, n_boot=1000, haric=None, veri_dir=None):
     gt = pd.read_csv(labels, dtype=str)
     gt["sec"] = gt["zaman"].map(to_sec)
     gt["tip"] = gt["tip"].str.strip().str.upper()
@@ -60,6 +60,13 @@ def run(events, labels, start, end, tol, diagnose=False, quiet=False, n_boot=100
     evall = pd.read_csv(events)
     ev = evall[(evall.sec >= start) & (evall.sec <= end)].sort_values("sec").reset_index(drop=True)
     ev["tip"] = ev["tip"].str.strip().str.upper()
+    # OLCUM_20: --haric A-B -> bu araliktaki TAHMINLER degerlendirme disi (varsayilan: yok -> eski davranis aynen)
+    haric_ev, haric_gt = [], []
+    for a_, b_ in (haric or []):
+        sel = (ev.sec >= a_) & (ev.sec <= b_)
+        haric_ev += [dict(zaman=fmt(r.sec), sec=round(float(r.sec), 2), tip=r.tip, kimden=int(r.kimden), kime=int(r.kime)) for r in ev[sel].itertuples()]
+        haric_gt += [dict(zaman=fmt(s), tip=t) for s, t in zip(gt.sec, gt.tip) if a_ <= s <= b_]   # bilgi: aralikta etiket varsa (beklenmez)
+        ev = ev[~sel].reset_index(drop=True)
 
     m = match(gt, ev, tol)
     mg = {i for i, _ in m}
@@ -77,7 +84,8 @@ def run(events, labels, start, end, tol, diagnose=False, quiet=False, n_boot=100
         rows.append(dict(grup=name, TP=tp, FP=nfp, FN=nfn, P=round(p, 3), R=round(r, 3), F1=round(f1, 3)))
     for r_ in rows:
         r_["F1_CI95_alt"], r_["F1_CI95_ust"] = (round(x, 3) for x in bootstrap_f1(r_["TP"], r_["FP"], r_["FN"], n_boot))
-    res = dict(table=pd.DataFrame(rows), n_gt=len(gt), n_ev=len(ev), n_ev_disi=len(evall) - len(ev))
+    res = dict(table=pd.DataFrame(rows), n_gt=len(gt), n_ev=len(ev), n_ev_disi=len(evall) - len(ev) - len(haric_ev),
+               haric=[list(h) for h in (haric or [])], haric_tahmin=haric_ev, haric_aralikta_etiket=haric_gt)
     if len(diffs):
         res["fark"] = dict(n=len(diffs), medyan=float(np.median(diffs)), ort=float(diffs.mean()),
                            std=float(diffs.std(ddof=1)) if len(diffs) > 1 else 0.0,
@@ -88,7 +96,7 @@ def run(events, labels, start, end, tol, diagnose=False, quiet=False, n_boot=100
     res["fn"], res["fp"], res["gt"], res["ev"], res["m"], res["cm"] = fn, fp, gt, ev, m, cm
 
     if diagnose:
-        res["kategori"] = categorize(gt, ev, fn, fp, cm, tol)
+        res["kategori"] = categorize(gt, ev, fn, fp, cm, tol, veri_dir or HERE)
     if not quiet:
         report(res, start, end, tol)
     return res
@@ -144,11 +152,11 @@ def paired_bootstrap(res_a, res_b, n_boot=1000, seed=0):
     return pd.DataFrame(out)
 
 
-def categorize(gt, ev, fn, fp, cm, tol):
-    bt = pd.read_csv(os.path.join(HERE, "ball_track.csv")).set_index("frame")
-    pos = pd.read_csv(os.path.join(HERE, "possession.csv"))
-    teams = pd.read_csv(os.path.join(HERE, "teams.csv")).set_index("track_id").team.to_dict()
-    p0 = pd.read_csv(os.path.join(HERE, "players.csv"), usecols=["frame", "track_id", "class_id"])
+def categorize(gt, ev, fn, fp, cm, tol, veri_dir=HERE):
+    bt = pd.read_csv(os.path.join(veri_dir, "ball_track.csv")).set_index("frame")
+    pos = pd.read_csv(os.path.join(veri_dir, "possession.csv"))
+    teams = pd.read_csv(os.path.join(veri_dir, "teams.csv")).set_index("track_id").team.to_dict()
+    p0 = pd.read_csv(os.path.join(veri_dir, "players.csv"), usecols=["frame", "track_id", "class_id"])
     cls0 = p0.groupby("track_id").class_id.agg(lambda s: s.mode().iloc[0]).to_dict()
     tm = match(gt.loc[fn], ev.loc[fp], 3.0)          # ayni tip, 1-3 sn kayma
     tmg = {i for i, _ in tm}
@@ -205,6 +213,9 @@ def report(res, start, end, tol):
         print(f"Isaretli zaman farki (tahmin-gercek, n={f['n']}): medyan {f['medyan']:+.2f} | ort {f['ort']:+.2f} | "
               f"std {f['std']:.2f} | mutlak ort {f['mutlak_ort']:.2f} sn")
     print(f"Tip karisikligi ({len(res['karisiklik'])}):", res["karisiklik"])
+    if res.get("haric"):
+        print(f"Haric tutulan aralik(lar) {res['haric']}: {len(res['haric_tahmin'])} tahmin degerlendirme disi:",
+              [(h["zaman"], h["tip"]) for h in res["haric_tahmin"]], "| aralikta etiket:", res["haric_aralikta_etiket"])
     gt, ev = res["gt"], res["ev"]
     kat = res.get("kategori")
     print("\nFN:")
@@ -231,8 +242,28 @@ if __name__ == "__main__":
     ap.add_argument("--compare", action="append", default=[], metavar="EVENTS_CSV",
                     help="--events'i taban alip bu ayar sonucuyla eslestirilmis bootstrap (1000x) karsilastirmasi; tekrarlanabilir")
     ap.add_argument("--bootstrap", type=int, default=1000, help="bootstrap ornekleme sayisi (F1 %%95 araligi)")
+    ap.add_argument("--haric", action="append", default=[], metavar="A-B",
+                    help="OLCUM_20: [A, B] sn araligindaki TAHMINLER degerlendirme disi (tekrarlanabilir); verilmezse eski davranis")
+    ap.add_argument("--veri-dir", default=None, help="--diagnose icin ball_track/possession/teams/players.csv klasoru (vars. proje klasoru)")
+    ap.add_argument("--json", default=None, help="sonucu (tablo, sapma, FN/FP listesi, haric tutulanlar) bu JSON'a yaz")
     a = ap.parse_args()
-    base = run(a.events, a.labels, a.start, a.end, a.tol, a.diagnose, n_boot=a.bootstrap)
+    haric = [tuple(float(x) for x in h.split("-")) for h in a.haric]
+    base = run(a.events, a.labels, a.start, a.end, a.tol, a.diagnose, n_boot=a.bootstrap, haric=haric,
+               veri_dir=os.path.join(HERE, a.veri_dir) if a.veri_dir else None)
+    if a.json:
+        import json as _json
+        g, e = base["gt"], base["ev"]
+        out = dict(events=a.events, labels=a.labels, start=a.start, end=a.end, tol=a.tol, bootstrap=a.bootstrap, bootstrap_seed=0,
+                   etiket=base["n_gt"], tahmin=base["n_ev"], tablo=base["table"].to_dict("records"), fark=base.get("fark"),
+                   haric=base["haric"], haric_tahmin=base["haric_tahmin"], haric_aralikta_etiket=base["haric_aralikta_etiket"],
+                   karisiklik=base["karisiklik"],
+                   fn=[dict(zaman=fmt(g.sec[i]), tip=g.tip[i]) for i in base["fn"]],
+                   fp=[dict(zaman=fmt(e.sec[j]), tip=e.tip[j], kimden=int(e.kimden[j]), kime=int(e.kime[j])) for j in base["fp"]],
+                   tp=[dict(etiket=fmt(g.sec[i]), tahmin=fmt(e.sec[j]), tip=g.tip[i], fark_sn=round(float(e.sec[j] - g.sec[i]), 3)) for i, j in base["m"]])
+        if "kategori" in base:
+            k = base["kategori"]
+            out["kategori"] = [dict(tur=r.tur, zaman=fmt((g if r.tur == "FN" else e).sec[r.idx]), kategori=r.kategori) for r in k.itertuples()]
+        _json.dump(out, open(a.json, "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=float)
     for c in a.compare:
         var = run(c, a.labels, a.start, a.end, a.tol, quiet=True, n_boot=a.bootstrap)
         print(f"\nEslestirilmis bootstrap ({a.bootstrap}x): {c} - {a.events}")
