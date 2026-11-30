@@ -56,6 +56,8 @@ cap = cv2.VideoCapture(os.path.join(HERE, str(meta["video"])))
 if not cap.isOpened():
     raise SystemExit("HATA: video acilamadi")
 f0, f1 = min(need), max(need)
+from test_kilidi import kilit_kontrol  # TEST_KILIDI.md: kilitli araliklar islenmez
+kilit_kontrol(os.path.join(HERE, str(meta["video"])), f0 / float(meta["fps"]), (f1 + 1) / float(meta["fps"]), "takim_siglip")
 cap.set(cv2.CAP_PROP_POS_FRAMES, f0)
 crops = [None] * len(sel)
 for f in range(f0, f1 + 1):

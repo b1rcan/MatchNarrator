@@ -114,6 +114,8 @@ width = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
 height = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
 start_f = int(START_SEC * fps)
 end_f = total if DURATION_SEC is None else min(total, start_f + int(DURATION_SEC * fps))
+from test_kilidi import kilit_kontrol  # TEST_KILIDI.md: kilitli araliklar islenmez
+kilit_kontrol(VIDEO, start_f / fps, end_f / fps, "extract_v2")
 cap.set(cv2.CAP_PROP_POS_FRAMES, start_f)
 n_total = end_f - start_f
 print(f"Video: {VIDEO} | {fps:.1f} FPS | {width}x{height} | islenecek kare: {n_total}")

@@ -29,6 +29,8 @@ ap.add_argument("--start", type=float, required=True)
 ap.add_argument("--dur", type=float, required=True)
 ap.add_argument("--tag", required=True)
 a = ap.parse_args()
+from test_kilidi import kilit_kontrol  # TEST_KILIDI.md: kilitli araliklar islenmez
+kilit_kontrol(os.path.join(HERE, a.video), a.start, a.start + a.dur, "olcum21a_olc")
 OUT = os.path.join(HERE, "olcum21a", a.tag)
 os.makedirs(OUT, exist_ok=True)
 PY = sys.executable

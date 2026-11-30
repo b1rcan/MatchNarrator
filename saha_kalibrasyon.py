@@ -61,6 +61,8 @@ if _args.start_sec is not None:                  # aralik elle verilirse meta'da
     meta["start_frame"] = int(_args.start_sec * meta["fps"])
     if _args.duration_sec is not None:
         meta["end_frame"] = meta["start_frame"] + int(_args.duration_sec * meta["fps"])
+from test_kilidi import kilit_kontrol  # TEST_KILIDI.md: kilitli araliklar islenmez
+kilit_kontrol(meta["video"], meta["start_frame"] / meta["fps"], meta["end_frame"] / meta["fps"], "saha_kalibrasyon")
 model = YOLO(PITCH_MODEL)
 cap = cv2.VideoCapture(meta["video"])
 cap.set(cv2.CAP_PROP_POS_FRAMES, meta["start_frame"])
