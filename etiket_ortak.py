@@ -71,10 +71,9 @@ def aralik_kontrol(mac):
 
 
 def sha256(yol):
-    # satir sonu normalize: git autocrlf ayari hash'i degistirmesin
-    return hashlib.sha256(open(yol, "rb").read().replace(b"
-", b"
-")).hexdigest()
+    # satir sonu normalize: git autocrlf ayari hash degistirmesin
+    veri = open(yol, "rb").read().replace(bytes([13, 10]), bytes([10]))
+    return hashlib.sha256(veri).hexdigest()
 
 
 def hash_kaydet(ad):
