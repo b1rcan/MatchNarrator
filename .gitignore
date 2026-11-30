@@ -23,3 +23,9 @@ teams*.csv
 events*.csv
 meta.json
 olaylar_zengin.json
+
+# OLCUM_21a: yeni mac videolari ve uretilmis olcum ciktilari/gorselleri
+videolar/
+olcum21a/
+olcum21a_gorseller/
+kontrol_kareleri/
