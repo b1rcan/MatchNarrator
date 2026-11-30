@@ -258,8 +258,9 @@ def m4_karar(olasiliklar, parca, carpan):
 KP_CONF, MIN_POINTS, MAX_ERR_M, MIN_SPREAD, MIN_COVERAGE = 0.5, 4, 2.0, 0.08, 0.25
 
 
-def tek_kare_homografi(saha_model, frame, device=0):
-    """saha_kalibrasyon.py'deki kapilar + cizgi inceltmesi (onceki kare yok). Donus: (H veya None, kapsama)."""
+def tek_kare_homografi(saha_model, frame, device=0, incelt=True):
+    """saha_kalibrasyon.py'deki kapilar + cizgi inceltmesi (onceki kare yok). Donus: (H veya None, kapsama).
+    incelt=False: yalniz anahtar nokta homografisi (hizli; kapsama NaN) - yalnizca siralama ipucu icin."""
     from saha_geometri import VERTICES
     from saha_cizgi import line_mask, coverage, refine
     r = saha_model(frame, verbose=False, device=device)[0]
@@ -279,6 +280,8 @@ def tek_kare_homografi(saha_model, frame, device=0):
                         H = Hc / Hc[2, 2]
     if H is None:
         return None, 0.0
+    if not incelt:
+        return H, float("nan")
     lines = line_mask(frame)
     Hr, c0, c1, _ = refine(frame, H, lines=lines)
     if c1 >= MIN_COVERAGE:

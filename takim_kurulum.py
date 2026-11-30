@@ -13,17 +13,30 @@ Fare: kutuya tikla = sec.  Tuslar:
   1 = A takimi  2 = B takimi  3 = A kaleci  4 = B kaleci  5 = hakem  6 = yanlis tespit (istege bagli)
   N / Bosluk = sonraki kare   B = onceki kare   Z = son secimi geri al   S / Esc = kaydet ve cik
 Her sinif en fazla 5 ornek. Her islemden sonra olcum_setleri/kurulum_<mac>.json yazilir; tekrar
-calistirinca kaldigi kareden devam eder.
+calistirinca kaldigi kareden devam eder. Var olan secimler korunur, yenileri ustune eklenir.
+
+Arama modu (nadir siniflari bulmak icin):
+  python takim_kurulum.py --mac eng_jpn --ara kaleci
+  python takim_kurulum.py --mac eng_jpn --ara hakem
+  Ayni aday kareler (GT'den >= 5 sn, kilit disi) bir kez taranir (dedektor; kalecide ayrica saha anahtar
+  nokta homografisi) ve sonuc takim_onbellek/kurulum_tarama_<mac>.pkl'ye yazilir (yarida kesilirse devam eder).
+  kaleci: once dedektorun KALECI dedigi kutuyu iceren kareler (guvene gore, aralarinda >= 3 sn), sonra
+          ceza sahasi (+2 m) icinde oyuncu/kaleci olan "kale onu" kareleri.
+  hakem : dedektorun HAKEM dedigi kutuyu iceren kareler (guvene gore, aralarinda >= 3 sn).
+  Aranan kutular kalin turuncu cerceveyle vurgulanir ve ilki otomatik secilir. Her modun konumu ayri saklanir.
+  --tarama-n N: yalniz ilk N adayi tara (varsayilan hepsi).
 """
 import argparse
 import datetime
 import json
 import os
+import pickle
+import time
 
 import cv2
 import numpy as np
 
-from etiket_ortak import MACLAR, SET_DIR, KareOkuyucu, aralik_kontrol, ekrana_sigdir, ornek_oku, video_yolu
+from etiket_ortak import HERE, MACLAR, SET_DIR, KareOkuyucu, aralik_kontrol, ekrana_sigdir, ornek_oku, video_yolu
 from takim_etiket import field_mask, inside_field, SINIF_AD
 from test_kilidi import kare_kilitli
 
@@ -54,23 +67,104 @@ def aday_kareler(mac, fps):
     return aday
 
 
+ARA_ARALIK_SN = 3.0     # arama listesinde iki kare arasi en az (ayni ani tekrar tekrar gostermemek icin)
+
+
 class Kurulum:
-    def __init__(self, mac, maks):
+    def __init__(self, mac, maks, ara=None, tarama_n=None):
         aralik_kontrol(mac)
-        self.mac, self.maks = mac, maks
+        self.mac, self.maks, self.ara = mac, maks, ara
         self.okuyucu = KareOkuyucu(mac)
         self.fps = self.okuyucu.fps
         self.aday = aday_kareler(mac, self.fps)
         self.yol = os.path.join(SET_DIR, f"kurulum_{mac}.json")
+        self.konum_anahtar = "konum" if ara is None else f"konum_ara_{ara}"
+        self.json_onceki = {}
         self.ornekler, self.konum = [], 0
         if os.path.exists(self.yol):
-            d = json.load(open(self.yol, encoding="utf-8"))
-            self.ornekler, self.konum = d["ornekler"], int(d.get("konum", 0))
+            self.json_onceki = json.load(open(self.yol, encoding="utf-8"))
+            self.ornekler = self.json_onceki["ornekler"]
+            self.konum = int(self.json_onceki.get(self.konum_anahtar, 0))
         from ultralytics import YOLO
         self.model = YOLO(os.path.join(os.path.dirname(os.path.abspath(__file__)), "best.pt"))
         self.kutu_onbellek = {}
         self.secili = None
         self.tik = None
+        self.vurgu = {}                      # kare -> vurgulanacak kutu indeksleri
+        self.liste = self.aday
+        self.ara_ozet = ""
+        if ara:
+            self.liste, self.vurgu, self.ara_ozet = self.ara_listesi(ara, tarama_n)
+            if not self.liste:
+                raise SystemExit(f"Aranan ({ara}) icin aday kare bulunamadi.")
+        self.konum = min(self.konum, len(self.liste) - 1)
+
+    # ---------------- arama modu ----------------
+    def tara(self, kaleci, tarama_n):
+        """Aday kareleri dedektorle (kalecide ayrica anahtar nokta homografisiyle) bir kez tarar; onbellekli."""
+        import takim_siniflandirici as ts
+        onb_dir = os.path.join(HERE, "takim_onbellek")
+        os.makedirs(onb_dir, exist_ok=True)
+        onb = os.path.join(onb_dir, f"kurulum_tarama_{self.mac}.pkl")
+        d = pickle.load(open(onb, "rb")) if os.path.exists(onb) else {}
+        hedef = sorted(self.aday[:tarama_n] if tarama_n else self.aday)   # sirali okuma daha hizli
+        eksik = [k for k in hedef if k not in d or (kaleci and d[k].get("ceza") is None)]
+        saha = None
+        if kaleci and eksik:
+            from ultralytics import YOLO
+            saha = YOLO(os.path.join(HERE, "football-pitch-detection.pt"))
+        t0 = time.time()
+        for n, k in enumerate(eksik):
+            img = self.okuyucu.oku(k)                      # kilitli kare burada reddedilir
+            kayit = d.get(k) or {"kutular": self.kutular(k, img), "ceza": None}
+            if kaleci and kayit["ceza"] is None:
+                H, _ = ts.tek_kare_homografi(saha, img, incelt=False)
+                kayit["ceza"] = [] if H is None else [
+                    i for i, b in enumerate(kayit["kutular"])
+                    if b["det_sinif"] in (0, 1) and ts.ceza_sahasi_tarafi(H, (b["x1"] + b["x2"]) / 2, b["y2"])]
+            d[k] = kayit
+            if (n + 1) % 100 == 0 or n + 1 == len(eksik):
+                pickle.dump(d, open(onb + ".tmp", "wb"))
+                os.replace(onb + ".tmp", onb)
+                el = time.time() - t0
+                print(f"  tarama {n + 1}/{len(eksik)} | {el / 60:.1f} dk, kalan ~{el / (n + 1) * (len(eksik) - n - 1) / 60:.1f} dk",
+                      flush=True)
+        for k in hedef:
+            self.kutu_onbellek[k] = d[k]["kutular"]
+        return {k: d[k] for k in hedef}
+
+    def _yayilmis(self, puanli):
+        """(kare, puan) listesini puana gore siralar; aralarinda >= ARA_ARALIK_SN olanlar once, kalanlar sonra."""
+        puanli = sorted(puanli, key=lambda x: -x[1])
+        once, sonra, secilen = [], [], []
+        for k, _ in puanli:
+            if all(abs(k - s) >= ARA_ARALIK_SN * self.fps for s in secilen):
+                once.append(k)
+                secilen.append(k)
+            else:
+                sonra.append(k)
+        return once + sonra
+
+    def ara_listesi(self, ara, tarama_n):
+        tr = self.tara(ara == "kaleci", tarama_n)
+        cls = 1 if ara == "kaleci" else 2
+        vurgu, puanli = {}, []
+        for k, v in tr.items():
+            ids = [i for i, b in enumerate(v["kutular"]) if b["det_sinif"] == cls]
+            if ids:
+                vurgu[k] = sorted(ids, key=lambda i: -v["kutular"][i]["conf"])
+                puanli.append((k, max(v["kutular"][i]["conf"] for i in ids)))
+        liste = self._yayilmis(puanli)
+        ozet = f"{'kaleci' if cls == 1 else 'hakem'} sinifli kare: {len(liste)}"
+        if ara == "kaleci":
+            ceza = [(k, len(v["ceza"])) for k, v in tr.items() if v["ceza"] and k not in vurgu]
+            for k, _ in ceza:
+                vurgu[k] = list(tr[k]["ceza"])
+            ek = self._yayilmis(ceza)
+            liste += ek
+            ozet += f" + ceza sahasinda oyuncu olan kare: {len(ek)}"
+        print(f"ARA {ara}: {len(tr)} aday tarandi -> {ozet}")
+        return liste, vurgu, ozet
 
     def kutular(self, k, img):
         if k not in self.kutu_onbellek:
@@ -88,10 +182,14 @@ class Kurulum:
         return {s: sum(1 for o in self.ornekler if o["sinif"] == s) for s in SINIF.values()}
 
     def kaydet(self):
-        d = dict(mac=self.mac, video=MACLAR[self.mac]["video"], takim_A=MACLAR[self.mac]["takim_A"],
+        d = dict(self.json_onceki)          # onceki alanlar (diger modlarin konumlari dahil) korunur
+        d.update(mac=self.mac, video=MACLAR[self.mac]["video"], takim_A=MACLAR[self.mac]["takim_A"],
                  takim_B=MACLAR[self.mac]["takim_B"], tohum=SEED, aday_ayrim_sn=AYRIM_SN,
-                 guncelleme=datetime.datetime.now().isoformat(timespec="seconds"), konum=self.konum,
+                 guncelleme=datetime.datetime.now().isoformat(timespec="seconds"),
                  sayim=self.sayim(), ornekler=self.ornekler)
+        d[self.konum_anahtar] = self.konum
+        d.setdefault("konum", 0)
+        self.json_onceki = d
         tmp = self.yol + ".tmp"
         json.dump(d, open(tmp, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
         os.replace(tmp, self.yol)
@@ -121,6 +219,9 @@ class Kurulum:
             kal = 3 if (s or i == self.secili) else 1
             p1 = (int(b["x1"] * olcek), int(b["y1"] * olcek))
             p2 = (int(b["x2"] * olcek), int(b["y2"] * olcek))
+            if i in self.vurgu.get(k, []):        # arama modunda aranan kutu: kalin turuncu dis cerceve
+                cv2.rectangle(disp, (p1[0] - 6, p1[1] - 6), (p2[0] + 6, p2[1] + 6), (0, 128, 255), 3)
+                cv2.putText(disp, SINIF_AD[b["det_sinif"]], (p1[0] - 6, p1[1] - 10), 0, 0.5, (0, 128, 255), 2)
             cv2.rectangle(disp, p1, p2, (255, 255, 255) if i == self.secili else renk, kal)
         # sag panel
         PW = 320
@@ -148,8 +249,9 @@ class Kurulum:
         govde = np.hstack([disp, panel])
         ust = np.zeros((70, govde.shape[1], 3), np.uint8)
         m = MACLAR[self.mac]
-        cv2.putText(ust, f"KURULUM {self.mac}: {m['takim_A']} | {m['takim_B']} | kare {k} ({k / self.fps:.1f} sn) "
-                         f"aday {self.konum + 1}/{len(self.aday)}", (8, 24), 0, 0.6, (0, 255, 255), 1)
+        mod = f" | ARA {self.ara.upper()}" if self.ara else ""
+        cv2.putText(ust, f"KURULUM {self.mac}{mod}: {m['takim_A']} | {m['takim_B']} | kare {k} ({k / self.fps:.1f} sn) "
+                         f"{self.konum + 1}/{len(self.liste)}", (8, 24), 0, 0.6, (0, 255, 255), 1)
         cv2.putText(ust, "Tikla=kutu sec | 1=A 2=B 3=A kaleci 4=B kaleci 5=hakem 6=yanlis | N/Bosluk=sonraki "
                          "B=onceki Z=geri al S/Esc=kaydet+cik", (8, 54), 0, 0.5, (255, 255, 255), 1)
         return np.vstack([ust, govde])
@@ -159,11 +261,11 @@ class Kurulum:
         cv2.namedWindow(win, cv2.WINDOW_AUTOSIZE)
         cv2.setMouseCallback(win, self.fare_cb)
         while True:
-            k = self.aday[self.konum]
+            k = self.liste[self.konum]
             img = self.okuyucu.oku(k)
             kutular = self.kutular(k, img)
             olcek = ekrana_sigdir(img.shape[1], img.shape[0], *self.maks)
-            self.secili, self.tik = None, None
+            self.secili, self.tik = (self.vurgu[k][0] if self.vurgu.get(k) else None), None
             degisti = False
             while not degisti:
                 cv2.imshow(win, self.ciz(img, k, kutular, olcek))
@@ -188,7 +290,7 @@ class Kurulum:
                     self.ornekler.pop()
                     self.kaydet()
                 elif t in (ord("n"), ord("N"), ord(" ")):
-                    self.konum = min(self.konum + 1, len(self.aday) - 1)
+                    self.konum = min(self.konum + 1, len(self.liste) - 1)
                     self.kaydet()
                     degisti = True
                 elif t in (ord("b"), ord("B")):
@@ -206,5 +308,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--mac", required=True, choices=list(MACLAR))
     ap.add_argument("--maks", default="1250x760", help="kare alaninin en buyuk boyutu GxY")
+    ap.add_argument("--ara", choices=["kaleci", "hakem"], help="nadir sinifi iceren kareleri one al")
+    ap.add_argument("--tarama-n", type=int, default=None, help="arama modunda yalniz ilk N aday taransin")
     a = ap.parse_args()
-    Kurulum(a.mac, tuple(int(v) for v in a.maks.lower().split("x"))).calis()
+    Kurulum(a.mac, tuple(int(v) for v in a.maks.lower().split("x")), a.ara, a.tarama_n).calis()
