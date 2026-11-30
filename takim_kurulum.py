@@ -1,0 +1,210 @@
+"""
+takim_kurulum.py - Mac basi gozetimli takim kurulumu: her sinif icin 5 ornek kutu secimi.
+
+  python takim_kurulum.py --mac barcelona
+  python takim_kurulum.py --mac eng_jpn
+
+Aday kareler mac araliginden (etiket_ortak.MACLAR) sabit tohumla rastgele secilir ve takim_gt orneklerinden
+(olcum_setleri/ornek_takim.csv) her birine EN AZ 5 sn uzaktadir (degerlendirmedeki +-2 sn iz pencereleriyle
+cakismaz). Kilitli araliklar (TEST_KILIDI.md) kare okuyucuda kodla reddedilir. Kutular mevcut dedektorden
+(best.pt, oyuncu/kaleci/hakem, conf 0.30, imgsz 960, extract_v2 saha maskesi) gelir.
+
+Fare: kutuya tikla = sec.  Tuslar:
+  1 = A takimi  2 = B takimi  3 = A kaleci  4 = B kaleci  5 = hakem  6 = yanlis tespit (istege bagli)
+  N / Bosluk = sonraki kare   B = onceki kare   Z = son secimi geri al   S / Esc = kaydet ve cik
+Her sinif en fazla 5 ornek. Her islemden sonra olcum_setleri/kurulum_<mac>.json yazilir; tekrar
+calistirinca kaldigi kareden devam eder.
+"""
+import argparse
+import datetime
+import json
+import os
+
+import cv2
+import numpy as np
+
+from etiket_ortak import MACLAR, SET_DIR, KareOkuyucu, aralik_kontrol, ekrana_sigdir, ornek_oku, video_yolu
+from takim_etiket import field_mask, inside_field, SINIF_AD
+from test_kilidi import kare_kilitli
+
+SEED = 20261201
+AYRIM_SN = 5.0
+N_ADAY = 3000
+HEDEF = 5
+SINIF = {1: "A_takimi", 2: "B_takimi", 3: "A_kaleci", 4: "B_kaleci", 5: "hakem", 6: "yanlis_tespit"}
+ZORUNLU = ["A_takimi", "B_takimi", "A_kaleci", "B_kaleci", "hakem"]
+RENK = {"A_takimi": (255, 255, 0), "B_takimi": (255, 0, 255), "A_kaleci": (0, 165, 255),
+        "B_kaleci": (0, 255, 0), "hakem": (0, 0, 255), "yanlis_tespit": (128, 128, 128)}
+
+
+def aday_kareler(mac, fps):
+    a, b = MACLAR[mac]["aralik"]
+    gt_kareler = np.array(sorted({int(r["kare"]) for r in ornek_oku("ornek_takim.csv") if r["mac"] == mac}))
+    rng = np.random.default_rng(SEED + (0 if mac == "barcelona" else 1))
+    fa, fb = int(np.ceil(a * fps)), int(np.floor(b * fps)) - 1
+    aday, deneme = [], 0
+    while len(aday) < N_ADAY and deneme < 50 * N_ADAY:
+        deneme += 1
+        k = int(rng.integers(fa, fb + 1))
+        if len(gt_kareler) and np.min(np.abs(gt_kareler - k)) < AYRIM_SN * fps:
+            continue
+        if kare_kilitli(video_yolu(mac), k, fps) or k in aday:
+            continue
+        aday.append(k)
+    return aday
+
+
+class Kurulum:
+    def __init__(self, mac, maks):
+        aralik_kontrol(mac)
+        self.mac, self.maks = mac, maks
+        self.okuyucu = KareOkuyucu(mac)
+        self.fps = self.okuyucu.fps
+        self.aday = aday_kareler(mac, self.fps)
+        self.yol = os.path.join(SET_DIR, f"kurulum_{mac}.json")
+        self.ornekler, self.konum = [], 0
+        if os.path.exists(self.yol):
+            d = json.load(open(self.yol, encoding="utf-8"))
+            self.ornekler, self.konum = d["ornekler"], int(d.get("konum", 0))
+        from ultralytics import YOLO
+        self.model = YOLO(os.path.join(os.path.dirname(os.path.abspath(__file__)), "best.pt"))
+        self.kutu_onbellek = {}
+        self.secili = None
+        self.tik = None
+
+    def kutular(self, k, img):
+        if k not in self.kutu_onbellek:
+            field = field_mask(img)
+            r = self.model.predict(img, classes=[0, 1, 2], conf=0.30, imgsz=960, device=0, verbose=False)[0]
+            out = []
+            for cls, conf, xyxy in zip(r.boxes.cls.int().tolist(), r.boxes.conf.tolist(), r.boxes.xyxy.tolist()):
+                x1, y1, x2, y2 = map(int, xyxy)
+                if inside_field(field, (x1 + x2) / 2, y2):
+                    out.append(dict(x1=x1, y1=y1, x2=x2, y2=y2, det_sinif=cls, conf=round(conf, 3)))
+            self.kutu_onbellek[k] = out
+        return self.kutu_onbellek[k]
+
+    def sayim(self):
+        return {s: sum(1 for o in self.ornekler if o["sinif"] == s) for s in SINIF.values()}
+
+    def kaydet(self):
+        d = dict(mac=self.mac, video=MACLAR[self.mac]["video"], takim_A=MACLAR[self.mac]["takim_A"],
+                 takim_B=MACLAR[self.mac]["takim_B"], tohum=SEED, aday_ayrim_sn=AYRIM_SN,
+                 guncelleme=datetime.datetime.now().isoformat(timespec="seconds"), konum=self.konum,
+                 sayim=self.sayim(), ornekler=self.ornekler)
+        tmp = self.yol + ".tmp"
+        json.dump(d, open(tmp, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+        os.replace(tmp, self.yol)
+
+    def fare_cb(self, ev, x, y, flags, param):
+        if ev == cv2.EVENT_LBUTTONDOWN:
+            self.tik = (x, y)
+
+    def kutu_bul(self, kutular, ox, oy, olcek):
+        ic = [(b["x2"] - b["x1"]) * (b["y2"] - b["y1"]) for b in kutular]
+        aday = [i for i, b in enumerate(kutular) if b["x1"] <= ox <= b["x2"] and b["y1"] <= oy <= b["y2"]]
+        if aday:
+            return min(aday, key=lambda i: ic[i])
+        if not kutular:
+            return None
+        d = [np.hypot((b["x1"] + b["x2"]) / 2 - ox, (b["y1"] + b["y2"]) / 2 - oy) for b in kutular]
+        i = int(np.argmin(d))
+        return i if d[i] * olcek <= 25 else None
+
+    def ciz(self, img, k, kutular, olcek):
+        H, W = img.shape[:2]
+        disp = cv2.resize(img, (int(W * olcek), int(H * olcek)), interpolation=cv2.INTER_AREA) if olcek < 1 else img.copy()
+        secilmis = {(o["kare"], o["x1"], o["y1"], o["x2"], o["y2"]): o["sinif"] for o in self.ornekler}
+        for i, b in enumerate(kutular):
+            s = secilmis.get((k, b["x1"], b["y1"], b["x2"], b["y2"]))
+            renk = RENK[s] if s else (0, 255, 255)
+            kal = 3 if (s or i == self.secili) else 1
+            p1 = (int(b["x1"] * olcek), int(b["y1"] * olcek))
+            p2 = (int(b["x2"] * olcek), int(b["y2"] * olcek))
+            cv2.rectangle(disp, p1, p2, (255, 255, 255) if i == self.secili else renk, kal)
+        # sag panel
+        PW = 320
+        panel = np.zeros((disp.shape[0], PW, 3), np.uint8)
+        if self.secili is not None and self.secili < len(kutular):
+            b = kutular[self.secili]
+            bw, bh = b["x2"] - b["x1"], b["y2"] - b["y1"]
+            cx1, cy1 = max(b["x1"] - bw // 2, 0), max(b["y1"] - bh // 4, 0)
+            cx2, cy2 = min(b["x2"] + bw // 2, W), min(b["y2"] + bh // 4, H)
+            kes = img[cy1:cy2, cx1:cx2]
+            s = min((PW - 10) / max(kes.shape[1], 1), 300 / max(kes.shape[0], 1))
+            kes = cv2.resize(kes, (max(int(kes.shape[1] * s), 1), max(int(kes.shape[0] * s), 1)),
+                             interpolation=cv2.INTER_CUBIC)
+            panel[5:5 + kes.shape[0], 5:5 + kes.shape[1]] = kes
+            cv2.putText(panel, f"dedektor: {SINIF_AD[b['det_sinif']]} {b['conf']:.2f}", (5, 325), 0, 0.5,
+                        (255, 255, 255), 1)
+        y = 360
+        say = self.sayim()
+        for kod, s in SINIF.items():
+            cv2.putText(panel, f"{kod} {s}: {say[s]}/{HEDEF}" + ("" if s in ZORUNLU else " (istege bagli)"),
+                        (5, y), 0, 0.5, RENK[s], 1)
+            y += 24
+        if all(say[s] >= HEDEF for s in ZORUNLU):
+            cv2.putText(panel, "ZORUNLU SINIFLAR TAMAM - S", (5, y + 10), 0, 0.5, (0, 255, 0), 2)
+        govde = np.hstack([disp, panel])
+        ust = np.zeros((70, govde.shape[1], 3), np.uint8)
+        m = MACLAR[self.mac]
+        cv2.putText(ust, f"KURULUM {self.mac}: {m['takim_A']} | {m['takim_B']} | kare {k} ({k / self.fps:.1f} sn) "
+                         f"aday {self.konum + 1}/{len(self.aday)}", (8, 24), 0, 0.6, (0, 255, 255), 1)
+        cv2.putText(ust, "Tikla=kutu sec | 1=A 2=B 3=A kaleci 4=B kaleci 5=hakem 6=yanlis | N/Bosluk=sonraki "
+                         "B=onceki Z=geri al S/Esc=kaydet+cik", (8, 54), 0, 0.5, (255, 255, 255), 1)
+        return np.vstack([ust, govde])
+
+    def calis(self):
+        win = f"takim_kurulum_{self.mac}"
+        cv2.namedWindow(win, cv2.WINDOW_AUTOSIZE)
+        cv2.setMouseCallback(win, self.fare_cb)
+        while True:
+            k = self.aday[self.konum]
+            img = self.okuyucu.oku(k)
+            kutular = self.kutular(k, img)
+            olcek = ekrana_sigdir(img.shape[1], img.shape[0], *self.maks)
+            self.secili, self.tik = None, None
+            degisti = False
+            while not degisti:
+                cv2.imshow(win, self.ciz(img, k, kutular, olcek))
+                t = cv2.waitKey(20) & 0xFF
+                if cv2.getWindowProperty(win, cv2.WND_PROP_VISIBLE) < 1:
+                    t = ord("s")
+                if self.tik is not None:
+                    tx, ty = self.tik
+                    self.tik = None
+                    if ty >= 70 and tx < int(img.shape[1] * olcek):
+                        self.secili = self.kutu_bul(kutular, tx / olcek, (ty - 70) / olcek, olcek)
+                if ord("1") <= t <= ord("6") and self.secili is not None:
+                    s = SINIF[t - ord("0")]
+                    b = kutular[self.secili]
+                    zaten = any(o["kare"] == k and o["x1"] == b["x1"] and o["y1"] == b["y1"] and o["x2"] == b["x2"]
+                                and o["y2"] == b["y2"] for o in self.ornekler)
+                    if not zaten and self.sayim()[s] < HEDEF:
+                        self.ornekler.append(dict(sinif=s, kare=k, zaman_sn=round(k / self.fps, 2), **b))
+                        self.kaydet()
+                    self.secili = None
+                elif t in (ord("z"), ord("Z")) and self.ornekler:
+                    self.ornekler.pop()
+                    self.kaydet()
+                elif t in (ord("n"), ord("N"), ord(" ")):
+                    self.konum = min(self.konum + 1, len(self.aday) - 1)
+                    self.kaydet()
+                    degisti = True
+                elif t in (ord("b"), ord("B")):
+                    self.konum = max(self.konum - 1, 0)
+                    self.kaydet()
+                    degisti = True
+                elif t in (ord("s"), ord("S"), 27):
+                    self.kaydet()
+                    cv2.destroyAllWindows()
+                    print(f"Kaydedildi: {self.yol} {self.sayim()}")
+                    return
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--mac", required=True, choices=list(MACLAR))
+    ap.add_argument("--maks", default="1250x760", help="kare alaninin en buyuk boyutu GxY")
+    a = ap.parse_args()
+    Kurulum(a.mac, tuple(int(v) for v in a.maks.lower().split("x"))).calis()
