@@ -1,0 +1,7032 @@
+{
+ "tarih": "2026-11-30T14:55:04",
+ "pencere_sn": 2.0,
+ "gt_n": 300,
+ "kismi": false,
+ "maclar": {
+  "barcelona": {
+   "bilgi": {
+    "gt_n": 150,
+    "belirsiz": 11,
+    "gt_sinif": {
+     "A_takimi": 59,
+     "B_takimi": 57,
+     "A_kaleci": 2,
+     "B_kaleci": 6,
+     "hakem": 15,
+     "yanlis_tespit": 0,
+     "belirsiz": 11
+    },
+    "kurulum_sayim": {
+     "A_takimi": 5,
+     "B_takimi": 4,
+     "A_kaleci": 1,
+     "B_kaleci": 2,
+     "hakem": 5,
+     "yanlis_tespit": 0
+    },
+    "kurulum_eksik_izinli": true,
+    "loo": {
+     "M1_knn": 0.765,
+     "M1_lr": 0.882,
+     "M2_knn": 0.765,
+     "M2_lr": 0.882
+    },
+    "m3_taban": "M1_lr",
+    "kaleci_tarafi": {},
+    "kaleci_taraf_ham": {},
+    "iz_eslesme_orani": 0.98,
+    "homografi_guvenilir_orani": 0.173,
+    "m0": {
+     "iz": 5672,
+     "fit_iz": 2129,
+     "ayni_anda_hakem_kume0": 3.26,
+     "ayni_anda_hakem_kume1": 1.06,
+     "hakemden_oyuncuya": 1305,
+     "kume_merkezleri": {
+      "B_takimi": [
+       192.7,
+       118.8,
+       180.6
+      ],
+      "A_takimi": [
+       119.4,
+       135.5,
+       138.2
+      ]
+     }
+    },
+    "pencere_sn": 2.0
+   },
+   "sonuc": {
+    "M0": {
+     "n": 139,
+     "dogru": 115,
+     "dogruluk": 0.827,
+     "ci95": [
+      0.756,
+      0.881
+     ],
+     "rol_dogruluk": 0.827,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 59,
+       "dogruluk": 1.0
+      },
+      "B_takimi": {
+       "n": 57,
+       "dogru": 56,
+       "dogruluk": 0.982
+      },
+      "A_kaleci": {
+       "n": 2,
+       "dogru": 0,
+       "dogruluk": 0.0
+      },
+      "B_kaleci": {
+       "n": 6,
+       "dogru": 0,
+       "dogruluk": 0.0
+      },
+      "hakem": {
+       "n": 15,
+       "dogru": 0,
+       "dogruluk": 0.0
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 59,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0,
+       "kaleci_takimsiz": 0
+      },
+      "B_takimi": {
+       "A_takimi": 0,
+       "B_takimi": 56,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 1,
+       "yanlis_tespit": 0,
+       "kaleci_takimsiz": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 2,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0,
+       "kaleci_takimsiz": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 6,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0,
+       "kaleci_takimsiz": 0
+      },
+      "hakem": {
+       "A_takimi": 14,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0,
+       "kaleci_takimsiz": 1
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0,
+       "kaleci_takimsiz": 0
+      }
+     }
+    },
+    "M1_knn": {
+     "n": 139,
+     "dogru": 105,
+     "dogruluk": 0.755,
+     "ci95": [
+      0.678,
+      0.819
+     ],
+     "rol_dogruluk": 0.755,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 33,
+       "dogruluk": 0.559
+      },
+      "B_takimi": {
+       "n": 57,
+       "dogru": 55,
+       "dogruluk": 0.965
+      },
+      "A_kaleci": {
+       "n": 2,
+       "dogru": 2,
+       "dogruluk": 1.0
+      },
+      "B_kaleci": {
+       "n": 6,
+       "dogru": 6,
+       "dogruluk": 1.0
+      },
+      "hakem": {
+       "n": 15,
+       "dogru": 9,
+       "dogruluk": 0.6
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 33,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 26,
+       "yanlis_tespit": 0
+      },
+      "B_takimi": {
+       "A_takimi": 0,
+       "B_takimi": 55,
+       "A_kaleci": 0,
+       "B_kaleci": 1,
+       "hakem": 1,
+       "yanlis_tespit": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 2,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 6,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "hakem": {
+       "A_takimi": 6,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 9,
+       "yanlis_tespit": 0
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      }
+     }
+    },
+    "M1_lr": {
+     "n": 139,
+     "dogru": 120,
+     "dogruluk": 0.863,
+     "ci95": [
+      0.796,
+      0.911
+     ],
+     "rol_dogruluk": 0.863,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 49,
+       "dogruluk": 0.831
+      },
+      "B_takimi": {
+       "n": 57,
+       "dogru": 55,
+       "dogruluk": 0.965
+      },
+      "A_kaleci": {
+       "n": 2,
+       "dogru": 2,
+       "dogruluk": 1.0
+      },
+      "B_kaleci": {
+       "n": 6,
+       "dogru": 6,
+       "dogruluk": 1.0
+      },
+      "hakem": {
+       "n": 15,
+       "dogru": 8,
+       "dogruluk": 0.533
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 49,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 10,
+       "yanlis_tespit": 0
+      },
+      "B_takimi": {
+       "A_takimi": 1,
+       "B_takimi": 55,
+       "A_kaleci": 0,
+       "B_kaleci": 1,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 2,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 6,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "hakem": {
+       "A_takimi": 7,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 8,
+       "yanlis_tespit": 0
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      }
+     }
+    },
+    "M2_knn": {
+     "n": 139,
+     "dogru": 110,
+     "dogruluk": 0.791,
+     "ci95": [
+      0.716,
+      0.851
+     ],
+     "rol_dogruluk": 0.791,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 36,
+       "dogruluk": 0.61
+      },
+      "B_takimi": {
+       "n": 57,
+       "dogru": 55,
+       "dogruluk": 0.965
+      },
+      "A_kaleci": {
+       "n": 2,
+       "dogru": 2,
+       "dogruluk": 1.0
+      },
+      "B_kaleci": {
+       "n": 6,
+       "dogru": 6,
+       "dogruluk": 1.0
+      },
+      "hakem": {
+       "n": 15,
+       "dogru": 11,
+       "dogruluk": 0.733
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 36,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 23,
+       "yanlis_tespit": 0
+      },
+      "B_takimi": {
+       "A_takimi": 1,
+       "B_takimi": 55,
+       "A_kaleci": 0,
+       "B_kaleci": 1,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 2,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 6,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "hakem": {
+       "A_takimi": 4,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 11,
+       "yanlis_tespit": 0
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      }
+     }
+    },
+    "M2_lr": {
+     "n": 139,
+     "dogru": 121,
+     "dogruluk": 0.871,
+     "ci95": [
+      0.805,
+      0.916
+     ],
+     "rol_dogruluk": 0.871,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 51,
+       "dogruluk": 0.864
+      },
+      "B_takimi": {
+       "n": 57,
+       "dogru": 55,
+       "dogruluk": 0.965
+      },
+      "A_kaleci": {
+       "n": 2,
+       "dogru": 2,
+       "dogruluk": 1.0
+      },
+      "B_kaleci": {
+       "n": 6,
+       "dogru": 6,
+       "dogruluk": 1.0
+      },
+      "hakem": {
+       "n": 15,
+       "dogru": 7,
+       "dogruluk": 0.467
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 51,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 8,
+       "yanlis_tespit": 0
+      },
+      "B_takimi": {
+       "A_takimi": 1,
+       "B_takimi": 55,
+       "A_kaleci": 0,
+       "B_kaleci": 1,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 2,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 6,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "hakem": {
+       "A_takimi": 8,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 7,
+       "yanlis_tespit": 0
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      }
+     }
+    },
+    "M3": {
+     "n": 139,
+     "dogru": 122,
+     "dogruluk": 0.878,
+     "ci95": [
+      0.813,
+      0.922
+     ],
+     "rol_dogruluk": 0.878,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 48,
+       "dogruluk": 0.814
+      },
+      "B_takimi": {
+       "n": 57,
+       "dogru": 56,
+       "dogruluk": 0.982
+      },
+      "A_kaleci": {
+       "n": 2,
+       "dogru": 2,
+       "dogruluk": 1.0
+      },
+      "B_kaleci": {
+       "n": 6,
+       "dogru": 6,
+       "dogruluk": 1.0
+      },
+      "hakem": {
+       "n": 15,
+       "dogru": 10,
+       "dogruluk": 0.667
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 48,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 11,
+       "yanlis_tespit": 0
+      },
+      "B_takimi": {
+       "A_takimi": 0,
+       "B_takimi": 56,
+       "A_kaleci": 0,
+       "B_kaleci": 1,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 2,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 6,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "hakem": {
+       "A_takimi": 5,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 10,
+       "yanlis_tespit": 0
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      }
+     }
+    },
+    "M4": {
+     "n": 139,
+     "dogru": 122,
+     "dogruluk": 0.878,
+     "ci95": [
+      0.813,
+      0.922
+     ],
+     "rol_dogruluk": 0.878,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 48,
+       "dogruluk": 0.814
+      },
+      "B_takimi": {
+       "n": 57,
+       "dogru": 56,
+       "dogruluk": 0.982
+      },
+      "A_kaleci": {
+       "n": 2,
+       "dogru": 2,
+       "dogruluk": 1.0
+      },
+      "B_kaleci": {
+       "n": 6,
+       "dogru": 6,
+       "dogruluk": 1.0
+      },
+      "hakem": {
+       "n": 15,
+       "dogru": 10,
+       "dogruluk": 0.667
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 48,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 11,
+       "yanlis_tespit": 0
+      },
+      "B_takimi": {
+       "A_takimi": 0,
+       "B_takimi": 56,
+       "A_kaleci": 0,
+       "B_kaleci": 1,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 2,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 6,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "hakem": {
+       "A_takimi": 5,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 10,
+       "yanlis_tespit": 0
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      }
+     }
+    }
+   },
+   "ornek_tahmin": [
+    {
+     "ornek_id": "tkm_000",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_001",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_002",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_003",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_004",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.889,
+     "bolme": 8,
+     "parca": [
+      46,
+      55
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_005",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 90,
+     "oy_orani": 0.944,
+     "bolme": 0,
+     "parca": [
+      0,
+      90
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_006",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 98,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      98
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_007",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_008",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 97,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      97
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_009",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.831,
+     "bolme": 1,
+     "parca": [
+      0,
+      71
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_010",
+     "gt": "B_kaleci",
+     "M0": "B_takimi",
+     "M1_knn": "B_kaleci",
+     "M1_lr": "B_kaleci",
+     "M2_knn": "B_kaleci",
+     "M2_lr": "B_kaleci",
+     "M3": "B_kaleci",
+     "M4": "B_kaleci",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_011",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.812,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_012",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_013",
+     "gt": "B_kaleci",
+     "M0": "B_takimi",
+     "M1_knn": "B_kaleci",
+     "M1_lr": "B_kaleci",
+     "M2_knn": "B_kaleci",
+     "M2_lr": "B_kaleci",
+     "M3": "B_kaleci",
+     "M4": "B_kaleci",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_014",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 98,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      98
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_015",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.871,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_016",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.95,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_017",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_018",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.921,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_019",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 9,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      9
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_020",
+     "gt": "belirsiz",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 84,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      84
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_021",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.883,
+     "bolme": 1,
+     "parca": [
+      0,
+      77
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_022",
+     "gt": "B_kaleci",
+     "M0": "B_takimi",
+     "M1_knn": "B_kaleci",
+     "M1_lr": "B_kaleci",
+     "M2_knn": "B_kaleci",
+     "M2_lr": "B_kaleci",
+     "M3": "B_kaleci",
+     "M4": "B_kaleci",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_023",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 55,
+     "oy_orani": 0.964,
+     "bolme": 0,
+     "parca": [
+      0,
+      55
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_024",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_025",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 80,
+     "oy_orani": 0.963,
+     "bolme": 0,
+     "parca": [
+      0,
+      80
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_026",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 98,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      98
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_027",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 65,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      65
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_028",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 89,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      89
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_029",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_030",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 62,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      62
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_031",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 96,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      96
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_032",
+     "gt": "B_takimi",
+     "M0": "hakem",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 27,
+     "oy_orani": 0.8,
+     "bolme": 2,
+     "parca": [
+      5,
+      10
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_033",
+     "gt": "A_kaleci",
+     "M0": "B_takimi",
+     "M1_knn": "A_kaleci",
+     "M1_lr": "A_kaleci",
+     "M2_knn": "A_kaleci",
+     "M2_lr": "A_kaleci",
+     "M3": "A_kaleci",
+     "M4": "A_kaleci",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_034",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.8,
+     "bolme": 8,
+     "parca": [
+      46,
+      51
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_035",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_036",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_037",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.931,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_038",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 1,
+     "parca": [
+      0,
+      64
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_039",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.778,
+     "bolme": 11,
+     "parca": [
+      45,
+      54
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_040",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_041",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 94,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      94
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_042",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_043",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.98,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_044",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.9,
+     "bolme": 7,
+     "parca": [
+      41,
+      51
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_045",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_046",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 84,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      84
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_047",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.831,
+     "bolme": 1,
+     "parca": [
+      12,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_048",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 100,
+     "oy_orani": 0.556,
+     "bolme": 10,
+     "parca": [
+      45,
+      54
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_049",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_050",
+     "gt": "B_kaleci",
+     "M0": "B_takimi",
+     "M1_knn": "B_kaleci",
+     "M1_lr": "B_kaleci",
+     "M2_knn": "B_kaleci",
+     "M2_lr": "B_kaleci",
+     "M3": "B_kaleci",
+     "M4": "B_kaleci",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_051",
+     "gt": "belirsiz",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 0,
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_052",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 96,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      96
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_053",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 1,
+     "parca": [
+      31,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_054",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 1,
+     "parca": [
+      0,
+      61
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_055",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.99,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_056",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 97,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      97
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_057",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.99,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_058",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.714,
+     "bolme": 10,
+     "parca": [
+      46,
+      53
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_059",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.859,
+     "bolme": 1,
+     "parca": [
+      16,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_060",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 92,
+     "oy_orani": 1.0,
+     "bolme": 1,
+     "parca": [
+      0,
+      54
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_061",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 51,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      51
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_062",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_063",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.873,
+     "bolme": 1,
+     "parca": [
+      0,
+      79
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_064",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 89,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      89
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_065",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_066",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_067",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_068",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 53,
+     "oy_orani": 1.0,
+     "bolme": 1,
+     "parca": [
+      23,
+      53
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_069",
+     "gt": "belirsiz",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 12,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      12
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_070",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.95,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_071",
+     "gt": "belirsiz",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 51,
+     "oy_orani": 0.98,
+     "bolme": 0,
+     "parca": [
+      0,
+      51
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_072",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_073",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.851,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_074",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.842,
+     "bolme": 1,
+     "parca": [
+      6,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_075",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.811,
+     "bolme": 2,
+     "parca": [
+      41,
+      78
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_076",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 97,
+     "oy_orani": 0.907,
+     "bolme": 0,
+     "parca": [
+      0,
+      97
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_077",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_078",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.809,
+     "bolme": 1,
+     "parca": [
+      0,
+      89
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_079",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 25,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      25
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_080",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 63,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      63
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_081",
+     "gt": "belirsiz",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 18,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      18
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_082",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 93,
+     "oy_orani": 0.989,
+     "bolme": 0,
+     "parca": [
+      0,
+      93
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_083",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_084",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 95,
+     "oy_orani": 0.989,
+     "bolme": 0,
+     "parca": [
+      0,
+      95
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_085",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_086",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.811,
+     "bolme": 1,
+     "parca": [
+      0,
+      53
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_087",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.842,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_088",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_089",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 93,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      93
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_090",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_091",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.97,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_092",
+     "gt": "B_kaleci",
+     "M0": "B_takimi",
+     "M1_knn": "B_kaleci",
+     "M1_lr": "B_kaleci",
+     "M2_knn": "B_kaleci",
+     "M2_lr": "B_kaleci",
+     "M3": "B_kaleci",
+     "M4": "B_kaleci",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_093",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.911,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_094",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_095",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 78,
+     "oy_orani": 0.958,
+     "bolme": 5,
+     "parca": [
+      34,
+      58
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_096",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.803,
+     "bolme": 1,
+     "parca": [
+      25,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_097",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.99,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_098",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.99,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_099",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_100",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_101",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 95,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      95
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_102",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 81,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      81
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_103",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 54,
+     "oy_orani": 0.8,
+     "bolme": 2,
+     "parca": [
+      49,
+      54
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_104",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 85,
+     "oy_orani": 0.8,
+     "bolme": 1,
+     "parca": [
+      25,
+      85
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_105",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.98,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_106",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 77,
+     "oy_orani": 0.929,
+     "bolme": 1,
+     "parca": [
+      49,
+      77
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_107",
+     "gt": "belirsiz",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 35,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      35
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_108",
+     "gt": "hakem",
+     "M0": "kaleci_takimsiz",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 17,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      17
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_109",
+     "gt": "belirsiz",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 52,
+     "oy_orani": 0.818,
+     "bolme": 2,
+     "parca": [
+      10,
+      43
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_110",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 94,
+     "oy_orani": 0.926,
+     "bolme": 0,
+     "parca": [
+      0,
+      94
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_111",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 83,
+     "oy_orani": 0.988,
+     "bolme": 0,
+     "parca": [
+      0,
+      83
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_112",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 78,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      78
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_113",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_114",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 94,
+     "oy_orani": 0.989,
+     "bolme": 0,
+     "parca": [
+      0,
+      94
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_115",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 40,
+     "oy_orani": 0.875,
+     "bolme": 0,
+     "parca": [
+      0,
+      40
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_116",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_117",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 57,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      57
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_118",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 67,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      67
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_119",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.911,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_120",
+     "gt": "belirsiz",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 0,
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_121",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 74,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      74
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_122",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 58,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      58
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_123",
+     "gt": "belirsiz",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.812,
+     "bolme": 3,
+     "parca": [
+      35,
+      51
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_124",
+     "gt": "belirsiz",
+     "M0": "A_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 0.949,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_125",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_kaleci",
+     "M1_lr": "B_kaleci",
+     "M2_knn": "B_kaleci",
+     "M2_lr": "B_kaleci",
+     "M3": "B_kaleci",
+     "M4": "B_kaleci",
+     "iz_uzunluk": 0,
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_126",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.911,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_127",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 0.89,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_128",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.861,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_129",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 95,
+     "oy_orani": 0.937,
+     "bolme": 0,
+     "parca": [
+      0,
+      95
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_130",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_131",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 95,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      95
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_132",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 0.96,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_133",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.87,
+     "bolme": 2,
+     "parca": [
+      5,
+      74
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_134",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_135",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.833,
+     "bolme": 9,
+     "parca": [
+      44,
+      56
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_136",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.838,
+     "bolme": 6,
+     "parca": [
+      28,
+      96
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_137",
+     "gt": "hakem",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 89,
+     "oy_orani": 0.921,
+     "bolme": 0,
+     "parca": [
+      0,
+      89
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_138",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 0.91,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_139",
+     "gt": "A_kaleci",
+     "M0": "B_takimi",
+     "M1_knn": "A_kaleci",
+     "M1_lr": "A_kaleci",
+     "M2_knn": "A_kaleci",
+     "M2_lr": "A_kaleci",
+     "M3": "A_kaleci",
+     "M4": "A_kaleci",
+     "iz_uzunluk": 66,
+     "oy_orani": 0.848,
+     "bolme": 0,
+     "parca": [
+      0,
+      66
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_140",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 73,
+     "oy_orani": 0.973,
+     "bolme": 0,
+     "parca": [
+      0,
+      73
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_141",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 9,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      9
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_142",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_143",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.97,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_144",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 89,
+     "oy_orani": 0.881,
+     "bolme": 1,
+     "parca": [
+      0,
+      42
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_145",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 9,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      9
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_146",
+     "gt": "belirsiz",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 52,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      52
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_147",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "A_takimi",
+     "M2_knn": "hakem",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 0.8,
+     "bolme": 8,
+     "parca": [
+      45,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_148",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.812,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_149",
+     "gt": "B_kaleci",
+     "M0": "B_takimi",
+     "M1_knn": "B_kaleci",
+     "M1_lr": "B_kaleci",
+     "M2_knn": "B_kaleci",
+     "M2_lr": "B_kaleci",
+     "M3": "B_kaleci",
+     "M4": "B_kaleci",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    }
+   ]
+  },
+  "eng_jpn": {
+   "bilgi": {
+    "gt_n": 150,
+    "belirsiz": 2,
+    "gt_sinif": {
+     "A_takimi": 59,
+     "B_takimi": 61,
+     "A_kaleci": 0,
+     "B_kaleci": 5,
+     "hakem": 14,
+     "yanlis_tespit": 9,
+     "belirsiz": 2
+    },
+    "kurulum_sayim": {
+     "A_takimi": 5,
+     "B_takimi": 5,
+     "A_kaleci": 5,
+     "B_kaleci": 5,
+     "hakem": 5,
+     "yanlis_tespit": 1
+    },
+    "kurulum_eksik_izinli": false,
+    "loo": {
+     "M1_knn": 0.962,
+     "M1_lr": 0.962,
+     "M2_knn": 0.962,
+     "M2_lr": 0.962
+    },
+    "m3_taban": "M1_knn",
+    "kaleci_tarafi": {},
+    "kaleci_taraf_ham": {},
+    "iz_eslesme_orani": 0.993,
+    "homografi_guvenilir_orani": 0.187,
+    "m0": {
+     "iz": 3923,
+     "fit_iz": 2312,
+     "ayni_anda_hakem_kume0": 1.09,
+     "ayni_anda_hakem_kume1": 1.02,
+     "hakemden_oyuncuya": 17,
+     "kume_merkezleri": {
+      "B_takimi": [
+       134.1,
+       133.5,
+       132.4
+      ],
+      "A_takimi": [
+       232.6,
+       124.4,
+       140.7
+      ]
+     }
+    },
+    "pencere_sn": 2.0
+   },
+   "sonuc": {
+    "M0": {
+     "n": 148,
+     "dogru": 115,
+     "dogruluk": 0.777,
+     "ci95": [
+      0.703,
+      0.837
+     ],
+     "rol_dogruluk": 0.804,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 56,
+       "dogruluk": 0.949
+      },
+      "B_takimi": {
+       "n": 61,
+       "dogru": 59,
+       "dogruluk": 0.967
+      },
+      "B_kaleci": {
+       "n": 5,
+       "dogru": 0,
+       "dogruluk": 0.0
+      },
+      "hakem": {
+       "n": 14,
+       "dogru": 0,
+       "dogruluk": 0.0
+      },
+      "yanlis_tespit": {
+       "n": 9,
+       "dogru": 0,
+       "dogruluk": 0.0
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 56,
+       "B_takimi": 2,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 1,
+       "yanlis_tespit": 0,
+       "kaleci_takimsiz": 0
+      },
+      "B_takimi": {
+       "A_takimi": 1,
+       "B_takimi": 59,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0,
+       "kaleci_takimsiz": 1
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0,
+       "kaleci_takimsiz": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 1,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0,
+       "kaleci_takimsiz": 4
+      },
+      "hakem": {
+       "A_takimi": 0,
+       "B_takimi": 13,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0,
+       "kaleci_takimsiz": 1
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 7,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0,
+       "kaleci_takimsiz": 2
+      }
+     }
+    },
+    "M1_knn": {
+     "n": 148,
+     "dogru": 138,
+     "dogruluk": 0.932,
+     "ci95": [
+      0.88,
+      0.963
+     ],
+     "rol_dogruluk": 0.932,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 57,
+       "dogruluk": 0.966
+      },
+      "B_takimi": {
+       "n": 61,
+       "dogru": 61,
+       "dogruluk": 1.0
+      },
+      "B_kaleci": {
+       "n": 5,
+       "dogru": 5,
+       "dogruluk": 1.0
+      },
+      "hakem": {
+       "n": 14,
+       "dogru": 14,
+       "dogruluk": 1.0
+      },
+      "yanlis_tespit": {
+       "n": 9,
+       "dogru": 1,
+       "dogruluk": 0.111
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 57,
+       "B_takimi": 1,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 1,
+       "yanlis_tespit": 0
+      },
+      "B_takimi": {
+       "A_takimi": 0,
+       "B_takimi": 61,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 5,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "hakem": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 14,
+       "yanlis_tespit": 0
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 7,
+       "A_kaleci": 1,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 1
+      }
+     }
+    },
+    "M1_lr": {
+     "n": 148,
+     "dogru": 138,
+     "dogruluk": 0.932,
+     "ci95": [
+      0.88,
+      0.963
+     ],
+     "rol_dogruluk": 0.932,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 57,
+       "dogruluk": 0.966
+      },
+      "B_takimi": {
+       "n": 61,
+       "dogru": 61,
+       "dogruluk": 1.0
+      },
+      "B_kaleci": {
+       "n": 5,
+       "dogru": 5,
+       "dogruluk": 1.0
+      },
+      "hakem": {
+       "n": 14,
+       "dogru": 14,
+       "dogruluk": 1.0
+      },
+      "yanlis_tespit": {
+       "n": 9,
+       "dogru": 1,
+       "dogruluk": 0.111
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 57,
+       "B_takimi": 1,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 1,
+       "yanlis_tespit": 0
+      },
+      "B_takimi": {
+       "A_takimi": 0,
+       "B_takimi": 61,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 5,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "hakem": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 14,
+       "yanlis_tespit": 0
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 7,
+       "A_kaleci": 1,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 1
+      }
+     }
+    },
+    "M2_knn": {
+     "n": 148,
+     "dogru": 138,
+     "dogruluk": 0.932,
+     "ci95": [
+      0.88,
+      0.963
+     ],
+     "rol_dogruluk": 0.932,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 57,
+       "dogruluk": 0.966
+      },
+      "B_takimi": {
+       "n": 61,
+       "dogru": 61,
+       "dogruluk": 1.0
+      },
+      "B_kaleci": {
+       "n": 5,
+       "dogru": 5,
+       "dogruluk": 1.0
+      },
+      "hakem": {
+       "n": 14,
+       "dogru": 14,
+       "dogruluk": 1.0
+      },
+      "yanlis_tespit": {
+       "n": 9,
+       "dogru": 1,
+       "dogruluk": 0.111
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 57,
+       "B_takimi": 1,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 1,
+       "yanlis_tespit": 0
+      },
+      "B_takimi": {
+       "A_takimi": 0,
+       "B_takimi": 61,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 5,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "hakem": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 14,
+       "yanlis_tespit": 0
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 7,
+       "A_kaleci": 1,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 1
+      }
+     }
+    },
+    "M2_lr": {
+     "n": 148,
+     "dogru": 138,
+     "dogruluk": 0.932,
+     "ci95": [
+      0.88,
+      0.963
+     ],
+     "rol_dogruluk": 0.932,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 57,
+       "dogruluk": 0.966
+      },
+      "B_takimi": {
+       "n": 61,
+       "dogru": 61,
+       "dogruluk": 1.0
+      },
+      "B_kaleci": {
+       "n": 5,
+       "dogru": 5,
+       "dogruluk": 1.0
+      },
+      "hakem": {
+       "n": 14,
+       "dogru": 14,
+       "dogruluk": 1.0
+      },
+      "yanlis_tespit": {
+       "n": 9,
+       "dogru": 1,
+       "dogruluk": 0.111
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 57,
+       "B_takimi": 1,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 1,
+       "yanlis_tespit": 0
+      },
+      "B_takimi": {
+       "A_takimi": 0,
+       "B_takimi": 61,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 5,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "hakem": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 14,
+       "yanlis_tespit": 0
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 7,
+       "A_kaleci": 1,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 1
+      }
+     }
+    },
+    "M3": {
+     "n": 148,
+     "dogru": 138,
+     "dogruluk": 0.932,
+     "ci95": [
+      0.88,
+      0.963
+     ],
+     "rol_dogruluk": 0.932,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 58,
+       "dogruluk": 0.983
+      },
+      "B_takimi": {
+       "n": 61,
+       "dogru": 60,
+       "dogruluk": 0.984
+      },
+      "B_kaleci": {
+       "n": 5,
+       "dogru": 5,
+       "dogruluk": 1.0
+      },
+      "hakem": {
+       "n": 14,
+       "dogru": 14,
+       "dogruluk": 1.0
+      },
+      "yanlis_tespit": {
+       "n": 9,
+       "dogru": 1,
+       "dogruluk": 0.111
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 58,
+       "B_takimi": 1,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_takimi": {
+       "A_takimi": 1,
+       "B_takimi": 60,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 5,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "hakem": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 14,
+       "yanlis_tespit": 0
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 7,
+       "A_kaleci": 1,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 1
+      }
+     }
+    },
+    "M4": {
+     "n": 148,
+     "dogru": 138,
+     "dogruluk": 0.932,
+     "ci95": [
+      0.88,
+      0.963
+     ],
+     "rol_dogruluk": 0.932,
+     "sinif_bazli": {
+      "A_takimi": {
+       "n": 59,
+       "dogru": 58,
+       "dogruluk": 0.983
+      },
+      "B_takimi": {
+       "n": 61,
+       "dogru": 60,
+       "dogruluk": 0.984
+      },
+      "B_kaleci": {
+       "n": 5,
+       "dogru": 5,
+       "dogruluk": 1.0
+      },
+      "hakem": {
+       "n": 14,
+       "dogru": 14,
+       "dogruluk": 1.0
+      },
+      "yanlis_tespit": {
+       "n": 9,
+       "dogru": 1,
+       "dogruluk": 0.111
+      }
+     },
+     "karisiklik": {
+      "A_takimi": {
+       "A_takimi": 58,
+       "B_takimi": 1,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_takimi": {
+       "A_takimi": 1,
+       "B_takimi": 60,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "A_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "B_kaleci": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 5,
+       "hakem": 0,
+       "yanlis_tespit": 0
+      },
+      "hakem": {
+       "A_takimi": 0,
+       "B_takimi": 0,
+       "A_kaleci": 0,
+       "B_kaleci": 0,
+       "hakem": 14,
+       "yanlis_tespit": 0
+      },
+      "yanlis_tespit": {
+       "A_takimi": 0,
+       "B_takimi": 7,
+       "A_kaleci": 1,
+       "B_kaleci": 0,
+       "hakem": 0,
+       "yanlis_tespit": 1
+      }
+     }
+    }
+   },
+   "ornek_tahmin": [
+    {
+     "ornek_id": "tkm_150",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_151",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_152",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_153",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_154",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_155",
+     "gt": "yanlis_tespit",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_156",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_157",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.95,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_158",
+     "gt": "yanlis_tespit",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 75,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      75
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_159",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_160",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 93,
+     "oy_orani": 1.0,
+     "bolme": 1,
+     "parca": [
+      35,
+      93
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_161",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 98,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      98
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_162",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_163",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_164",
+     "gt": "yanlis_tespit",
+     "M0": "kaleci_takimsiz",
+     "M1_knn": "yanlis_tespit",
+     "M1_lr": "yanlis_tespit",
+     "M2_knn": "yanlis_tespit",
+     "M2_lr": "yanlis_tespit",
+     "M3": "yanlis_tespit",
+     "M4": "yanlis_tespit",
+     "iz_uzunluk": 80,
+     "oy_orani": 0.812,
+     "bolme": 0,
+     "parca": [
+      0,
+      80
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_165",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_166",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_167",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_168",
+     "gt": "yanlis_tespit",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 53,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      53
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_169",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_170",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.96,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_171",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_172",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_173",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_174",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_175",
+     "gt": "belirsiz",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_176",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_177",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_178",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_179",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_180",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_181",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_182",
+     "gt": "yanlis_tespit",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 8,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      8
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_183",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 0,
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_184",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_185",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_186",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_187",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 93,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      93
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_188",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_189",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_190",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_191",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_192",
+     "gt": "yanlis_tespit",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 20,
+     "oy_orani": 0.85,
+     "bolme": 0,
+     "parca": [
+      0,
+      20
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_193",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 95,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      95
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_194",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 93,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      93
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_195",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_196",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_197",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_198",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_199",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 62,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      62
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_200",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 99,
+     "oy_orani": 0.98,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_201",
+     "gt": "B_kaleci",
+     "M0": "kaleci_takimsiz",
+     "M1_knn": "B_kaleci",
+     "M1_lr": "B_kaleci",
+     "M2_knn": "B_kaleci",
+     "M2_lr": "B_kaleci",
+     "M3": "B_kaleci",
+     "M4": "B_kaleci",
+     "iz_uzunluk": 16,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      16
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_202",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_203",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 94,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      94
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_204",
+     "gt": "yanlis_tespit",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 78,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      78
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_205",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_206",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_207",
+     "gt": "B_kaleci",
+     "M0": "kaleci_takimsiz",
+     "M1_knn": "B_kaleci",
+     "M1_lr": "B_kaleci",
+     "M2_knn": "B_kaleci",
+     "M2_lr": "B_kaleci",
+     "M3": "B_kaleci",
+     "M4": "B_kaleci",
+     "iz_uzunluk": 64,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      64
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_208",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 94,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      94
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_209",
+     "gt": "belirsiz",
+     "M0": "B_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 91,
+     "oy_orani": 1.0,
+     "bolme": 8,
+     "parca": [
+      44,
+      58
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_210",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_211",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_212",
+     "gt": "yanlis_tespit",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 84,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      84
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_213",
+     "gt": "A_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 29,
+     "oy_orani": 0.966,
+     "bolme": 0,
+     "parca": [
+      0,
+      29
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_214",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 64,
+     "oy_orani": 0.984,
+     "bolme": 0,
+     "parca": [
+      0,
+      64
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_215",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_216",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_217",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_218",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_219",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.99,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_220",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_221",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_222",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_223",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_224",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 96,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      96
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_225",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_226",
+     "gt": "B_kaleci",
+     "M0": "kaleci_takimsiz",
+     "M1_knn": "B_kaleci",
+     "M1_lr": "B_kaleci",
+     "M2_knn": "B_kaleci",
+     "M2_lr": "B_kaleci",
+     "M3": "B_kaleci",
+     "M4": "B_kaleci",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_227",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_228",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 79,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      79
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_229",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_230",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_231",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 88,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      88
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_232",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 90,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      90
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_233",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 64,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      64
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_234",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.931,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_235",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_236",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_237",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_238",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_239",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 96,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      96
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_240",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_241",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_242",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_243",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_244",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_245",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_246",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 99,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_247",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 99,
+     "oy_orani": 0.99,
+     "bolme": 0,
+     "parca": [
+      0,
+      99
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_248",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 0.92,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_249",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 79,
+     "oy_orani": 0.937,
+     "bolme": 0,
+     "parca": [
+      0,
+      79
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_250",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 14,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      14
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_251",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_252",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 88,
+     "oy_orani": 0.83,
+     "bolme": 0,
+     "parca": [
+      0,
+      88
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_253",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 96,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      96
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_254",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_255",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_256",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_257",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_258",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_259",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_260",
+     "gt": "A_takimi",
+     "M0": "hakem",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 69,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      69
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_261",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 97,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      97
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_262",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 66,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      66
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_263",
+     "gt": "B_kaleci",
+     "M0": "A_takimi",
+     "M1_knn": "B_kaleci",
+     "M1_lr": "B_kaleci",
+     "M2_knn": "B_kaleci",
+     "M2_lr": "B_kaleci",
+     "M3": "B_kaleci",
+     "M4": "B_kaleci",
+     "iz_uzunluk": 8,
+     "oy_orani": 0.875,
+     "bolme": 0,
+     "parca": [
+      0,
+      8
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_264",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_265",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_266",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_267",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_268",
+     "gt": "B_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 13,
+     "oy_orani": 0.846,
+     "bolme": 0,
+     "parca": [
+      0,
+      13
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_269",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_270",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_271",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_272",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.99,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_273",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_274",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_275",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_276",
+     "gt": "A_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 2,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      2
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_277",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_278",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_279",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_280",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_281",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.98,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_282",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_283",
+     "gt": "B_takimi",
+     "M0": "kaleci_takimsiz",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_284",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 100,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      100
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_285",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 71,
+     "oy_orani": 0.93,
+     "bolme": 0,
+     "parca": [
+      0,
+      71
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_286",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_287",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_288",
+     "gt": "hakem",
+     "M0": "kaleci_takimsiz",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 30,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      30
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_289",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 98,
+     "oy_orani": 0.99,
+     "bolme": 0,
+     "parca": [
+      0,
+      98
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_290",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_291",
+     "gt": "B_kaleci",
+     "M0": "kaleci_takimsiz",
+     "M1_knn": "B_kaleci",
+     "M1_lr": "B_kaleci",
+     "M2_knn": "B_kaleci",
+     "M2_lr": "B_kaleci",
+     "M3": "B_kaleci",
+     "M4": "B_kaleci",
+     "iz_uzunluk": 96,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      96
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_292",
+     "gt": "hakem",
+     "M0": "B_takimi",
+     "M1_knn": "hakem",
+     "M1_lr": "hakem",
+     "M2_knn": "hakem",
+     "M2_lr": "hakem",
+     "M3": "hakem",
+     "M4": "hakem",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 1,
+     "parca": [
+      47,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_293",
+     "gt": "yanlis_tespit",
+     "M0": "kaleci_takimsiz",
+     "M1_knn": "A_kaleci",
+     "M1_lr": "A_kaleci",
+     "M2_knn": "A_kaleci",
+     "M2_lr": "A_kaleci",
+     "M3": "A_kaleci",
+     "M4": "A_kaleci",
+     "iz_uzunluk": 67,
+     "oy_orani": 1.0,
+     "bolme": 2,
+     "parca": [
+      13,
+      25
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_294",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 8,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      8
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_295",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_296",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 0.97,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_297",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 69,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      69
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_298",
+     "gt": "B_takimi",
+     "M0": "B_takimi",
+     "M1_knn": "B_takimi",
+     "M1_lr": "B_takimi",
+     "M2_knn": "B_takimi",
+     "M2_lr": "B_takimi",
+     "M3": "B_takimi",
+     "M4": "B_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    },
+    {
+     "ornek_id": "tkm_299",
+     "gt": "A_takimi",
+     "M0": "A_takimi",
+     "M1_knn": "A_takimi",
+     "M1_lr": "A_takimi",
+     "M2_knn": "A_takimi",
+     "M2_lr": "A_takimi",
+     "M3": "A_takimi",
+     "M4": "A_takimi",
+     "iz_uzunluk": 101,
+     "oy_orani": 1.0,
+     "bolme": 0,
+     "parca": [
+      0,
+      101
+     ],
+     "taraf": null
+    }
+   ]
+  }
+ }
+}

@@ -76,15 +76,19 @@ def gt_yukle(kismi):
     return gt, ornek
 
 
-def kurulum_yukle(mac, ornek):
+def kurulum_yukle(mac, ornek, eksik_izin=False):
     yol = os.path.join(SET_DIR, f"kurulum_{mac}.json")
     if not os.path.exists(yol):
         raise SystemExit(f"HATA: {yol} yok (once takim_kurulum.py --mac {mac}).")
     d = json.load(open(yol, encoding="utf-8"))
     say = {s: sum(1 for o in d["ornekler"] if o["sinif"] == s) for s in ts.SINIFLAR}
     eksik = [s for s in ("A_takimi", "B_takimi", "A_kaleci", "B_kaleci", "hakem") if say[s] < 5]
+    if eksik and not eksik_izin:
+        raise SystemExit(f"HATA: kurulum_{mac}: eksik sinif {eksik} {say} (bilerek: --eksik-kurulum {mac})")
     if eksik:
-        raise SystemExit(f"HATA: kurulum_{mac}: eksik sinif {eksik} {say}")
+        print(f"UYARI: kurulum_{mac} eksik siniflarla kullaniliyor: {eksik} {say}")
+    if any(say[s] == 0 for s in ("A_takimi", "B_takimi")):
+        raise SystemExit(f"HATA: kurulum_{mac}: A/B takimi ornegi yok {say}")
     fps = KareOkuyucu(mac).fps
     gk = np.array(sorted({int(o["kare"]) for o in ornek.values() if o["mac"] == mac}))
     for o in d["ornekler"]:
@@ -207,12 +211,12 @@ def pencereler(mac, gt_mac, W_sn, saha_model):
 
 
 # ----------------------------------------------------------------------------------------------
-def degerlendir_mac(mac, gt_all, ornek, W_sn, yeniden):
+def degerlendir_mac(mac, gt_all, ornek, W_sn, yeniden, eksik_izin=False):
     from ultralytics import YOLO
     gt_mac = [r for r in gt_all if r["mac"] == mac]
     if not gt_mac:
         return None
-    kur, say = kurulum_yukle(mac, ornek)
+    kur, say = kurulum_yukle(mac, ornek, eksik_izin)
     os.makedirs(ONB, exist_ok=True)
     onb = os.path.join(ONB, f"{mac}_W{W_sn:g}.pkl")
     saha_model = YOLO(os.path.join(HERE, "football-pitch-detection.pt"))
@@ -309,7 +313,7 @@ def degerlendir_mac(mac, gt_all, ornek, W_sn, yeniden):
                         karisiklik={str(a): {str(b): int(km.loc[a, b]) for b in km.columns} for a in km.index})
     bilgi = dict(gt_n=len(gt_mac), belirsiz=len(gt_mac) - len(deg),
                  gt_sinif={s: sum(r["sinif"] == s for r in gt_mac) for s in ts.SINIFLAR + ["belirsiz"]},
-                 kurulum_sayim=say, loo=loo, m3_taban=taban_ad, kaleci_tarafi=kf["kaleci_tarafi"],
+                 kurulum_sayim=say, kurulum_eksik_izinli=eksik_izin, loo=loo, m3_taban=taban_ad, kaleci_tarafi=kf["kaleci_tarafi"],
                  kaleci_taraf_ham=kf["kaleci_taraf_ham"],
                  iz_eslesme_orani=round(np.mean([gtb[r["ornek_id"]]["tid"] is not None for r in gt_mac]), 3),
                  homografi_guvenilir_orani=round(np.mean([gtb[r["ornek_id"]]["H"] is not None and
@@ -354,13 +358,15 @@ if __name__ == "__main__":
     ap.add_argument("--pencere-sn", type=float, default=2.0, help="iz penceresi yari genisligi (sn)")
     ap.add_argument("--mac", choices=list(MACLAR), action="append", help="yalniz bu mac(lar)")
     ap.add_argument("--yeniden", action="store_true", help="onbellegi yok say")
+    ap.add_argument("--eksik-kurulum", choices=list(MACLAR), action="append", default=[],
+                    help="bu macta 5'ten az kurulum ornegine izin ver (raporda isaretlenir)")
     a = ap.parse_args()
     gt, ornek = gt_yukle(a.kismi)
     rapor = dict(tarih=datetime.datetime.now().isoformat(timespec="seconds"), pencere_sn=a.pencere_sn,
                  gt_n=len(gt), kismi=a.kismi, maclar={})
     for mac in (a.mac or list(MACLAR)):
         print(f"== {mac} ==", flush=True)
-        r = degerlendir_mac(mac, gt, ornek, a.pencere_sn, a.yeniden)
+        r = degerlendir_mac(mac, gt, ornek, a.pencere_sn, a.yeniden, mac in a.eksik_kurulum)
         if r:
             rapor["maclar"][mac] = r
     json.dump(rapor, open(os.path.join(SET_DIR, "takim_degerlendirme.json"), "w", encoding="utf-8"),
