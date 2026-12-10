@@ -1,0 +1,126 @@
+ornek_id,sinif,gt_suphe,not
+B000,bos_cim,,doldurma
+B001,oyuncu_ayak,,
+B002,hakem_bayragi,,yardimci hakem bayragi
+B003,oyuncu_ayak,,
+B004,bos_cim,,taca yakin
+B005,saha_logosu,,cim ustu beyaz logo
+B006,saha_logosu,,
+B007,saha_logosu,,
+B008,bos_cim,,
+B009,top_benzeri,evet,cimde top gibi beyaz nesne
+B010,oyuncu_govde,,
+B011,bos_cim,,
+B012,bos_cim,,
+B013,oyuncu_ayak,,
+B014,bos_cim,,
+B015,hakem_bayragi,,
+B016,oyuncu_govde,,
+B017,top_benzeri,evet,
+B018,oyuncu_ayak,olasi,ayakta beyaz nesne
+B019,top_benzeri,evet,
+B020,oyuncu_ayak,,
+B021,oyuncu_ayak,,
+B022,bos_cim,,
+B023,top_benzeri,evet,
+B024,oyuncu_ayak,,
+B025,oyuncu_ayak,,
+B026,oyuncu_govde,,
+B027,oyuncu_ayak,,
+B028,top_benzeri,evet,serbest vurus: baraj onunde top
+B029,top_benzeri,evet,ayni duran top
+B030,hakem_bayragi,,
+B031,oyuncu_ayak,,
+B032,oyuncu_ayak,,
+B033,bos_cim,evet,karoda baska yerde top gorunuyor
+B034,top_benzeri,evet,orta sahada top
+B035,bos_cim,evet,karoda baska yerde top gorunuyor
+B036,saha_cizgisi,,cim ustu boya isaretleri
+B037,saha_cizgisi,,
+B038,saha_cizgisi,,
+B039,oyuncu_ayak,,
+B040,saha_logosu,,
+B041,saha_logosu,,
+B042,saha_logosu,,
+B043,saha_logosu,,
+B044,saha_logosu,,
+B045,saha_logosu,,
+B046,top_benzeri,evet,
+E047,bos_cim,,
+E048,oyuncu_govde,,
+E049,oyuncu_bas,,yardimci hakem
+E050,bos_cim,,
+E051,diger,,golgede beyaz nesne
+E052,oyuncu_ayak,,
+E053,tac_yakini_sabit,,
+E054,tac_yakini_sabit,,
+E055,tac_yakini_sabit,,
+E056,tac_yakini_sabit,,
+E057,tac_yakini_sabit,,
+E058,tac_yakini_sabit,,
+E059,tac_yakini_sabit,,
+E060,tac_yakini_sabit,,
+E061,oyuncu_ayak,,
+E062,oyuncu_govde,,
+E063,saha_disi,,comelmis gorevli
+E064,tac_yakini_sabit,,
+E065,tac_yakini_sabit,,
+E066,tac_yakini_sabit,,
+E067,tac_yakini_sabit,,
+E068,tac_yakini_sabit,,
+E069,bos_cim,,
+E070,bos_cim,,
+E071,tac_yakini_sabit,,
+E072,tac_yakini_sabit,,
+E073,tac_yakini_sabit,,
+E074,tac_yakini_sabit,,
+E075,oyuncu_ayak,,
+E076,tac_yakini_sabit,,
+E077,bos_cim,,
+E078,tac_yakini_sabit,,
+E079,tac_yakini_sabit,,
+E080,tac_yakini_sabit,,
+E081,tac_yakini_sabit,,
+E082,tac_yakini_sabit,,
+E083,tac_yakini_sabit,,
+E084,tac_yakini_sabit,,
+E085,tac_yakini_sabit,,
+E086,tac_yakini_sabit,,
+E087,tac_yakini_sabit,,
+E088,tac_yakini_sabit,,
+E089,bos_cim,,
+E090,tac_yakini_sabit,,
+E091,tac_yakini_sabit,,
+E092,tac_yakini_sabit,,
+E093,oyuncu_govde,,
+E094,tac_yakini_sabit,,
+E095,oyuncu_govde,,kol/el
+E096,tac_yakini_sabit,,
+E097,tac_yakini_sabit,,
+E098,oyuncu_bas,,
+E099,oyuncu_govde,,
+E100,bos_cim,,
+E101,bos_cim,,
+E102,saha_cizgisi,,ceza sahasi kosesi
+E103,saha_cizgisi,,
+E104,saha_cizgisi,,
+E105,oyuncu_ayak,,
+E106,top_benzeri,evet,golgeli cimde top gibi nesne
+E107,oyuncu_ayak,,
+E108,oyuncu_ayak,,
+E109,oyuncu_ayak,,
+E110,saha_disi,,comelmis gorevli
+E111,bos_cim,,
+E112,bos_cim,,
+E113,oyuncu_govde,,
+E114,oyuncu_bas,,yardimci hakem
+E115,oyuncu_ayak,,
+E116,ikinci_top,,kose bayragi yaninda top; GT topu baska yerde
+E117,top_benzeri,evet,taca yakin top
+E118,top_benzeri,evet,korner atacak oyuncunun yaninda top
+E119,ikinci_top,,kale agi icinde top; GT topu baska yerde
+E120,ikinci_top,,kale diregi yaninda top; GT topu baska yerde
+E121,oyuncu_govde,,
+E122,oyuncu_ayak,,
+E123,oyuncu_ayak,olasi,
+E124,top_benzeri,evet,kose bayragi yaninda top
