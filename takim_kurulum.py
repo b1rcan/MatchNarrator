@@ -24,6 +24,9 @@ Arama modu (nadir siniflari bulmak icin):
           ceza sahasi (+2 m) icinde oyuncu/kaleci olan "kale onu" kareleri.
   hakem : dedektorun HAKEM dedigi kutuyu iceren kareler (guvene gore, aralarinda >= 3 sn).
   Aranan kutular kalin turuncu cerceveyle vurgulanir ve ilki otomatik secilir. Her modun konumu ayri saklanir.
+  Liste turlar halindedir: art arda iki kare (mumkunse) en az 3 sn aralikli; ayni an sonraki turlarda tekrar
+  gelebilir. Liste sonunda/basinda N/B ust satirda LISTE SONU / LISTE BASI yazar.
+  Tus testi (pencere acmaz, dosya yazmaz): python takim_kurulum_tus_testi.py
   --tarama-n N: yalniz ilk N adayi tara (varsayilan hepsi).
 """
 import argparse
@@ -90,6 +93,7 @@ class Kurulum:
         self.kutu_onbellek = {}
         self.secili = None
         self.tik = None
+        self.mesaj = ""
         self.vurgu = {}                      # kare -> vurgulanacak kutu indeksleri
         self.liste = self.aday
         self.ara_ozet = ""
@@ -133,17 +137,29 @@ class Kurulum:
             self.kutu_onbellek[k] = d[k]["kutular"]
         return {k: d[k] for k in hedef}
 
-    def _yayilmis(self, puanli):
-        """(kare, puan) listesini puana gore siralar; aralarinda >= ARA_ARALIK_SN olanlar once, kalanlar sonra."""
-        puanli = sorted(puanli, key=lambda x: -x[1])
-        once, sonra, secilen = [], [], []
-        for k, _ in puanli:
-            if all(abs(k - s) >= ARA_ARALIK_SN * self.fps for s in secilen):
-                once.append(k)
-                secilen.append(k)
-            else:
-                sonra.append(k)
-        return once + sonra
+    def _yayilmis(self, puanli, onceki=None):
+        """(kare, puan) listesini puana gore siralar; aralarinda >= ARA_ARALIK_SN olanlar once, kalanlar sonra.
+
+        Kalanlar da ayni kuralla turlar halinde dizilir. (Eskiden kalanlar tek blok halinde puan sirasiyla
+        eklenirdi; esit puanlilar kare sirasinda kaldigi icin 14113, 14114, 14122 gibi ayni anin komsu kareleri
+        art arda geliyordu: N/Bosluk sayaci arttiriyor ama goruntu degismiyor gibiydi.)"""
+        uzak = lambda k, ref: all(abs(k - s) >= ARA_ARALIK_SN * self.fps for s in ref)
+        kalan = [k for k, _ in sorted(puanli, key=lambda x: -x[1])]
+        sira, onceki = [], list(onceki or [])
+        while kalan:
+            # turun ilk karesi bir onceki gosterilen kareye (tur siniri) de uzak olsun; mumkun degilse kural gevsetilir
+            for sinir in (True, False):
+                tur, sonra = [], []
+                for k in kalan:
+                    if uzak(k, tur if tur or not sinir else (sira or onceki)[-1:]):
+                        tur.append(k)
+                    else:
+                        sonra.append(k)
+                if tur:
+                    break
+            sira += tur
+            kalan = sonra
+        return sira
 
     def ara_listesi(self, ara, tarama_n):
         tr = self.tara(ara == "kaleci", tarama_n)
@@ -160,7 +176,7 @@ class Kurulum:
             ceza = [(k, len(v["ceza"])) for k, v in tr.items() if v["ceza"] and k not in vurgu]
             for k, _ in ceza:
                 vurgu[k] = list(tr[k]["ceza"])
-            ek = self._yayilmis(ceza)
+            ek = self._yayilmis(ceza, onceki=liste[-1:])
             liste += ek
             ozet += f" + ceza sahasinda oyuncu olan kare: {len(ek)}"
         print(f"ARA {ara}: {len(tr)} aday tarandi -> {ozet}")
@@ -252,6 +268,8 @@ class Kurulum:
         mod = f" | ARA {self.ara.upper()}" if self.ara else ""
         cv2.putText(ust, f"KURULUM {self.mac}{mod}: {m['takim_A']} | {m['takim_B']} | kare {k} ({k / self.fps:.1f} sn) "
                          f"{self.konum + 1}/{len(self.liste)}", (8, 24), 0, 0.6, (0, 255, 255), 1)
+        if self.mesaj:
+            cv2.putText(ust, self.mesaj, (ust.shape[1] - 160, 24), 0, 0.7, (0, 0, 255), 2)
         cv2.putText(ust, "Tikla=kutu sec | 1=A 2=B 3=A kaleci 4=B kaleci 5=hakem 6=yanlis | N/Bosluk=sonraki "
                          "B=onceki Z=geri al S/Esc=kaydet+cik", (8, 54), 0, 0.5, (255, 255, 255), 1)
         return np.vstack([ust, govde])
@@ -266,6 +284,7 @@ class Kurulum:
             kutular = self.kutular(k, img)
             olcek = ekrana_sigdir(img.shape[1], img.shape[0], *self.maks)
             self.secili, self.tik = (self.vurgu[k][0] if self.vurgu.get(k) else None), None
+            self.mesaj = ""
             degisti = False
             while not degisti:
                 cv2.imshow(win, self.ciz(img, k, kutular, olcek))
@@ -290,13 +309,19 @@ class Kurulum:
                     self.ornekler.pop()
                     self.kaydet()
                 elif t in (ord("n"), ord("N"), ord(" ")):
-                    self.konum = min(self.konum + 1, len(self.liste) - 1)
-                    self.kaydet()
-                    degisti = True
+                    if self.konum + 1 < len(self.liste):
+                        self.konum += 1
+                        self.kaydet()
+                        degisti = True
+                    else:
+                        self.mesaj = "LISTE SONU"
                 elif t in (ord("b"), ord("B")):
-                    self.konum = max(self.konum - 1, 0)
-                    self.kaydet()
-                    degisti = True
+                    if self.konum > 0:
+                        self.konum -= 1
+                        self.kaydet()
+                        degisti = True
+                    else:
+                        self.mesaj = "LISTE BASI"
                 elif t in (ord("s"), ord("S"), 27):
                     self.kaydet()
                     cv2.destroyAllWindows()
