@@ -1,5 +1,5 @@
 {
- "tarih": "2026-11-30T14:55:04",
+ "tarih": "2026-12-10T13:15:30",
  "pencere_sn": 2.0,
  "gt_n": 300,
  "kismi": false,
@@ -21,16 +21,17 @@
      "A_takimi": 5,
      "B_takimi": 4,
      "A_kaleci": 1,
-     "B_kaleci": 2,
+     "B_kaleci": 5,
      "hakem": 5,
      "yanlis_tespit": 0
     },
     "kurulum_eksik_izinli": true,
+    "kurulum_notu": "Barca kalecisi icin yalnizca 1, Espanyol oyuncusu icin 4 ornek bulundu.",
     "loo": {
-     "M1_knn": 0.765,
-     "M1_lr": 0.882,
-     "M2_knn": 0.765,
-     "M2_lr": 0.882
+     "M1_knn": 0.85,
+     "M1_lr": 0.9,
+     "M2_knn": 0.85,
+     "M2_lr": 0.9
     },
     "m3_taban": "M1_lr",
     "kaleci_tarafi": {},
@@ -415,18 +416,18 @@
     },
     "M2_lr": {
      "n": 139,
-     "dogru": 121,
-     "dogruluk": 0.871,
+     "dogru": 122,
+     "dogruluk": 0.878,
      "ci95": [
-      0.805,
-      0.916
+      0.813,
+      0.922
      ],
-     "rol_dogruluk": 0.871,
+     "rol_dogruluk": 0.878,
      "sinif_bazli": {
       "A_takimi": {
        "n": 59,
-       "dogru": 51,
-       "dogruluk": 0.864
+       "dogru": 52,
+       "dogruluk": 0.881
       },
       "B_takimi": {
        "n": 57,
@@ -451,11 +452,11 @@
      },
      "karisiklik": {
       "A_takimi": {
-       "A_takimi": 51,
+       "A_takimi": 52,
        "B_takimi": 0,
        "A_kaleci": 0,
        "B_kaleci": 0,
-       "hakem": 8,
+       "hakem": 7,
        "yanlis_tespit": 0
       },
       "B_takimi": {
@@ -968,7 +969,7 @@
      "M1_knn": "hakem",
      "M1_lr": "hakem",
      "M2_knn": "hakem",
-     "M2_lr": "hakem",
+     "M2_lr": "A_takimi",
      "M3": "A_takimi",
      "M4": "A_takimi",
      "iz_uzunluk": 101,
@@ -1124,7 +1125,7 @@
      "M3": "B_takimi",
      "M4": "B_takimi",
      "iz_uzunluk": 55,
-     "oy_orani": 0.964,
+     "oy_orani": 0.945,
      "bolme": 0,
      "parca": [
       0,
@@ -1523,10 +1524,10 @@
      "M3": "A_takimi",
      "M4": "A_takimi",
      "iz_uzunluk": 101,
-     "oy_orani": 0.9,
-     "bolme": 7,
+     "oy_orani": 0.909,
+     "bolme": 6,
      "parca": [
-      41,
+      40,
       51
      ],
      "taraf": null
@@ -1580,7 +1581,7 @@
      "M3": "hakem",
      "M4": "hakem",
      "iz_uzunluk": 101,
-     "oy_orani": 0.831,
+     "oy_orani": 0.843,
      "bolme": 1,
      "parca": [
       12,
@@ -2087,7 +2088,7 @@
      "M3": "hakem",
      "M4": "hakem",
      "iz_uzunluk": 101,
-     "oy_orani": 0.842,
+     "oy_orani": 0.832,
      "bolme": 1,
      "parca": [
       6,
@@ -2486,7 +2487,7 @@
      "M3": "A_takimi",
      "M4": "A_takimi",
      "iz_uzunluk": 78,
-     "oy_orani": 0.958,
+     "oy_orani": 1.0,
      "bolme": 5,
      "parca": [
       34,
@@ -3101,7 +3102,7 @@
      "M3": "A_takimi",
      "M4": "A_takimi",
      "iz_uzunluk": 101,
-     "oy_orani": 0.861,
+     "oy_orani": 0.851,
      "bolme": 0,
      "parca": [
       0,
@@ -3196,11 +3197,11 @@
      "M3": "A_takimi",
      "M4": "A_takimi",
      "iz_uzunluk": 101,
-     "oy_orani": 0.87,
+     "oy_orani": 0.845,
      "bolme": 2,
      "parca": [
-      5,
-      74
+      6,
+      64
      ],
      "taraf": null
     },
@@ -3310,7 +3311,7 @@
      "M3": "A_kaleci",
      "M4": "A_kaleci",
      "iz_uzunluk": 66,
-     "oy_orani": 0.848,
+     "oy_orani": 0.864,
      "bolme": 0,
      "parca": [
       0,
@@ -3508,7 +3509,8 @@
      ],
      "taraf": null
     }
-   ]
+   ],
+   "tarih": "2026-12-10T13:24:45"
   },
   "eng_jpn": {
    "bilgi": {
@@ -3562,7 +3564,8 @@
       ]
      }
     },
-    "pencere_sn": 2.0
+    "pencere_sn": 2.0,
+    "kurulum_notu": null
    },
    "sonuc": {
     "M0": {
@@ -7026,7 +7029,9 @@
      ],
      "taraf": null
     }
-   ]
+   ],
+   "tarih": "2026-11-30T14:55:04",
+   "onceki_calismadan": true
   }
  }
 }

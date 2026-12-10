@@ -1,0 +1,54 @@
+{
+  "top_izi": {
+    "barca_60_180": {
+      "kare": 3000,
+      "nan_uyusmazligi": 0,
+      "konum_farki": 0,
+      "toplam_fark": 0,
+      "top_bilinen": 2373
+    },
+    "yeni_300": {
+      "kare": 500,
+      "nan_uyusmazligi": 0,
+      "konum_farki": 0,
+      "toplam_fark": 0,
+      "top_bilinen": 453
+    },
+    "yeni_1000": {
+      "kare": 500,
+      "nan_uyusmazligi": 0,
+      "konum_farki": 0,
+      "toplam_fark": 0,
+      "top_bilinen": 500
+    },
+    "yeni_2000": {
+      "kare": 500,
+      "nan_uyusmazligi": 0,
+      "konum_farki": 0,
+      "toplam_fark": 0,
+      "top_bilinen": 412
+    }
+  },
+  "tarama": {
+    "kare": 40,
+    "aday_ref": 58,
+    "aday_benim": 58,
+    "yalniz_ref": 0,
+    "yalniz_benim": 0,
+    "aday_satir_ref": 58,
+    "aday_satir_benim": 58,
+    "homografi_durum_farki": 0,
+    "homografi_maks_mutlak_fark": 9.094947017729282e-13
+  },
+  "tarama_eng_jpn": {
+    "kare": 40,
+    "aday_ref": 105,
+    "aday_benim": 105,
+    "yalniz_ref": 0,
+    "yalniz_benim": 0,
+    "aday_satir_ref": 105,
+    "aday_satir_benim": 105,
+    "homografi_durum_farki": 0,
+    "homografi_maks_mutlak_fark": 9.094947017729282e-13
+  }
+}
