@@ -1,0 +1,241 @@
+{
+ "mac": "barcelona",
+ "video": "barca_tactical.mp4",
+ "takim_A": "A = Barcelona (lacivert-bordo)",
+ "takim_B": "B = sari formali takim",
+ "tohum": 20261201,
+ "aday_ayrim_sn": 5.0,
+ "guncelleme": "2026-12-10T13:08:57",
+ "konum": 0,
+ "sayim": {
+  "A_takimi": 5,
+  "B_takimi": 4,
+  "A_kaleci": 1,
+  "B_kaleci": 5,
+  "hakem": 5,
+  "yanlis_tespit": 0
+ },
+ "ornekler": [
+  {
+   "sinif": "A_takimi",
+   "kare": 2426,
+   "zaman_sn": 97.04,
+   "x1": 343,
+   "y1": 346,
+   "x2": 366,
+   "y2": 391,
+   "det_sinif": 0,
+   "conf": 0.766
+  },
+  {
+   "sinif": "A_takimi",
+   "kare": 2426,
+   "zaman_sn": 97.04,
+   "x1": 823,
+   "y1": 185,
+   "x2": 836,
+   "y2": 214,
+   "det_sinif": 0,
+   "conf": 0.712
+  },
+  {
+   "sinif": "A_takimi",
+   "kare": 2426,
+   "zaman_sn": 97.04,
+   "x1": 837,
+   "y1": 142,
+   "x2": 850,
+   "y2": 170,
+   "det_sinif": 0,
+   "conf": 0.791
+  },
+  {
+   "sinif": "A_takimi",
+   "kare": 2426,
+   "zaman_sn": 97.04,
+   "x1": 1077,
+   "y1": 553,
+   "x2": 1099,
+   "y2": 608,
+   "det_sinif": 0,
+   "conf": 0.749
+  },
+  {
+   "sinif": "A_takimi",
+   "kare": 2426,
+   "zaman_sn": 97.04,
+   "x1": 836,
+   "y1": 351,
+   "x2": 857,
+   "y2": 391,
+   "det_sinif": 0,
+   "conf": 0.756
+  },
+  {
+   "sinif": "B_takimi",
+   "kare": 2426,
+   "zaman_sn": 97.04,
+   "x1": 623,
+   "y1": 211,
+   "x2": 638,
+   "y2": 246,
+   "det_sinif": 2,
+   "conf": 0.518
+  },
+  {
+   "sinif": "B_takimi",
+   "kare": 2426,
+   "zaman_sn": 97.04,
+   "x1": 953,
+   "y1": 234,
+   "x2": 971,
+   "y2": 269,
+   "det_sinif": 2,
+   "conf": 0.72
+  },
+  {
+   "sinif": "B_takimi",
+   "kare": 2426,
+   "zaman_sn": 97.04,
+   "x1": 1054,
+   "y1": 416,
+   "x2": 1073,
+   "y2": 461,
+   "det_sinif": 0,
+   "conf": 0.657
+  },
+  {
+   "sinif": "B_takimi",
+   "kare": 2426,
+   "zaman_sn": 97.04,
+   "x1": 652,
+   "y1": 354,
+   "x2": 674,
+   "y2": 393,
+   "det_sinif": 2,
+   "conf": 0.616
+  },
+  {
+   "sinif": "B_kaleci",
+   "kare": 3175,
+   "zaman_sn": 127.0,
+   "x1": 1043,
+   "y1": 201,
+   "x2": 1060,
+   "y2": 239,
+   "det_sinif": 0,
+   "conf": 0.665
+  },
+  {
+   "sinif": "B_kaleci",
+   "kare": 11970,
+   "zaman_sn": 478.8,
+   "x1": 930,
+   "y1": 281,
+   "x2": 943,
+   "y2": 316,
+   "det_sinif": 0,
+   "conf": 0.521
+  },
+  {
+   "sinif": "A_kaleci",
+   "kare": 9050,
+   "zaman_sn": 362.0,
+   "x1": 85,
+   "y1": 321,
+   "x2": 101,
+   "y2": 356,
+   "det_sinif": 0,
+   "conf": 0.618
+  },
+  {
+   "sinif": "hakem",
+   "kare": 7230,
+   "zaman_sn": 289.2,
+   "x1": 569,
+   "y1": 197,
+   "x2": 582,
+   "y2": 227,
+   "det_sinif": 0,
+   "conf": 0.746
+  },
+  {
+   "sinif": "hakem",
+   "kare": 7259,
+   "zaman_sn": 290.36,
+   "x1": 560,
+   "y1": 201,
+   "x2": 573,
+   "y2": 232,
+   "det_sinif": 0,
+   "conf": 0.757
+  },
+  {
+   "sinif": "hakem",
+   "kare": 12019,
+   "zaman_sn": 480.76,
+   "x1": 493,
+   "y1": 249,
+   "x2": 517,
+   "y2": 290,
+   "det_sinif": 0,
+   "conf": 0.539
+  },
+  {
+   "sinif": "hakem",
+   "kare": 7213,
+   "zaman_sn": 288.52,
+   "x1": 573,
+   "y1": 194,
+   "x2": 586,
+   "y2": 223,
+   "det_sinif": 0,
+   "conf": 0.467
+  },
+  {
+   "sinif": "hakem",
+   "kare": 7055,
+   "zaman_sn": 282.2,
+   "x1": 504,
+   "y1": 186,
+   "x2": 519,
+   "y2": 215,
+   "det_sinif": 0,
+   "conf": 0.748
+  },
+  {
+   "sinif": "B_kaleci",
+   "kare": 17549,
+   "zaman_sn": 701.96,
+   "x1": 1237,
+   "y1": 229,
+   "x2": 1251,
+   "y2": 263,
+   "det_sinif": 0,
+   "conf": 0.672
+  },
+  {
+   "sinif": "B_kaleci",
+   "kare": 12705,
+   "zaman_sn": 508.2,
+   "x1": 962,
+   "y1": 262,
+   "x2": 979,
+   "y2": 302,
+   "det_sinif": 0,
+   "conf": 0.774
+  },
+  {
+   "sinif": "B_kaleci",
+   "kare": 7025,
+   "zaman_sn": 281.0,
+   "x1": 1041,
+   "y1": 212,
+   "x2": 1060,
+   "y2": 248,
+   "det_sinif": 0,
+   "conf": 0.696
+  }
+ ],
+ "konum_ara_kaleci": 283
+}
