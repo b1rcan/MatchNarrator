@@ -17,6 +17,11 @@ Akis (her mac ayri):
      rol dogrulugu (A / B / kaleci / hakem / yanlis_tespit). 'belirsiz' GT degerlendirmeye girmez.
 Ciktilar: olcum_setleri/takim_degerlendirme.json, olcum_setleri/takim_degerlendirme.md
 Onbellek: takim_onbellek/<mac>_W<pencere>.pkl (git'e girmez)
+
+ON KAYIT (TAKIM_YONTEM_KILIDI.md): nihai yontem = M3 (taban = kurulum uzerinde birini-disarida-birak en iyisi,
+esitlikte VARYANTLAR sirasindaki ilk). M0-M2 ve M4 yalniz karsilastirma icin raporlanir; M4 degerlendirme disi
+(gerekce: M4_NOTU). Dondurulmus etiketler (takim_gt.csv, kurulum_<mac>.json) etiket_hash.txt ile eslesmezse durur.
+--mac ile calistirilinca diger maclarin onceki sonuclari (ayni GT ve kurulum sayimiyla) raporda korunur.
 """
 import argparse
 import datetime
@@ -39,6 +44,23 @@ IOU_ESIK = 0.5
 VARYANTLAR = [("M1", "knn"), ("M1", "lr"), ("M2", "knn"), ("M2", "lr")]
 GT_YOL = os.path.join(SET_DIR, "takim_gt.csv")
 ONB = os.path.join(HERE, "takim_onbellek")
+ETIKET_HASH = os.path.join(SET_DIR, "etiket_hash.txt")
+NIHAI_YONTEM = "M3"      # on kayit: TAKIM_YONTEM_KILIDI.md; sonuca gore degistirilmez
+M4_NOTU = ("M4 degerlendirme disi: M4 yalniz kaleci kararlarini ceza sahasi tarafi on bilgisiyle duzeltir; "
+           "M3 ilk degerlendirmede GT kalecilerinin tamamini dogru buldu (Barcelona A kaleci 2/2, B kaleci 6/6; "
+           "Ing-Jap B kaleci 5/5) ve M4 hicbir ornekte M3'ten farkli karar vermedi. Tablo ve karisiklik "
+           "matrisinde bilgi icin durur; nihai yontem secimine girmez. Degerlendirme akisi degistirilmedi.")
+KURULUM_NOTU = {   # kurulum araci (takim_kurulum.py --ara) ile daha fazla ornek bulunamadi; kurulum bu haliyle son
+    "barcelona": "Barca kalecisi icin yalnizca 1, Espanyol oyuncusu icin 4 ornek bulundu.",
+}
+
+
+def dondurulmus_kontrol(ad):
+    """etiket_hash.txt'deki (commit 975e2a9) SHA-256 ile eslesmeyen dondurulmus etiket dosyasinda durur."""
+    from etiket_ortak import sha256
+    beklenen = {s.split()[1]: s.split()[0] for s in open(ETIKET_HASH, encoding="utf-8") if s.strip()}
+    if ad not in beklenen or sha256(os.path.join(SET_DIR, ad)) != beklenen[ad]:
+        raise SystemExit(f"HATA: {ad} etiket_hash.txt ile eslesmiyor - dondurulmus etiket degistirilmis olabilir.")
 
 
 def iou(a, b):
@@ -62,6 +84,7 @@ def wilson(k, n, z=1.96):
 # ----------------------------------------------------------------------------------------------
 def gt_yukle(kismi):
     ornek = {r["ornek_id"]: r for r in ornek_oku("ornek_takim.csv")}
+    dondurulmus_kontrol("takim_gt.csv")
     gt = csv_oku(GT_YOL)
     if not gt:
         raise SystemExit(f"HATA: {GT_YOL} yok veya bos (once takim_etiket.py ile etiketleyin).")
@@ -80,6 +103,7 @@ def kurulum_yukle(mac, ornek, eksik_izin=False):
     yol = os.path.join(SET_DIR, f"kurulum_{mac}.json")
     if not os.path.exists(yol):
         raise SystemExit(f"HATA: {yol} yok (once takim_kurulum.py --mac {mac}).")
+    dondurulmus_kontrol(f"kurulum_{mac}.json")
     d = json.load(open(yol, encoding="utf-8"))
     say = {s: sum(1 for o in d["ornekler"] if o["sinif"] == s) for s in ts.SINIFLAR}
     eksik = [s for s in ("A_takimi", "B_takimi", "A_kaleci", "B_kaleci", "hakem") if say[s] < 5]
@@ -313,7 +337,7 @@ def degerlendir_mac(mac, gt_all, ornek, W_sn, yeniden, eksik_izin=False):
                         karisiklik={str(a): {str(b): int(km.loc[a, b]) for b in km.columns} for a in km.index})
     bilgi = dict(gt_n=len(gt_mac), belirsiz=len(gt_mac) - len(deg),
                  gt_sinif={s: sum(r["sinif"] == s for r in gt_mac) for s in ts.SINIFLAR + ["belirsiz"]},
-                 kurulum_sayim=say, kurulum_eksik_izinli=eksik_izin, loo=loo, m3_taban=taban_ad, kaleci_tarafi=kf["kaleci_tarafi"],
+                 kurulum_sayim=say, kurulum_eksik_izinli=eksik_izin, kurulum_notu=KURULUM_NOTU.get(mac), loo=loo, m3_taban=taban_ad, kaleci_tarafi=kf["kaleci_tarafi"],
                  kaleci_taraf_ham=kf["kaleci_taraf_ham"],
                  iz_eslesme_orani=round(np.mean([gtb[r["ornek_id"]]["tid"] is not None for r in gt_mac]), 3),
                  homografi_guvenilir_orani=round(np.mean([gtb[r["ornek_id"]]["H"] is not None and
@@ -322,15 +346,49 @@ def degerlendir_mac(mac, gt_all, ornek, W_sn, yeniden, eksik_izin=False):
                  m0={k: v for k, v in m0_bilgi.items() if not k.startswith("_")}, pencere_sn=W_sn)
     ornek_tahmin = [dict(ornek_id=r["ornek_id"], gt=r["sinif"], **{m: tahmin[m][r["ornek_id"]] for m in tahmin},
                          **ek.get(r["ornek_id"], {})) for r in gt_mac]
-    return dict(bilgi=bilgi, sonuc=sonuc, ornek_tahmin=ornek_tahmin)
+    return dict(bilgi=bilgi, sonuc=sonuc, ornek_tahmin=ornek_tahmin,
+                tarih=datetime.datetime.now().isoformat(timespec="seconds"))
+
+
+def onceki_sonuc(mac, gt_all, ornek, W_sn):
+    """--mac ile calisilinca diger macin onceki sonucu: yalniz ayni pencere, ayni GT etiketleri ve ayni kurulum
+    sayimiyla uretilmisse korunur (aksi halde durur; o mac da yeniden calistirilmali)."""
+    yol = os.path.join(SET_DIR, "takim_degerlendirme.json")
+    eski = json.load(open(yol, encoding="utf-8")) if os.path.exists(yol) else {}
+    d = eski.get("maclar", {}).get(mac)
+    if d is None:
+        return None
+    gt = {r["ornek_id"]: r["sinif"] for r in gt_all if r["mac"] == mac}
+    _, say = kurulum_yukle(mac, ornek, eksik_izin=True)
+    sorun = []
+    if float(d["bilgi"].get("pencere_sn", -1)) != float(W_sn):
+        sorun.append("pencere")
+    if {o["ornek_id"]: o["gt"] for o in d["ornek_tahmin"]} != gt:
+        sorun.append("GT")
+    if d["bilgi"]["kurulum_sayim"] != say:
+        sorun.append("kurulum sayimi")
+    if sorun:
+        raise SystemExit(f"HATA: {mac} onceki sonucu korunamaz ({', '.join(sorun)} farkli); --mac {mac} ile yeniden calistirin.")
+    d.setdefault("tarih", eski.get("tarih"))
+    d["bilgi"].setdefault("kurulum_notu", KURULUM_NOTU.get(mac))
+    d["onceki_calismadan"] = True
+    return d
 
 
 def md_yaz(rapor):
     out = [f"# Takim atamasi degerlendirmesi (M0-M4)", "",
-           f"Tarih: {rapor['tarih']} · pencere +-{rapor['pencere_sn']} sn · takim_gt satiri: {rapor['gt_n']}", ""]
+           f"Tarih: {rapor['tarih']} · pencere +-{rapor['pencere_sn']} sn · takim_gt satiri: {rapor['gt_n']}", "",
+           f"Nihai yontem (on kayit, TAKIM_YONTEM_KILIDI.md): **{NIHAI_YONTEM}** — taban, kurulum uzerinde "
+           "birini-disarida-birak dogrulugu en yuksek M1/M2 varyanti (esitlikte listedeki ilk).", "",
+           f"Not: {M4_NOTU}", ""]
     for mac, d in rapor["maclar"].items():
         b = d["bilgi"]
-        out += [f"## {mac}", "",
+        kaynak = " (onceki calismadan korundu)" if d.get("onceki_calismadan") else ""
+        out += [f"## {mac}", "", f"Calisma tarihi: {d.get('tarih')}{kaynak} · kurulum sayimi: {b['kurulum_sayim']}"
+                + (" · EKSIK KURULUM (--eksik-kurulum)" if b.get("kurulum_eksik_izinli") else ""), ""]
+        if b.get("kurulum_notu"):
+            out += [f"Kurulum notu: {b['kurulum_notu']}", ""]
+        out += [
                 f"GT: {b['gt_sinif']} · iz eslesme {b['iz_eslesme_orani']} · guvenilir homografi "
                 f"{b['homografi_guvenilir_orani']} · M3 tabani: {b['m3_taban']} (LOO {b['loo']}) · "
                 f"kaleci tarafi {b['kaleci_tarafi']}", "",
@@ -339,7 +397,8 @@ def md_yaz(rapor):
         for m, s in d["sonuc"].items():
             sb = [f"{s['sinif_bazli'][c]['dogru']}/{s['sinif_bazli'][c]['n']}" if c in s["sinif_bazli"] else "-"
                   for c in ts.SINIFLAR]
-            out.append(f"| {m} | {s['n']} | {s['dogruluk']} | {s['ci95'][0]}-{s['ci95'][1]} | {s['rol_dogruluk']} | "
+            ad = f"{m} (nihai)" if m == NIHAI_YONTEM else (f"{m} (degerlendirme disi)" if m == "M4" else m)
+            out.append(f"| {ad} | {s['n']} | {s['dogruluk']} | {s['ci95'][0]}-{s['ci95'][1]} | {s['rol_dogruluk']} | "
                        + " | ".join(sb) + " |")
         out.append("")
         for m, s in d["sonuc"].items():
@@ -364,7 +423,13 @@ if __name__ == "__main__":
     gt, ornek = gt_yukle(a.kismi)
     rapor = dict(tarih=datetime.datetime.now().isoformat(timespec="seconds"), pencere_sn=a.pencere_sn,
                  gt_n=len(gt), kismi=a.kismi, maclar={})
-    for mac in (a.mac or list(MACLAR)):
+    for mac in list(MACLAR):
+        if a.mac and mac not in a.mac:
+            r = onceki_sonuc(mac, gt, ornek, a.pencere_sn)
+            if r:
+                print(f"== {mac}: onceki sonuc korunuyor ({r['tarih']}) ==", flush=True)
+                rapor["maclar"][mac] = r
+            continue
         print(f"== {mac} ==", flush=True)
         r = degerlendir_mac(mac, gt, ornek, a.pencere_sn, a.yeniden, mac in a.eksik_kurulum)
         if r:
