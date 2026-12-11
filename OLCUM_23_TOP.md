@@ -17,7 +17,8 @@ Dal: `v3-temel`. Dondurulmuş dosyalara (`takim_gt`, `top_gt`, `kurulum_*`, `orn
 | `6923c23` | GT aracına 30 görünür kontrol karesi |
 | `f3a00cf`, `d9ba0b4` | B2 için Colab: veri paketi, SHA-256, defter |
 | `d48df86` | GT v11 sonucu ve kontrol tutarlılığı (§6.1) |
-| (bu commit) | B2 eğitimi Colab'da bitti; `best.pt` yerele alındı, SHA-256 doğrulandı (§4.1) |
+| `382a12a` | B2 eğitimi Colab'da bitti; `best.pt` yerele alındı, SHA-256 doğrulandı (§4.1) |
+| (bu commit) | B2 ve A+B2 ölçümü: **RET** (§4.2); erken durdurma açıklaması (§4.1); bütün adaylar v11 ile (§4.3) |
 
 Kabul kuralı (özet): bir aday ancak şu iki koşulun ikisini de sağlarsa kabul edilir.
 
@@ -266,7 +267,7 @@ B'nin 3 epoch'luk yarım eğitimi kullanılmıyor. B2 aynı ön kayıtlı ayarla
 - Bırakılanlar arasında en belirsizleri 6,40 (siyah direk dibinde beyaz nesne, 24 parça) ve 79,68 (mikrofon dibindeki beyaz parça). Bu çözünürlükte top olmadıkları kesinleştirilemiyor.
 - **Sızıntı riski sürüyor:** kalan 111 İng–Jap negatifi aynı maçın sabit nesneleri (mikrofon, şişe, havlu). Bu nesneler kilitli aralıkta da görünecek; 30 sn kuralı yalnız zamansal yakınlığı kaldırıyor. B2'nin olay testindeki sonucu bu yüzden iyimser olabilir.
 
-Eğitim ve ölçüm komutları §8'de. **B2 ve A+B2 henüz ölçülmedi.**
+Eğitim ve ölçüm komutları §8'de. **Sonuç: B2 ve A+B2 RET (§4.2).**
 
 ### 4.1 Eğitim yeri: Google Colab
 
@@ -300,10 +301,67 @@ B2 eğitimi yerelde değil Colab'da yapılacak. Ayarlar aynı: yolov8s.pt, imgsz
 
 **Eğitim sonucu (Colab):**
 
-- Eğitim Colab'da bitti. Drive'daki eğitim klasörünün adı, defterin beklediği `egitim_b2` değil, **`egitim`** çıktı: `MyDrive/futbol_b2/runs/egitim/...` (kullanıcının bildirimi). Defterde `AD = 'egitim_b2'`; farkın nedeni incelenmedi.
+- Eğitim Colab'da bitti. Drive'daki eğitim klasörünün adı, defterin beklediği `egitim_b2` değil, **`egitim`** çıktı: `MyDrive/futbol_b2/runs/egitim/...` (kullanıcının bildirimi). Defterde `AD = 'egitim_b2'`, `best.pt` içindeki eğitim argümanlarında da `name: egitim_b2` kayıtlı; farkın nedeni incelenmedi.
 - `best.pt` Drive'dan indirildi (22 517 930 bayt). SHA-256 `a314d4a642ceeffe37adc34ebb6084ddc23a5f215dc5f8e39ae14dd257c4812e`; indirilen dosyada da yerel kopyada da bu değer çıktı.
 - Kopyanın yeri `runs/top_b/egitim_b2/weights/best.pt`. Yarıda kalan eski B eğitimine (`runs/top_b/egitim/`) dokunulmadı. `runs/` git dışında; ağırlık commit'lenmedi.
-- `results.csv`, `args.yaml` ve `egitim_bilgi_b2.json` (GPU adı, batch, süre) henüz yerelde yok. Colab GPU'su ve kullanılan batch bu yüzden burada doğrulanmadı.
+- `results.csv`, `args.yaml` ve `egitim_bilgi_b2.json` yerelde yok. Eğitim argümanları ve epoch geçmişi `best.pt`'nin içinden okundu (`train_args`, `train_results`; ultralytics bunları ağırlıkla birlikte saklıyor). Colab GPU adı ağırlıkta kayıtlı değil; doğrulanmadı.
+- **Kullanılan ayarlar** (`train_args`): yolov8s.pt, epochs 50, **patience 10**, batch 16 (ön kayıtla aynı; artırılmadı), imgsz 640, workers 2, seed 0, deterministic, cache False, AdamW lr0 0,002 (ultralytics otomatik), close_mosaic 10, AMP açık, ultralytics 8.4.175. Toplam eğitim süresi 3586 sn (≈ 1 sa).
+
+**Neden 37. epoch'ta durdu: erken durdurma.** Doğrulama ölçütü (fitness = mAP50-95) en yüksek değerine **epoch 27**'de ulaştı (0,2539; mAP50 0,609, kesinlik 0,706, duyarlılık 0,591). Sonraki 10 epoch'ta (28–37) bu değer aşılmadı; en yakını epoch 34 (0,2524). patience 10 dolunca ultralytics eğitimi 37'de durdurdu ve `best.pt` olarak epoch 27'nin ağırlıklarını bıraktı. Bu bir hata ya da Colab kopması değil, ön kayıtlı ayarın (patience 10, `olcum23_egit.py`) beklenen davranışı.
+
+- Bir yan sonuç: `close_mosaic 10` son 10 epoch'ta (41–50) mozaiği kapatacaktı. Eğitim 37'de durduğu için mozaiksiz evreye hiç girilmedi.
+
+| Epoch | 1 | 5 | 10 | 20 | 27 (en iyi) | 30 | 34 | 37 (son) |
+|---|---|---|---|---|---|---|---|---|
+| mAP50-95 | 0,157 | 0,176 | 0,219 | 0,230 | **0,254** | 0,237 | 0,252 | 0,249 |
+| mAP50 | 0,444 | 0,478 | 0,543 | 0,556 | **0,609** | 0,580 | 0,608 | 0,600 |
+
+### 4.2 Sonuç: B2 ve A+B2 **RET** (dondurulmuş `top_gt` = v10, sistem seviyesi, 10 px)
+
+| Maç | Aday | İsabet | Yanlış yer | Kaçırma | Görünmeyende yanlış top | Duran top isabet | Duran top hariç isabet | Ham isabet | Ham yanlış yer |
+|---|---|---|---|---|---|---|---|---|---|
+| Barcelona | taban | 64/96 [57–75] | 14 | 18 | 33/53 [49–74] | 4/7 | 60/89 | 45/96 | 43 |
+| Barcelona | A | 64/96 [57–75] | 14 | 18 | 29/53 [41–67] | 4/7 | 60/89 | 45/96 | 43 |
+| Barcelona | **B2** | **36/96** [28–47] | 5 | **55** | 9/53 [9–29] | 0/7 | 36/89 | 25/96 | 21 |
+| Barcelona | **A+B2** | **36/96** [28–47] | 5 | **55** | 8/53 [8–27] | 0/7 | 36/89 | 25/96 | 21 |
+| İng–Jap | taban | 71/128 [47–64] | 56 | 1 | 22/22 [85–100] | 7/15 | 64/113 | 77/128 | 51 |
+| İng–Jap | A | 77/128 [51–68] | 50 | 1 | 21/22 [78–99] | 6/15 | 71/113 | 77/128 | 51 |
+| İng–Jap | **B2** | **86/128** [59–75] | **15** | 27 | **10/22** [27–65] | 7/15 | 79/113 | 69/128 | 24 |
+| İng–Jap | **A+B2** | **86/128** [59–75] | **15** | 27 | **10/22** [27–65] | 7/15 | 79/113 | 69/128 | 24 |
+
+**Karar (kabul kuralı `76b0a44`):**
+
+- **B2: RET.** (a) koşulu Barcelona'da bozuluyor: isabet 64 → 36 (−28). İng–Jap'taki +15 (71 → 86) bunu telafi etmiyor; kural iki maçta da düşüş olmamasını istiyor. (b) koşulu iki maçta da sağlanıyor (Barcelona 33 → 9, İng–Jap 22 → 10), ama (a) tek başına reddi gerektiriyor.
+- **A+B2: RET.** Aynı gerekçe: Barcelona 64 → 36.
+
+**Ne oldu (teşhis; karar değil):**
+
+- **İng–Jap (1080p):** B2 yanlış yeri 56 → 15'e, görünmeyende yanlış topu 22 → 10'a indiriyor. Ham dedektörde de yanlış yer 51 → 24. Bedeli kaçırma 1 → 27. Yani B2 sahte nesnelere daha az yanıt veriyor, ama gerçek topu da daha sık kaçırıyor; net isabet +15.
+- **Barcelona (720p):** Ham isabet 45 → 25, kaçırma 18 → 55. Duran topların hiçbiri (0/7) bulunamıyor. B2 bu videoda gerçek topun çoğunu görmüyor.
+- **Olası açıklama (sınanmadı):** B2 yalnız SoccerNet parçalarıyla (1080p yayın görüntüsü) ve zor negatiflerle eğitildi. 720p'de top piksel olarak daha küçük ve daha bulanık, ve eğitim verisinde bu ölçek yok. Bu bir hipotez; çözünürlüğe bağlı bir ölçüm yapılmadı.
+- **Hız:** Dedektör süresi değişmiyor (aynı mimari). `hiz_b2.json`: best.pt 23,3 / 17,0 ms/kare, B2 22,2 / 17,1 ms/kare (Barcelona / İng–Jap).
+
+### 4.3 Bütün adaylar, gözden geçirilmiş GT (v11) ile (bilgi amaçlı; karar v10 ile)
+
+v11: 76/76 kare gözden geçirildi; dosya SHA-256'sı `76c35aa7…a3d3a5`. Ölçüm betiğinin kaydettiği değer `12849669…de5127e`; aradaki fark, betiğin satır sonlarını normalize ederek hash almasından geliyor (`etiket_ortak.sha256`). v11'de "görünür" kare sayısı arttığı için paydalar büyüyor (Barcelona 96 → 116, İng–Jap 128 → 130) ve görünmeyen kare sayısı azalıyor (53 → 33, 22 → 19).
+
+| Maç | Aday | İsabet | Yanlış yer | Kaçırma | Görünmeyende yanlış top | Duran top isabet | Ham isabet | Ham yanlış yer |
+|---|---|---|---|---|---|---|---|---|
+| Barcelona | taban | 69/116 [50–68] | 22 | 25 | 20/33 [44–75] | 5/8 | 51/116 | 53 |
+| Barcelona | A | 69/116 [50–68] | 22 | 25 | 16/33 [33–65] | 5/8 | 51/116 | 53 |
+| Barcelona | C | 70/116 [51–69] | 22 | 24 | 16/33 [33–65] | 5/8 | 51/116 | 53 |
+| Barcelona | A+C | 70/116 [51–69] | 22 | 24 | 16/33 [33–65] | 5/8 | 51/116 | 53 |
+| Barcelona | B2 | 40/116 [26–44] | 7 | 69 | 3/33 [3–24] | 0/8 | 27/116 | 28 |
+| Barcelona | A+B2 | 40/116 [26–44] | 6 | 70 | 3/33 [3–24] | 0/8 | 27/116 | 28 |
+| İng–Jap | taban | 71/130 [46–63] | 58 | 1 | 19/19 [83–100] | 7/15 | 77/130 | 53 |
+| İng–Jap | A | 77/130 [51–67] | 52 | 1 | 18/19 [75–99] | 6/15 | 77/130 | 53 |
+| İng–Jap | C | 70/130 [45–62] | 59 | 1 | 13/19 [46–85] | 5/15 | 77/130 | 53 |
+| İng–Jap | A+C | 71/130 [46–63] | 58 | 1 | 13/19 [46–85] | 5/15 | 77/130 | 53 |
+| İng–Jap | B2 | 86/130 [58–74] | 15 | 29 | 10/19 [32–73] | 7/15 | 69/130 | 26 |
+| İng–Jap | A+B2 | 86/130 [58–74] | 15 | 29 | 10/19 [32–73] | 7/15 | 69/130 | 26 |
+
+- Kabul kuralı v11'e uygulansaydı da kararlar değişmezdi: A İng–Jap'ta +6 ve görünmeyende yanlış top iki maçta da azalıyor; C İng–Jap'ta −1; A+C'de +5 yok; B2 ve A+B2 Barcelona'da −29.
+- Barcelona'da v10'da "görünmüyor" olan 20 kare v11'de görünür (§6.1). Tabanın bu 20 karedeki yanıtı: 5 isabet, 8 yanlış yer, 7 kaçırma. Yani v10'da "görünmeyende yanlış top" sayılan karelerin bir kısmı aslında gerçek topa doğru yanıttı; bir kısmı ise görünür topun yanlış yerde bulunmasıydı. İng–Jap'ta görünür'e dönen 2 karede taban 2'sinde de yanlış yerde.
 
 ## 5. Aday C — yedek top yasağı ve hareketsiz izde pencere dışı geçiş (eğitimsiz, CPU)
 
@@ -448,21 +506,22 @@ Gözden geçirme 76 hedef karenin tamamında bitti. Kaynak: kullanıcının `top
 | A+B | – | – | – | **bırakıldı** |
 | C | 65/96 | 70/128 (−1) | 29/53 / 16/22 | **RET** ((a) İng–Jap düştü) |
 | A+C | 65/96 | 71/128 (0) | 29/53 / 16/22 | **RET** ((a) ≥ +5 yok) |
-| B2, A+B2 | – | – | – | **ölçülmedi** (eğitim kullanıcıda, §8) |
+| B2 | **36/96** (−28) | **86/128** (+15) | 9/53 / 10/22 | **RET** ((a) Barcelona düştü) |
+| A+B2 | **36/96** (−28) | **86/128** (+15) | 8/53 / 10/22 | **RET** ((a) Barcelona düştü) |
 
-Ham dedektör seviyesi taban, A, C ve A+C'de aynı (Barcelona 45/96, İng–Jap 77/128): bu adaylar dedektörü değiştirmiyor. Tablodaki bütün sayılar dondurulmuş GT (v10) ile; v11 henüz yok.
+Ham dedektör seviyesi taban, A, C ve A+C'de aynı (Barcelona 45/96, İng–Jap 77/128): bu adaylar dedektörü değiştirmiyor. B2 dedektörü değiştiriyor (ham 25/96, 69/128). Tablodaki bütün sayılar dondurulmuş GT (v10) ile; v11 sonuçları §4.3'te, kararları değiştirmiyor.
 
 **Yapılmayanlar ve karar bekleyenler:**
 
 - A varsayılan hatta (`events_v2.py`) **alınmadı**. Kabul edildi, ama varsayılan yapılması ayrı karar (`TOP_KABUL_KURALI.md`). Ayrıca A'nın 60 sn yasak bölgesi ve "oyuncusuz" kuralı bu ölçümde denenmiş olmadı (§2.2).
-- B2 / A+B2: eğitim ve tarama kullanıcıda, ön planda (§8).
+- B2 / A+B2: ölçüldü ve reddedildi (§4.2).
 - GT gözden geçirmesi (v11): tamamlandı (§6.1). Dondurulmuş GT değiştirilmedi; ölçümler bundan sonra v10 ve v11 ile ayrı raporlanacak.
 - Olay testine geçilmedi.
 
 **Çıktılar:**
 
 - `olcum23_top/teshis/`: hatalar.csv, hata_sinif.csv, iz_sabitlik.csv, montajlar.
-- `olcum23_top/sonuc_{taban,A,C,AC}.json`, `olcum23_top/tahminler_{taban,A,C,AC}.csv`.
+- `olcum23_top/sonuc_{taban,A,C,AC,B2,AB2}{,_v11}.json`, `olcum23_top/tahminler_{taban,A,C,AC,B2,AB2}{,_v11}.csv`, `olcum23_top/hiz_b2.json`.
 - `olcum23_top/b2_sicak_sinif.csv`, `olcum23_top/b2_veri_ozet.json`, `olcum23_top/b2_kontrol/`.
 - `olcum23_top/egitim_bilgi.json`, `olcum23_top/egitim_log.txt`.
 - `olcum23_top/zor_negatif/ozet.json`.
