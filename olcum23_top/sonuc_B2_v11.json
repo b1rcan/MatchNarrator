@@ -1,0 +1,430 @@
+{
+ "barcelona": {
+  "sistem": {
+   "tum": {
+    "esik_px": 10.0,
+    "isabet": {
+     "pay": 40,
+     "payda": 116,
+     "oran": 0.3448275862068966,
+     "wilson_alt": 0.26455753855749015,
+     "wilson_ust": 0.43504558430120027
+    },
+    "yanlis_yer": {
+     "pay": 7,
+     "payda": 116,
+     "oran": 0.0603448275862069,
+     "wilson_alt": 0.029535553229544508,
+     "wilson_ust": 0.11933996153674453
+    },
+    "kacirma": {
+     "pay": 69,
+     "payda": 116,
+     "oran": 0.5948275862068966,
+     "wilson_alt": 0.5038412268888759,
+     "wilson_ust": 0.6797346424752579
+    },
+    "gorunmuyor_yanlis_top": {
+     "pay": 3,
+     "payda": 33,
+     "oran": 0.09090909090909091,
+     "wilson_alt": 0.03140394127969748,
+     "wilson_ust": 0.23572605791510637
+    },
+    "hata_medyan_isabetsiz_px": 25.429687375191993,
+    "hata_medyan_tahminli_gorunur_px": 1.4705441169852491
+   },
+   "duran_top": {
+    "esik_px": 10.0,
+    "isabet": {
+     "pay": 0,
+     "payda": 8,
+     "oran": 0.0,
+     "wilson_alt": 0.0,
+     "wilson_ust": 0.3244075683414076
+    },
+    "yanlis_yer": {
+     "pay": 0,
+     "payda": 8,
+     "oran": 0.0,
+     "wilson_alt": 0.0,
+     "wilson_ust": 0.3244075683414076
+    },
+    "kacirma": {
+     "pay": 8,
+     "payda": 8,
+     "oran": 1.0,
+     "wilson_alt": 0.6755924316585924,
+     "wilson_ust": 1.0
+    },
+    "gorunmuyor_yanlis_top": {
+     "pay": 1,
+     "payda": 7,
+     "oran": 0.14285714285714285,
+     "wilson_alt": 0.025679624057823897,
+     "wilson_ust": 0.5131278321392249
+    },
+    "hata_medyan_isabetsiz_px": null,
+    "hata_medyan_tahminli_gorunur_px": null
+   },
+   "duran_haric": {
+    "esik_px": 10.0,
+    "isabet": {
+     "pay": 40,
+     "payda": 108,
+     "oran": 0.37037037037037035,
+     "wilson_alt": 0.28521534715535257,
+     "wilson_ust": 0.46443026476644755
+    },
+    "yanlis_yer": {
+     "pay": 7,
+     "payda": 108,
+     "oran": 0.06481481481481481,
+     "wilson_alt": 0.03174819035149057,
+     "wilson_ust": 0.1277763639574102
+    },
+    "kacirma": {
+     "pay": 61,
+     "payda": 108,
+     "oran": 0.5648148148148148,
+     "wilson_alt": 0.47067829172691883,
+     "wilson_ust": 0.654498902312181
+    },
+    "gorunmuyor_yanlis_top": {
+     "pay": 2,
+     "payda": 26,
+     "oran": 0.07692307692307693,
+     "wilson_alt": 0.0213550882794125,
+     "wilson_ust": 0.24141553940631577
+    },
+    "hata_medyan_isabetsiz_px": 25.429687375191993,
+    "hata_medyan_tahminli_gorunur_px": 1.4705441169852491
+   }
+  },
+  "ham": {
+   "tum": {
+    "esik_px": 10.0,
+    "isabet": {
+     "pay": 27,
+     "payda": 116,
+     "oran": 0.23275862068965517,
+     "wilson_alt": 0.16518201443180375,
+     "wilson_ust": 0.31746780826927395
+    },
+    "yanlis_yer": {
+     "pay": 28,
+     "payda": 116,
+     "oran": 0.2413793103448276,
+     "wilson_alt": 0.1726082845928863,
+     "wilson_ust": 0.3267302535049308
+    },
+    "kacirma": {
+     "pay": 61,
+     "payda": 116,
+     "oran": 0.5258620689655172,
+     "wilson_alt": 0.435630195999018,
+     "wilson_ust": 0.6144359501912003
+    },
+    "gorunmuyor_yanlis_top": {
+     "pay": 9,
+     "payda": 33,
+     "oran": 0.2727272727272727,
+     "wilson_alt": 0.15067440813206434,
+     "wilson_ust": 0.44217559142060436
+    },
+    "hata_medyan_isabetsiz_px": 367.4162933235987,
+    "hata_medyan_tahminli_gorunur_px": 29.288436284649944
+   },
+   "duran_top": {
+    "esik_px": 10.0,
+    "isabet": {
+     "pay": 0,
+     "payda": 8,
+     "oran": 0.0,
+     "wilson_alt": 0.0,
+     "wilson_ust": 0.3244075683414076
+    },
+    "yanlis_yer": {
+     "pay": 2,
+     "payda": 8,
+     "oran": 0.25,
+     "wilson_alt": 0.07147921209795555,
+     "wilson_ust": 0.5907245720727483
+    },
+    "kacirma": {
+     "pay": 6,
+     "payda": 8,
+     "oran": 0.75,
+     "wilson_alt": 0.40927542792725174,
+     "wilson_ust": 0.9285207879020445
+    },
+    "gorunmuyor_yanlis_top": {
+     "pay": 1,
+     "payda": 7,
+     "oran": 0.14285714285714285,
+     "wilson_alt": 0.025679624057823897,
+     "wilson_ust": 0.5131278321392249
+    },
+    "hata_medyan_isabetsiz_px": 401.9699207421837,
+    "hata_medyan_tahminli_gorunur_px": 401.9699207421837
+   },
+   "duran_haric": {
+    "esik_px": 10.0,
+    "isabet": {
+     "pay": 27,
+     "payda": 108,
+     "oran": 0.25,
+     "wilson_alt": 0.17787832829247296,
+     "wilson_ust": 0.33929535184242743
+    },
+    "yanlis_yer": {
+     "pay": 26,
+     "payda": 108,
+     "oran": 0.24074074074074073,
+     "wilson_alt": 0.1699118894952078,
+     "wilson_ust": 0.3293793343483926
+    },
+    "kacirma": {
+     "pay": 55,
+     "payda": 108,
+     "oran": 0.5092592592592593,
+     "wilson_alt": 0.41629136857367854,
+     "wilson_ust": 0.6015910877176215
+    },
+    "gorunmuyor_yanlis_top": {
+     "pay": 8,
+     "payda": 26,
+     "oran": 0.3076923076923077,
+     "wilson_alt": 0.16501315511905632,
+     "wilson_ust": 0.4998825847380929
+    },
+    "hata_medyan_isabetsiz_px": 345.5310220655417,
+    "hata_medyan_tahminli_gorunur_px": 3.052867504494781
+   }
+  },
+  "iz_ms_kare": 0.25976007439418947,
+  "A": null,
+  "C": null,
+  "gt": {
+   "surum": "v11",
+   "sha256": "1284966909fc5ad0591ffe527936aa6ecd80216d1f3d31da415406723de5127e",
+   "gozden": 76,
+   "hedef": 76,
+   "tam": true
+  }
+ },
+ "eng_jpn": {
+  "sistem": {
+   "tum": {
+    "esik_px": 10.0,
+    "isabet": {
+     "pay": 86,
+     "payda": 130,
+     "oran": 0.6615384615384615,
+     "wilson_alt": 0.5766030594191889,
+     "wilson_ust": 0.7372010514374463
+    },
+    "yanlis_yer": {
+     "pay": 15,
+     "payda": 130,
+     "oran": 0.11538461538461539,
+     "wilson_alt": 0.07118367247445512,
+     "wilson_ust": 0.1816636826287943
+    },
+    "kacirma": {
+     "pay": 29,
+     "payda": 130,
+     "oran": 0.2230769230769231,
+     "wilson_alt": 0.16004939052154865,
+     "wilson_ust": 0.3020007051527909
+    },
+    "gorunmuyor_yanlis_top": {
+     "pay": 10,
+     "payda": 19,
+     "oran": 0.5263157894736842,
+     "wilson_alt": 0.3170780910485948,
+     "wilson_ust": 0.7267019496745859
+    },
+    "hata_medyan_isabetsiz_px": 306.7216155481127,
+    "hata_medyan_tahminli_gorunur_px": 1.9137659209005202
+   },
+   "duran_top": {
+    "esik_px": 10.0,
+    "isabet": {
+     "pay": 7,
+     "payda": 15,
+     "oran": 0.4666666666666667,
+     "wilson_alt": 0.24809535232620925,
+     "wilson_ust": 0.6988302012468901
+    },
+    "yanlis_yer": {
+     "pay": 2,
+     "payda": 15,
+     "oran": 0.13333333333333333,
+     "wilson_alt": 0.03736125876428492,
+     "wilson_ust": 0.37881983053980567
+    },
+    "kacirma": {
+     "pay": 6,
+     "payda": 15,
+     "oran": 0.4,
+     "wilson_alt": 0.19824496026274246,
+     "wilson_ust": 0.6425317004565552
+    },
+    "gorunmuyor_yanlis_top": {
+     "pay": 0,
+     "payda": 0,
+     "oran": null,
+     "wilson_alt": NaN,
+     "wilson_ust": NaN
+    },
+    "hata_medyan_isabetsiz_px": 736.4499523924292,
+    "hata_medyan_tahminli_gorunur_px": 2.196588263648955
+   },
+   "duran_haric": {
+    "esik_px": 10.0,
+    "isabet": {
+     "pay": 79,
+     "payda": 115,
+     "oran": 0.6869565217391305,
+     "wilson_alt": 0.5973204847243573,
+     "wilson_ust": 0.7645061068100859
+    },
+    "yanlis_yer": {
+     "pay": 13,
+     "payda": 115,
+     "oran": 0.11304347826086956,
+     "wilson_alt": 0.06726407610406784,
+     "wilson_ust": 0.18383902513859648
+    },
+    "kacirma": {
+     "pay": 23,
+     "payda": 115,
+     "oran": 0.2,
+     "wilson_alt": 0.13713065089210574,
+     "wilson_ust": 0.2822638882735554
+    },
+    "gorunmuyor_yanlis_top": {
+     "pay": 10,
+     "payda": 19,
+     "oran": 0.5263157894736842,
+     "wilson_alt": 0.3170780910485948,
+     "wilson_ust": 0.7267019496745859
+    },
+    "hata_medyan_isabetsiz_px": 306.7216155481127,
+    "hata_medyan_tahminli_gorunur_px": 1.7938815997693454
+   }
+  },
+  "ham": {
+   "tum": {
+    "esik_px": 10.0,
+    "isabet": {
+     "pay": 69,
+     "payda": 130,
+     "oran": 0.5307692307692308,
+     "wilson_alt": 0.44533436280868366,
+     "wilson_ust": 0.6144378487830564
+    },
+    "yanlis_yer": {
+     "pay": 26,
+     "payda": 130,
+     "oran": 0.2,
+     "wilson_alt": 0.14029948819355542,
+     "wilson_ust": 0.27692144878697916
+    },
+    "kacirma": {
+     "pay": 35,
+     "payda": 130,
+     "oran": 0.2692307692307692,
+     "wilson_alt": 0.20041698230175803,
+     "wilson_ust": 0.3512914307601916
+    },
+    "gorunmuyor_yanlis_top": {
+     "pay": 13,
+     "payda": 19,
+     "oran": 0.6842105263157895,
+     "wilson_alt": 0.46010407504696654,
+     "wilson_ust": 0.8463562100152995
+    },
+    "hata_medyan_isabetsiz_px": 544.5782436351612,
+    "hata_medyan_tahminli_gorunur_px": 2.258871399615335
+   },
+   "duran_top": {
+    "esik_px": 10.0,
+    "isabet": {
+     "pay": 7,
+     "payda": 15,
+     "oran": 0.4666666666666667,
+     "wilson_alt": 0.24809535232620925,
+     "wilson_ust": 0.6988302012468901
+    },
+    "yanlis_yer": {
+     "pay": 3,
+     "payda": 15,
+     "oran": 0.2,
+     "wilson_alt": 0.0704754929173392,
+     "wilson_ust": 0.45185448924055305
+    },
+    "kacirma": {
+     "pay": 5,
+     "payda": 15,
+     "oran": 0.3333333333333333,
+     "wilson_alt": 0.15176324343669478,
+     "wilson_ust": 0.582864524428801
+    },
+    "gorunmuyor_yanlis_top": {
+     "pay": 0,
+     "payda": 0,
+     "oran": null,
+     "wilson_alt": NaN,
+     "wilson_ust": NaN
+    },
+    "hata_medyan_isabetsiz_px": 951.5773497199267,
+    "hata_medyan_tahminli_gorunur_px": 2.227729831632145
+   },
+   "duran_haric": {
+    "esik_px": 10.0,
+    "isabet": {
+     "pay": 62,
+     "payda": 115,
+     "oran": 0.5391304347826087,
+     "wilson_alt": 0.44823765774175506,
+     "wilson_ust": 0.6274934893235935
+    },
+    "yanlis_yer": {
+     "pay": 23,
+     "payda": 115,
+     "oran": 0.2,
+     "wilson_alt": 0.13713065089210574,
+     "wilson_ust": 0.2822638882735554
+    },
+    "kacirma": {
+     "pay": 30,
+     "payda": 115,
+     "oran": 0.2608695652173913,
+     "wilson_alt": 0.18927463596711386,
+     "wilson_ust": 0.3479239097446451
+    },
+    "gorunmuyor_yanlis_top": {
+     "pay": 13,
+     "payda": 19,
+     "oran": 0.6842105263157895,
+     "wilson_alt": 0.46010407504696654,
+     "wilson_ust": 0.8463562100152995
+    },
+    "hata_medyan_isabetsiz_px": 538.0793737916368,
+    "hata_medyan_tahminli_gorunur_px": 2.308679276123096
+   }
+  },
+  "iz_ms_kare": 0.652851902490835,
+  "A": null,
+  "C": null,
+  "gt": {
+   "surum": "v11",
+   "sha256": "1284966909fc5ad0591ffe527936aa6ecd80216d1f3d31da415406723de5127e",
+   "gozden": 76,
+   "hedef": 76,
+   "tam": true
+  }
+ }
+}
