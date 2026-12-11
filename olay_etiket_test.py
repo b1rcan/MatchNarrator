@@ -1,0 +1,336 @@
+"""
+olay_etiket_test.py - Ingiltere-Japonya KILITLI nihai test araliklari icin INSAN olay etiketleme araci.
+
+AMAC
+  TEST_KILIDI.md'deki iki kilitli aralikta (T1 = 3600-3780 sn, T2 = 4800-4980 sn, video zaman ekseni,
+  yari acik) gercek olaylari (pas / top kaybi) insan olarak etiketler. Cikti: gercek_olaylar_engjpn_test.csv
+  (sutunlar: zaman,tip,aralik,sec). zaman = video saati m:ss.ss (mutlak; dakika 59'u gecebilir, orn. 60:01.04),
+  sec = mutlak video saniyesi (3601.04), aralik = T1/T2. Etiketleme araci (etiketleme.py) ile ayni tanimlar.
+
+TANIMLAR (etiketleme.py ile AYNEN)
+  PAS        : alici oyuncunun topa ILK temas ettigi an
+  TOP KAYBI  : rakip oyuncunun topa ILK temas ettigi an
+  Zaman VIDEO saatinden alinir (skorborddaki mac saatinden degil).
+
+TUSLAR
+  bosluk : oynat / duraklat
+  p      : PAS
+  k      : TOP KAYBI
+  z      : bu aralikta son etiketi geri al
+  a / d  : 2 sn geri / ileri (aralik disina tasmaz)
+  s / f  : yavaslat / hizlandir (0.25x - 2x)
+  n / b  : sonraki / onceki aralik (yalniz --aralik hepsi)
+  q      : kaydet ve cik
+  Her etiketten sonra CSV kaydedilir; yarida birakip tekrar acarsan kaldigin yerden devam eder.
+
+KULLANIM
+  python olay_etiket_test.py --insan-etiketi [--aralik T1|T2|hepsi]
+  python olay_etiket_test.py --ozet            (GUI/video acmadan aralik basina PAS / TOP KAYBI sayilari)
+
+KILIT GEREKCESI
+  TEST_KILIDI kural 1: kilitli araliklarda OTOMATIK islem (tespit, olcum, kare kaydi) yasaktir.
+  Kural 2: nihai testten once etiketler dondurulmalidir; bunun icin etiketi bir INSAN girmelidir.
+  Bu arac sistem ciktisi gostermez ve okumaz (model, tespit, events.csv, ball_track, olcum ciktisi, baska
+  etiket dosyasi YOK); yalniz cv2 + pandas + test_kilidi kullanir. Ekranda yalniz video karesi, ust bilgi seridi
+  ve tus satiri vardir. Diske kare/goruntu/kucuk resim/log YAZILMAZ; yalniz CSV ve ayni adli .ilerleme.json
+  (son konum) yazilir. Video yolu ve araliklar sabittir (araliklar test_kilidi'nden alinir ve dogrulanir);
+  baska video/aralik parametresi kabul edilmez. --insan-etiketi bayragi olmadan calismaz.
+
+  Etiketleme bitip CSV commit'lenmeden sistem bu araliklarda calistirilmaz.
+"""
+import argparse
+import json
+import math
+import os
+
+import pandas as pd
+
+from test_kilidi import _kimlik, kilitli_araliklar
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+VIDEO = os.path.join(HERE, "videolar", "england_japan_tactical_1080p.mp4")   # sabit, parametre degil
+OUT = os.path.join(HERE, "gercek_olaylar_engjpn_test.csv")                     # sabit, parametre degil
+BEKLENEN = [(3600.0, 3780.0), (4800.0, 4980.0)]
+SPEEDS = [0.25, 0.5, 0.75, 1.0, 1.5, 2.0]
+TIPLER = ("PAS", "TOP KAYBI")
+SUTUNLAR = ["zaman", "tip", "aralik", "sec"]
+
+
+def aralik_tablosu():
+    """Kilitli araliklari test_kilidi'nden alir, beklenenle assert eder: {'T1': (bas, bit), 'T2': ...}."""
+    a = kilitli_araliklar(VIDEO)
+    if a != BEKLENEN:                            # assert degil: python -O ile de calissin
+        raise SystemExit(f"HATA: kilitli araliklar beklenenden farkli: {a}")
+    return {f"T{i + 1}": x for i, x in enumerate(a)}
+
+
+def video_dogrula():
+    from test_kilidi import KILITLER
+    if _kimlik(VIDEO) != "england_japan":
+        raise SystemExit(f"HATA: video Ingiltere-Japonya kilit kaydiyla taninmadi: {VIDEO}")
+    if not os.path.exists(VIDEO) or os.path.getsize(VIDEO) != KILITLER["england_japan"]["boyut"]:
+        raise SystemExit(f"HATA: video boyutu kilit kaydindaki boyutla ayni degil: {VIDEO}")
+
+
+ON_KAYIT_KOD = ("analiz.py", "events_v2.py", "TOP_MODEL_SECIM_KURALI.md", "ANALIZ_HATTI.md")
+
+
+def on_kayit_dogrula():
+    """TEST_KILIDI_ETIKET.md: etiketlemeden ONCE analiz hatti commit'li ve degistirilmemis olmali."""
+    import subprocess
+    for ad in ON_KAYIT_KOD:
+        izli = subprocess.run(["git", "-C", HERE, "ls-files", "--error-unmatch", ad], capture_output=True).returncode == 0
+        kirli = subprocess.run(["git", "-C", HERE, "status", "--porcelain", "--", ad],
+                               capture_output=True, text=True).stdout.strip()
+        if not izli or kirli:
+            raise SystemExit(f"HATA: {ad} commit'li degil ya da degistirilmis. Etiketlemeden once analiz hatti "
+                             f"commit'lenmeli (TEST_KILIDI_ETIKET.md).")
+
+
+def fmt(sec):
+    """Mutlak video saati -> 'm:ss.ss' (dakika > 59 olabilir). Santisaniyeye yuvarlar, '60:60.00' uretmez."""
+    cs = int(round(float(sec) * 100))
+    return f"{cs // 6000}:{(cs % 6000) / 100:05.2f}"
+
+
+def to_sec(v):
+    m, s = str(v).split(":")
+    return int(m) * 60 + float(s)
+
+
+def aralik_bul(sec, tablo):
+    for ad, (a, b) in tablo.items():
+        if a <= sec < b:
+            return ad
+    return None
+
+
+def kaydet(labels, yol):
+    """labels: [(sec, tip, aralik)]. Sirali yazar (atomik)."""
+    satir = sorted(labels, key=lambda x: (x[0], x[1]))
+    df = pd.DataFrame(
+        {"zaman": [fmt(s) for s, _, _ in satir], "tip": [t for _, t, _ in satir],
+         "aralik": [a for _, _, a in satir], "sec": [f"{s:.2f}" for s, _, _ in satir]},
+        columns=SUTUNLAR)
+    tmp = yol + ".tmp"
+    df.to_csv(tmp, index=False)
+    os.replace(tmp, yol)
+
+
+def yukle(yol, tablo):
+    """Varsa kendi onceki ciktisini okur ve dogrular; yoksa []."""
+    if not os.path.exists(yol):
+        return []
+    df = pd.read_csv(yol, dtype=str)
+    if list(df.columns) != SUTUNLAR:
+        raise SystemExit(f"HATA: {yol} sutunlari {SUTUNLAR} olmali, bulunan {list(df.columns)}")
+    out = []
+    for z, t, a, s in zip(df["zaman"], df["tip"], df["aralik"], df["sec"]):
+        sec = round(float(s), 2)
+        if t not in TIPLER:
+            raise SystemExit(f"HATA: bilinmeyen tip '{t}' ({yol})")
+        if aralik_bul(sec, tablo) != a:
+            raise SystemExit(f"HATA: {z} etiketi {a} araligina uymuyor ({yol})")
+        if abs(to_sec(z) - sec) > 0.011:
+            raise SystemExit(f"HATA: zaman/sec tutarsiz: {z} / {s} ({yol})")
+        out.append((sec, t, a))
+    return sorted(out, key=lambda x: (x[0], x[1]))
+
+
+def sayilar(labels, aralik=None):
+    sel = [x for x in labels if aralik is None or x[2] == aralik]
+    return sum(1 for x in sel if x[1] == "PAS"), sum(1 for x in sel if x[1] == "TOP KAYBI")
+
+
+def etiket_ekle(labels, t, tip, aralik):
+    labels.append((round(t, 2), tip, aralik))
+    return labels[-1]
+
+
+def geri_al(labels, aralik):
+    """Verilen aralikta zamani en buyuk etiketi siler; silineni dondurur (yoksa None)."""
+    ic = [x for x in labels if x[2] == aralik]
+    if not ic:
+        return None
+    son = max(ic, key=lambda x: (x[0], x[1]))
+    labels.remove(son)
+    return son
+
+
+def ilerleme_yukle(yol):
+    p = yol + ".ilerleme.json"
+    if os.path.exists(p):
+        try:
+            d = json.load(open(p, encoding="utf-8"))
+            return {k: float(v) for k, v in d.items()}
+        except (ValueError, OSError):
+            return {}
+    return {}
+
+
+def ilerleme_yaz(yol, d):
+    with open(yol + ".ilerleme.json", "w", encoding="utf-8") as f:
+        json.dump(d, f)
+
+
+def baslangic_sn(ad, tablo, labels, ilerleme):
+    """Aralik icin acilis konumu (sn): kayitli konum ya da son etiket, 2 sn geriden; aralik icine kisitli."""
+    a, b = tablo[ad]
+    adaylar = [s for s, _, ar in labels if ar == ad]
+    if ad in ilerleme:
+        adaylar.append(ilerleme[ad])
+    if not adaylar:
+        return a
+    return min(max(a, max(adaylar) - 2), b - 0.1)
+
+
+def ozet_yaz(yol, tablo):
+    labels = yukle(yol, tablo)
+    print(f"Dosya: {yol}" + ("" if os.path.exists(yol) else "  (YOK - henuz etiket yok)"))
+    for ad, (a, b) in tablo.items():
+        p, k = sayilar(labels, ad)
+        print(f"  {ad} [{fmt(a)} - {fmt(b)})  PAS {p}  TOP KAYBI {k}")
+    p, k = sayilar(labels)
+    print(f"  TOPLAM  PAS {p}  TOP KAYBI {k}")
+
+
+def gui(tablo, adlar, labels, yol):
+    """Etiketleme dongusu. Yalniz adlar'daki araliklarin karelerini okur/gosterir (aralik disina tasmaz)."""
+    import cv2                                   # yalniz GUI icin; --ozet cv2'ye ihtiyac duymaz
+    cap = cv2.VideoCapture(VIDEO)
+    if not cap.isOpened():
+        raise SystemExit(f"HATA: video acilamadi: {VIDEO}")
+    fps = cap.get(cv2.CAP_PROP_FPS)
+    if not fps or fps <= 0:
+        raise SystemExit("HATA: video fps okunamadi")
+    ilerleme = ilerleme_yukle(yol)
+
+    def sinirlar(ad):
+        a, b = tablo[ad]
+        return math.ceil(a * fps - 1e-9), math.ceil(b * fps - 1e-9)   # [bas, bit) kare
+
+    idx = 0
+    state = {}
+
+    def aralik_ac(i):
+        ad = adlar[i]
+        bas, bit = sinirlar(ad)
+        f0 = int(baslangic_sn(ad, tablo, labels, ilerleme) * fps)
+        f0 = min(max(bas, f0), bit - 2)
+        cap.set(cv2.CAP_PROP_POS_FRAMES, f0)
+        state.update(ad=ad, bas=bas, bit=bit, f=f0, frame=None)
+
+    aralik_ac(idx)
+    speed_i, playing, flash, flash_left = 1, True, "", 0
+    print("Tuslar: bosluk oynat/duraklat | p PAS | k TOP KAYBI | z geri al | a/d -/+2sn | s/f hiz | n/b aralik | q cik")
+    print("PAS = alici ilk temas; TOP KAYBI = rakip ilk temas. Zaman video saatinden alinir.")
+    while True:
+        ad, bas, bit = state["ad"], state["bas"], state["bit"]
+        f, frame = state["f"], state["frame"]
+        if playing or frame is None:
+            if f < bit - 1 and bas <= f:         # okunacak kare her zaman aralik icinde
+                ok, fr = cap.read()
+                if ok:
+                    frame, f = fr, f + 1
+                else:
+                    playing = False
+            else:
+                playing = False
+                flash, flash_left = "ARALIK SONU" + ("  (n: sonraki aralik)" if idx < len(adlar) - 1 else ""), 60
+            if frame is None:
+                break
+            state.update(f=f, frame=frame)
+        t = f / fps
+        view = frame.copy()
+        sc = min(1600 / view.shape[1], 860 / view.shape[0], 1.0)
+        if sc < 1.0:
+            view = cv2.resize(view, None, fx=sc, fy=sc)
+        h, w = view.shape[:2]
+        cv2.rectangle(view, (0, 0), (w, 50), (0, 0, 0), -1)
+        durum = "OYNATILIYOR" if playing else "DURAKLATILDI"
+        n_pas, n_kay = sayilar(labels, ad)
+        cv2.putText(view, f"Video saati {fmt(t)} | {ad} | {durum} {SPEEDS[speed_i]}x | PAS {n_pas}  TOP KAYBI {n_kay}",
+                    (12, 33), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 255), 2)
+        cv2.putText(view, "bosluk:oynat  p:PAS  k:TOP KAYBI  z:geri al  a/d:-/+2sn  s/f:hiz  n/b:aralik  q:cik",
+                    (12, h - 15), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (255, 255, 255), 2)
+        if flash_left > 0:
+            cv2.putText(view, flash, (12, 100), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (0, 255, 255), 3)
+            flash_left -= 1
+        cv2.imshow("Olay etiketleme (insan)", view)
+
+        delay = max(1, int(1000 / (fps * SPEEDS[speed_i]))) if playing else 30
+        key = cv2.waitKey(delay) & 0xFF
+        if key == ord("q"):
+            break
+        elif key == ord(" "):
+            playing = not playing
+        elif key in (ord("p"), ord("k")):
+            tip = "PAS" if key == ord("p") else "TOP KAYBI"
+            etiket_ekle(labels, t, tip, ad)
+            kaydet(labels, yol)
+            ilerleme[ad] = t
+            ilerleme_yaz(yol, ilerleme)
+            flash, flash_left = f"+ {tip}  {fmt(t)}", 25
+            print(f"  {ad} {fmt(t)}  {tip}")
+        elif key == ord("z"):
+            son = geri_al(labels, ad)
+            if son:
+                kaydet(labels, yol)
+                flash, flash_left = f"geri alindi: {son[1]} {fmt(son[0])}", 25
+                print(f"  geri alindi: {ad} {fmt(son[0])} {son[1]}")
+        elif key in (ord("a"), ord("d")):
+            nf = f + (-2 if key == ord("a") else 2) * int(round(fps))
+            nf = min(max(bas, nf), bit - 2)
+            cap.set(cv2.CAP_PROP_POS_FRAMES, nf)
+            ok, fr = cap.read()
+            if ok:
+                state.update(f=nf, frame=fr)
+        elif key == ord("s"):
+            speed_i = max(0, speed_i - 1)
+        elif key == ord("f"):
+            speed_i = min(len(SPEEDS) - 1, speed_i + 1)
+        elif key in (ord("n"), ord("b")):
+            yeni = idx + (1 if key == ord("n") else -1)
+            if 0 <= yeni < len(adlar):
+                ilerleme[ad] = t
+                ilerleme_yaz(yol, ilerleme)
+                idx = yeni
+                aralik_ac(idx)
+                playing = False
+                flash, flash_left = f"aralik {adlar[idx]}", 25
+    ilerleme[state["ad"]] = state["f"] / fps
+    ilerleme_yaz(yol, ilerleme)
+    cap.release()
+    cv2.destroyAllWindows()
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(
+        description="Ingiltere-Japonya kilitli test araliklari icin INSAN olay etiketleme araci (bkz. TEST_KILIDI_ETIKET.md)")
+    ap.add_argument("--insan-etiketi", action="store_true",
+                    help="etiketlemeyi insanin yaptigini onaylar; GUI icin zorunlu")
+    ap.add_argument("--aralik", choices=["T1", "T2", "hepsi"], default="hepsi", help="varsayilan hepsi")
+    ap.add_argument("--ozet", action="store_true", help="GUI/video acmadan aralik basina sayilari yazar")
+    a = ap.parse_args(argv)
+    tablo = aralik_tablosu()
+    if a.ozet:
+        ozet_yaz(OUT, tablo)
+        return
+    if not a.insan_etiketi:
+        raise SystemExit("HATA: --insan-etiketi verilmeden calismaz. Bu arac kilitli (TEST_KILIDI.md) araliklarin "
+                         "karelerini yalniz BIR INSANIN gormesi ve etiketlemesi icindir; otomatik islem yasaktir. "
+                         "Bkz. TEST_KILIDI_ETIKET.md")
+    video_dogrula()
+    on_kayit_dogrula()
+    adlar = list(tablo) if a.aralik == "hepsi" else [a.aralik]
+    labels = yukle(OUT, tablo)
+    if labels:
+        print(f"{len(labels)} mevcut etiket yuklendi ({OUT})")
+    gui(tablo, adlar, labels, OUT)
+    kaydet(labels, OUT)
+    print(f"Kaydedildi: {OUT} ({len(labels)} etiket)")
+    ozet_yaz(OUT, tablo)
+
+
+if __name__ == "__main__":
+    main()

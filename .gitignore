@@ -32,3 +32,6 @@ kontrol_kareleri/
 
 # takim_degerlendir onbellegi (iz pencereleri, kesitler)
 takim_onbellek/
+
+# insan etiketleme araci devam dosyasi (olay_etiket_test.py)
+gercek_olaylar_engjpn_test.csv.ilerleme.json
