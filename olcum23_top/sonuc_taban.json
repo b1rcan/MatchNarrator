@@ -202,8 +202,12 @@
     "hata_medyan_tahminli_gorunur_px": 2.11009478460093
    }
   },
-  "iz_ms_kare": 0.5940119078696167,
-  "A": null
+  "iz_ms_kare": 0.4534296359080283,
+  "A": null,
+  "C": null,
+  "gt": {
+   "surum": "v10"
+  }
  },
  "eng_jpn": {
   "sistem": {
@@ -408,7 +412,11 @@
     "hata_medyan_tahminli_gorunur_px": 2.6196373794861163
    }
   },
-  "iz_ms_kare": 0.9219998887715429,
-  "A": null
+  "iz_ms_kare": 1.020010900498425,
+  "A": null,
+  "C": null,
+  "gt": {
+   "surum": "v10"
+  }
  }
 }

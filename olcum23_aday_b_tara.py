@@ -85,7 +85,7 @@ def tara(model_yolu, maclar, OUT=OUT):
 def hiz(model_yolu, n=150, ek=""):
     """Ayni karelerde (her macin ilk parcasindan n kare) dilimli top cikarimi hizi: best.pt vs yeni model."""
     sonuc = {}
-    for ad, yol, sinif in (("best.pt", T.MODEL, 3), ("aday_b", model_yolu, 0)):
+    for ad, yol, sinif in (("best.pt", T.MODEL, 3), ("aday_b" + ek, model_yolu, 0)):
         sl = slicer_kur(yol, sinif)
         for mac in ["barcelona", "eng_jpn"]:
             video = video_yolu(mac)

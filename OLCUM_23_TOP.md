@@ -1,4 +1,4 @@
-# OLCUM_23 — İng–Jap'ta yanlış topa kilitlenme: teşhis, Aday A, Aday B, A+B
+# OLCUM_23 — İng–Jap'ta yanlış topa kilitlenme: teşhis, Aday A, B, B2, C, A+C; GT gözden geçirme aracı
 
 Dal: `v3-temel`. Dondurulmuş dosyalara (`takim_gt`, `top_gt`, `kurulum_*`, `ornek_*`) ve TEST_KILIDI aralıklarına dokunulmadı. Takım yöntemi M3 kilitli kaldı. Olay testine geçilmedi.
 
@@ -11,7 +11,9 @@ Dal: `v3-temel`. Dondurulmuş dosyalara (`takim_gt`, `top_gt`, `kurulum_*`, `orn
 | `76b0a44` | **Kabul kuralı** (`TOP_KABUL_KURALI.md`), deneylerden önce |
 | `471fdd8` | **Aday A ön kaydı**: parametreler teşhisten, tek set (`olcum23_top.py: A_PARAM`); kayıtlı iz kopyası; teşhis, oyuncu ve zor negatif betikleri; görsel hata sınıfları |
 | `f9f9b81` | **Aday B ön kaydı**: eğitim ayarları (`olcum23_egit.py`), veri hazırlama (`soccernet_top_veri.py`), B taraması (`olcum23_aday_b_tara.py`) |
-| (bu commit) | Rapor ve ölçüm çıktıları. B eğitimi epoch 3/50'de bellek baskısıyla durdu (§3.2) |
+| `6e3b1a8` | Rapor ilk sürümü. B eğitimi epoch 3/50'de bellek baskısıyla durdu (§3.2) |
+| `c45d4c1` | **Aday C ve B2 ön kaydı**: C kuralları ve parametreleri (`olcum23_iz.py`, `olcum23_top.py: C_PARAM`), B2 veri süzmesi (`olcum23_b2_veri.py`, `olcum23_top/b2_sicak_sinif.csv`), GT gözden geçirme aracı (`top_gt_gozden.py`, `top_gt_v11_oku.py`), `--gt v11` ölçüm seçeneği |
+| (bu commit) | C ve A+C ölçümü; bağımsız denetimden düzeltmeler: `--gt` sıra hatası, v11 tamlık kaydı, `hiz_b2` anahtarı, montaj betiği; rapor güncellemesi |
 
 Kabul kuralı (özet): bir aday ancak şu iki koşulun ikisini de sağlarsa kabul edilir.
 
@@ -169,7 +171,7 @@ Değişen karelerin hepsi (`tahminler_taban.csv` / `tahminler_A.csv`):
 
 A oyuncu kutularına ihtiyaç duyuyor. Asıl hatta bunlar zaten üretiliyor (`extract_v2` oyuncu izi), ayrı bir maliyet yok. Bu ölçümde kutular `olcum23_oyuncu.py` ile ayrıca üretildi.
 
-## 3. Aday B — yalnız-top modeli: **TAMAMLANMADI (eğitim bellek baskısıyla durdu)**
+## 3. Aday B — yalnız-top modeli: **TAMAMLANMADI (eğitim bellek baskısıyla durdu); yerine B2 (§4)**
 
 ### 3.1 Hazırlanan veri (ön kayıt `f9f9b81`)
 
@@ -236,28 +238,170 @@ Tamamlanan epoch'lar (SoccerNet doğrulama, `runs/top_b/egitim/results.csv`):
 
 Bellek baskısı sürerse bu adımlar ön planda bir terminalde çalıştırılmalı. Claude Code'un arka plan işlerini bellek baskısında durdurması, oturum `CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP=1` ortam değişkeniyle başlatılarak kapatılabilir.
 
-## 4. Özet
+## 4. Aday B2 — temiz başlangıç (veri süzüldü; eğitim kullanıcıda, ön planda)
+
+B'nin 3 epoch'luk yarım eğitimi kullanılmıyor. B2 aynı ön kayıtlı ayarlarla sıfırdan eğitilecek: yolov8s.pt, imgsz 640, 50 epoch (7 sa sınırı), batch 16, patience 10, seed 0, **workers 2, cache False**. Yalnız zor negatif kümesi değişti. SoccerNet parçaları aynı (eğitim 10 485, doğrulama 5644).
+
+**Süzme** (`olcum23_b2_veri.py`):
+
+- Sıcak nokta (1 m saha hücresi) başına sınıflandırma yapıldı: her hücreden 3 işaretsiz yakın plan kırpmaya bakıldı (`olcum23_top/b2_kontrol/sicak_*.jpg`). Sınıflar ve gerekçe `olcum23_top/b2_sicak_sinif.csv` dosyasında.
+- **yedek_top** (çıkarıldı): taç ya da kale çizgisi yakınında, durağan, top görünüşlü küçük yuvarlak beyaz nesne. Homografi sapmasıyla çizgiden birkaç metre içeri düşenler de bu sınıfta (ör. 3 m ve 6 m'deki hücreler; görüntüde nesne çizginin hemen yanında).
+- **Kalanlar**: Barcelona'da çim üstü boya işaretleri; İng–Jap'ta kenar mikrofonları, kale dibindeki şişe ve havlular, direk dibi, köşeli düz beyaz nesne (kâğıt ya da bardak benzeri).
+- Ayrıca **kilitli aralıklara 30 sn'den yakın** parçalar çıkarıldı.
+- Montajlar `olcum23_b2_montaj.py` ile yeniden üretilebilir. İlk kez scratchpad'de aynı kodla üretilip sınıflandırma ona bakılarak yapıldı, sonra kopyalandı; yeniden üretim birebir aynı. Bir hücrede (93,3) 2 parça var.
+
+| Maç | Önceki | Çıkan: yedek top | Çıkan: kilide < 30 sn | (ikisi birden) | **Kalan** | Kalan sınıflar |
+|---|---|---|---|---|---|---|
+| Barcelona | 46 | 0 | 0 | 0 | **46** | boya işareti 46 |
+| İng–Jap | 579 | 467 | 22 | 21 | **111** | ekipman 90, diğer 21 |
+| Toplam | 625 | 467 | 22 | 21 | **157** | |
+
+- Kalan parçalarda kilitli aralığa en kısa uzaklık 70 sn, GT karelerine 5,56 sn.
+- **Not:** Zor negatiflerin %75'i yedek top sınıfındaydı. B2'nin zor negatif etkisi B'ye göre çok daha zayıf; SoccerNet'in top içermeyen parçaları (5242) aynı kalıyor.
+- Belirsiz iki hücre (İng–Jap 55,68 ve 56,68; taç dışında kesikli işaretlerin arasında kompakt beyaz nesne) çekingen davranılarak yedek top sayıldı.
+- Bırakılanlar arasında en belirsizleri 6,40 (siyah direk dibinde beyaz nesne, 24 parça) ve 79,68 (mikrofon dibindeki beyaz parça). Bu çözünürlükte top olmadıkları kesinleştirilemiyor.
+- **Sızıntı riski sürüyor:** kalan 111 İng–Jap negatifi aynı maçın sabit nesneleri (mikrofon, şişe, havlu). Bu nesneler kilitli aralıkta da görünecek; 30 sn kuralı yalnız zamansal yakınlığı kaldırıyor. B2'nin olay testindeki sonucu bu yüzden iyimser olabilir.
+
+Eğitim ve ölçüm komutları §8'de. **B2 ve A+B2 henüz ölçülmedi.**
+
+## 5. Aday C — yedek top yasağı ve hareketsiz izde pencere dışı geçiş (eğitimsiz, CPU)
+
+Kod: `olcum23_iz.py` (`C` sözlüğü). Parametreler `olcum23_top.py: C_PARAM` içinde, gerekçeleriyle, ölçümden önce `c45d4c1` ile commit'lendi. `top_gt`'de tarama yapılmadı, tek set ölçüldü. C kapalıyken iz tabanla aynı (`--esdeger`: 173 parça, 36 903 kare, 0 fark).
+
+| Kural | Parametre | Gerekçe |
+|---|---|---|
+| **Yedek top:** aday taça 3,5 m'den yakın (saha dışı +1 m pay dahil; daha dışarısını mevcut iz zaten eliyor) ve aynı noktada (≤ 1,5 m) ≥ 2 sn boyunca aday veriyorsa, aralar ≤ 0,5 sn olmak üzere, yedek top sayılır. İz bu adayı ne bilinen durumda seçer ne yeniden yakalamada kullanır. | 3,5 m; 2,0 sn; 1,5 m; 0,5 sn | Taç yakını sahte nesnelerin homografiye göre taça uzaklığı ~3,0 m'de toplanıyor; 35 hatanın 31'i < 3,5 m, 2 m ile yalnız 11'i. Tanımdaki 2 m ile çelişki kullanıcıya soruldu ve 3,5 m seçildi. **Uyarı:** teşhis CSV'si (`hatalar.csv`) `top_gt` hatalarından üretildi; bu yüzden eşik, A'daki gibi örneklem içi (§2.2). Tarama yapılmadı, ama `top_gt` sonucu bağımsız bir kestirim değil. 2 sn kullanıcı tanımı. 1,5 m = kilit yayılımının %75'i. 0,5 sn = `TOP_KAYIP_SN`. |
+| **Koruyucu koşul** (kullanıcı tanımında yoktu): zincirin herhangi bir karesinde bir oyuncu kutusu 100 px @1080p (Barcelona 66,7 px) içindeyse yedek sayılmaz. | 100 px | Taça yakın duran gerçek topun (korner, taç atışı) yanında oyuncu var (0–58 px). Sahte nesnelerde en yakın oyuncu medyan 250 px. |
+| **Geçiş:** iz bu segmentte ≥ 2 sn'dir varsa ve son 2 sn'deki seçimleri 1,5 m içindeyse (hareketsiz) ve pencere dışında ≥ 3 isabetli, aralar ≤ 0,4 sn, fiziksel hızla tutarlı (2 m + 35 m/s·dt) bir aday zinciri varsa ize geçilir. Zincirin kareleri geri doldurulur. | 2,0 sn; 1,5 m; 3 kare; 0,4 sn | "Hareketsiz" tanımı A ile aynı. 3 kare ve 0,4 sn, yeniden yakalama doğrulamasıyla aynı. Teşhis: gerçek top 31/56 karede pencere dışı diye reddedilmişti. |
+
+### 5.1 Sonuç (dondurulmuş `top_gt` = v10, sistem seviyesi, 10 px)
+
+| Maç | Aday | İsabet | Yanlış yer | Kaçırma | Görünmeyende yanlış top | Duran top isabet | Duran top hariç isabet | İz ms/kare |
+|---|---|---|---|---|---|---|---|---|
+| Barcelona | taban | 64/96 [57–75] | 14 | 18 | 33/53 [49–74] | 4/7 | 60/89 | 0,30 |
+| Barcelona | A | 64/96 [57–75] | 14 | 18 | 29/53 [41–67] | 4/7 | 60/89 | 0,33 |
+| Barcelona | **C** | 65/96 [58–76] | 14 | 17 | 29/53 [41–67] | 4/7 | 61/89 | 1,00 |
+| Barcelona | **A+C** | 65/96 [58–76] | 14 | 17 | 29/53 [41–67] | 4/7 | 61/89 | 0,41 |
+| İng–Jap | taban | 71/128 [47–64] | 56 | 1 | 22/22 [85–100] | 7/15 | 64/113 | 0,39 |
+| İng–Jap | A | 77/128 [51–68] | 50 | 1 | 21/22 [78–99] | 6/15 | 71/113 | 0,48 |
+| İng–Jap | **C** | **70/128** [46–63] | 57 | 1 | **16/22** [52–87] | 5/15 | 65/113 | 0,95 |
+| İng–Jap | **A+C** | 71/128 [47–64] | 56 | 1 | **16/22** [52–87] | 5/15 | 66/113 | 0,75 |
+
+Ham dedektör seviyesi hepsinde aynı: Barcelona 45/96, İng–Jap 77/128. C dedektörü değiştirmiyor.
+
+İz süreleri makine yüküne çok bağlı. Kod düzeltmesinden sonraki ikinci çalıştırmada (tahminler birebir aynı) süreler:
+
+| Aday | Barcelona (ms/kare) | İng–Jap (ms/kare) |
+|---|---|---|
+| taban | 0,45 | 1,02 |
+| A | 0,72 | 1,07 |
+| C | 0,99 | 2,20 |
+| A+C | 1,12 | 2,37 |
+
+C'nin ek maliyeti çoğunlukla yedek top bayraklarının ön hesabından geliyor; kare başına 1–2 ms'nin altında, dilimli dedektörün yanında küçük. Kesin bir ek süre vermiyorum. §2.1'deki A süreleri ilk çalıştırmadandır.
+
+**Kabul kuralına göre:**
+
+- **C: RET.** (a) İng–Jap isabeti 71'den 70'e düştü. (b) sağlandı (29 ≤ 33, 16 ≤ 22).
+- **A+C: RET.** (a) İng–Jap 71 ≥ 71 ve Barcelona 65 ≥ 64, ama hiçbir maçta ≥ +5 yok. (b) sağlandı.
+- Varsayılan yapılmadı. A, bu ölçümde de tek kabul edilen aday.
+
+### 5.2 Neden geçmedi (değişen kareler; teşhis amaçlı, aday değil)
+
+Taban → C arasında İng–Jap'ta 10 kare düzeldi, 11 kare bozuldu.
+
+- **Düzelenler:**
+  - İng–Jap'ta 9 yanlış yer → isabet (8 taç yakını, 1 saha çizgisi: 44576) ve 1 yanlış yer → kaçırma (37506, boş çim).
+  - Görünmeyende yanlış top → boş: 5 taç yakını, 1 top benzeri (69321; §1.2'deki GT şüphesi listesinde, köşe bayrağı yanında top).
+  - Barcelona'da 4 logo karesi düzeldi, 1 kaçırma isabet oldu.
+- **Bozulanlar (11 kare, hepsi isabet ya da kaçırma → yanlış yer):** 20295, 22833, 29064, 38898, 50529, 61107, 62614, 65710, 65761, 65856, 66020.
+- **Kuralları tek tek kapatarak** tam ölçüm yaptım. Bu yalnız teşhis; `top_gt`'ye göre yeni bir aday seçmek için kullanılmadı ve kullanılamaz. Bağımsız denetçi aynı sayıları buldu.
+  - **Yalnız geçiş kuralı** (yedek top kapalı): 11 bozulanın 10'u bu kuraldan. Gerçek top kısa süre durağan kalınca, örneğin duran top anında (65710, 65856, 66020: `duran_top_2620_2650`) ya da oyunda top ayakta beklerken, pencere dışındaki tutarlı bir zincire geçiliyor. Bu zincir başka bir nesne; hata 300–1200 px. Bu kural yalnız açıkken 19440 da bozuluyor.
+  - **Yalnız yedek top kuralı** (geçiş kapalı):
+    - İng–Jap 75/128 (+4), yanlış yer 49, kaçırma 4, görünmeyende 17/22. Barcelona 64/96, görünmeyende 29/53.
+    - Düzelen 6 kare: 11021, 12214, 20717, 32561, 34070, 40701.
+    - Bozulan 2 kare: 62614 ve 62644. Bunlar A'nın da bozduğu, gerçek topun uzun süre oyuncusuz durduğu duran top anı.
+    - Yanlış yer → kaçırma olan 3 kare: 23802, 24458, 37506.
+- **Sonuç:**
+  - "Hareketsiz iz + pencere dışı ≥ 3 kare tutarlı aday" koşulu, sahte kilidi gerçek top beklemesinden ayırmaya yetmiyor. Oyuncu parçaları ve ikinci top da 0,4 sn içinde 3 tutarlı aday verebiliyor.
+  - Yalnız yedek top kuralı bu veride kuralı geçemezdi (+4 < +5), ama net etkisi olumlu. Bu bilgi `top_gt` sonucuna bakılarak elde edildi; bu yüzden aday yapılamaz. Ancak yeni bir ön kayıtla ve bağımsız veride sınanabilir.
+- **Kod notları (denetimden; etkileri ölçülmedi):**
+  - Geçişte yalnız zincirin isabet kareleri geri dolduruluyor; aradaki kareler sahte izin konumunu koruyor.
+  - A+C'de C'nin geçişi A'nın bırakmasından önce çalışıyor, bu yüzden terk edilen sahte nokta A'nın yasak bölgesine girmiyor.
+  - Yedek top bayrağı 2 sn'lik geçmiş gerektirdiği için her ±3 sn parçasının ilk 2 sn'sinde çalışamıyor.
+
+## 6. GT gözden geçirme aracı (v11)
+
+Araç: `top_gt_gozden.py`. Ayrı bir Sonnet ajanı yazdı; kodu ben okudum, bağımsız denetçi de inceledi (`--kontrol` çalıştırıldı; GUI açılmadı). Dondurulmuş `top_gt.csv`'ye dokunmuyor; açılışta SHA-256'sı doğrulanıyor.
+
+- **Gözden geçirilecek kareler:** `gorunmuyor` ya da `emin_degil` olan **76 kare**:
+
+  | Maç | gorunmuyor | emin_degil |
+  |---|---|---|
+  | Barcelona | 53 | 1 |
+  | İng–Jap | 22 | 0 |
+
+- **Sıra:** karışık, sabit tohum 23. Sıra `olcum_setleri/top_gt_v11_ilerleme.json` dosyasına yazılır; araç kaldığı yerden devam eder.
+- **Körlük:** ekranda yalnız `i/N | maç` ve tuş ipucu var. Eski etiket, kare numarası, katman (duran top) ve sistem çıktısı gösterilmez; araç `olcum22_top` ve `olcum23_top` dosyalarını okumaz. **Sınır:** kümede yalnız görünmeyen ya da emin olunmayan kareler var, araya görünür kare karıştırılmıyor. Yani etiketleyen kişi eski etiketin "görünmüyor" olduğunu örtük olarak biliyor. İstenirse kümeye görünür karelerden rastgele bir kontrol örneği eklenebilir.
+- **Tuşlar `top_etiket.py` ile aynı:** sol tık = top merkezi, N = görünmüyor, U = emin değilim, Z = geri al, +/− = büyüteç, S/Esc = kaydet ve çık. Kilitli kare kontrolü `KareOkuyucu` içinde.
+- **Çıktı:** `olcum_setleri/top_gt_v11.csv`. 300 satırın tamamını içerir: 224 görünür satır aynen kopyalanır; yeniden etiketlenen satırlarda `gozden=1`. Dosya her işlemden sonra tam olarak yeniden yazılır.
+- `--ozet`: eski → yeni durum matrisini verir. `--kontrol`: GUI açmadan sayıları gösterir.
+- **Bundan sonraki ölçümler iki GT ile ayrı ayrı raporlanacak:** `olcum23_top.py --gt v10 v11`. Sonuç JSON'una v11'in SHA-256'sı ve gözden geçirilen kare sayısı yazılır; v11 yarımsa uyarı basılır. Denetimin bulduğu sıra hatası düzeltildi (v11'den sonra v10 ölçülünce v11 GT'si kullanılıyordu); GT okuyucusu her çağrıda açıkça ayarlanıyor. v11 çıktıları `sonuc_<aday>_v11.json` ve `tahminler_<aday>_v11.csv`. Kabul kararı ön kayıtlı biçimde **v10 (dondurulmuş GT)** ile verilir; v11 ek bilgidir.
+- Sınır: v11 yalnız görünmeyen ve emin olunmayan kareleri düzeltir. Görünür etiketli karelerdeki olası konum hataları gözden geçirilmiyor.
+
+## 7. Özet
 
 | Aday | Barcelona sistem isabet | İng–Jap sistem isabet | Görünmeyende yanlış top (B / İJ) | Kabul |
 |---|---|---|---|---|
 | taban | 64/96 | 71/128 | 33/53 / 22/22 | – |
 | **A** | 64/96 | **77/128** (+6) | **29/53 / 21/22** | **KABUL** (fark istatistiksel olarak anlamlı değil, p = 0,109) |
-| B | – | – | – | **ölçülmedi** (eğitim epoch 3/50'de bellek baskısıyla durdu) |
-| A+B | – | – | – | **ölçülmedi** |
+| B | – | – | – | **bırakıldı** (eğitim epoch 3/50'de bellek baskısıyla durdu; yerine B2) |
+| A+B | – | – | – | **bırakıldı** |
+| C | 65/96 | 70/128 (−1) | 29/53 / 16/22 | **RET** ((a) İng–Jap düştü) |
+| A+C | 65/96 | 71/128 (0) | 29/53 / 16/22 | **RET** ((a) ≥ +5 yok) |
+| B2, A+B2 | – | – | – | **ölçülmedi** (eğitim kullanıcıda, §8) |
 
-Ham dedektör seviyesi: taban ve A'da aynı (Barcelona 45/96, İng–Jap 77/128); A dedektörü değiştirmiyor.
+Ham dedektör seviyesi taban, A, C ve A+C'de aynı (Barcelona 45/96, İng–Jap 77/128): bu adaylar dedektörü değiştirmiyor. Tablodaki bütün sayılar dondurulmuş GT (v10) ile; v11 henüz yok.
 
 **Yapılmayanlar ve karar bekleyenler:**
 
 - A varsayılan hatta (`events_v2.py`) **alınmadı**. Kabul edildi, ama varsayılan yapılması ayrı karar (`TOP_KABUL_KURALI.md`). Ayrıca A'nın 60 sn yasak bölgesi ve "oyuncusuz" kuralı bu ölçümde denenmiş olmadı (§2.2).
-- B / A+B: eğitimin devam ettirilmesi gerekiyor (§3.2).
-- GT şüphesi listesi (§1.2): dondurulmuş GT değiştirilmedi. Gözden geçirilip geçirilmeyeceği kullanıcının kararı.
+- B2 / A+B2: eğitim ve tarama kullanıcıda, ön planda (§8).
+- GT gözden geçirmesi (v11): araç hazır, etiketleme kullanıcıda (§6). Dondurulmuş GT değiştirilmedi.
 - Olay testine geçilmedi.
 
 **Çıktılar:**
 
 - `olcum23_top/teshis/`: hatalar.csv, hata_sinif.csv, iz_sabitlik.csv, montajlar.
-- `olcum23_top/sonuc_{taban,A}.json`, `olcum23_top/tahminler_{taban,A}.csv`.
+- `olcum23_top/sonuc_{taban,A,C,AC}.json`, `olcum23_top/tahminler_{taban,A,C,AC}.csv`.
+- `olcum23_top/b2_sicak_sinif.csv`, `olcum23_top/b2_veri_ozet.json`, `olcum23_top/b2_kontrol/`.
 - `olcum23_top/egitim_bilgi.json`, `olcum23_top/egitim_log.txt`.
 - `olcum23_top/zor_negatif/ozet.json`.
 - Commit dışı (büyük ya da yeniden üretilebilir): oyuncu kutuları (`olcum23_top/oyuncu/`, 23 MB), zor negatif tarama önbelleği, `runs/top_b/`, `C:/Users/gorur/veri/`.
+
+## 8. Kullanıcının sırayla çalıştıracağı komutlar (ön planda, proje kökünden, PowerShell)
+
+Arka planda iş başlatılmadı. GPU adımlarını (2–4) ön planda bir terminalde çalıştır. Bellek için başka ağır uygulamaları kapatman iyi olur.
+
+```
+# 1) GT gözden geçirme (GPU yok; 76 kare, istediğin zaman bölerek)
+.venv\Scripts\python.exe top_gt_gozden.py --kontrol
+.venv\Scripts\python.exe top_gt_gozden.py
+.venv\Scripts\python.exe top_gt_gozden.py --ozet
+
+# 2) B2 eğitimi (önce ~3 dk süre ölçümü, sonra 50 epoch; önceki hızla ~3 sa)
+.venv\Scripts\python.exe olcum23_egit.py --data C:/Users/gorur/veri/top_parca_v1/data_b2.yaml --ad b2
+
+# 3) B2 hız ölçümü ve iki maçın taranması (~2-3 sa)
+.venv\Scripts\python.exe olcum23_aday_b_tara.py --model runs/top_b/egitim_b2/weights/best.pt --ad b2 --hiz
+.venv\Scripts\python.exe olcum23_aday_b_tara.py --model runs/top_b/egitim_b2/weights/best.pt --ad b2
+
+# 4) Ölçüm: iki GT ile ayrı ayrı (v11 yoksa yalnız --gt v10)
+.venv\Scripts\python.exe olcum23_top.py --aday taban A C AC B2 AB2 --gt v10 v11
+```
+
+Eğitim yarıda kesilirse kaldığı yerden sürdürmek için:
+
+```
+.venv\Scripts\python.exe -c "from ultralytics import YOLO; YOLO('runs/top_b/egitim_b2/weights/last.pt').train(resume=True)"
+```

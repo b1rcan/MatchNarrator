@@ -28,6 +28,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 os.chdir(HERE)
 sys.path.insert(0, HERE)
 import olcum22_top as T                                    # noqa: E402
+_GT_OKU_V10 = T.gt_oku                                     # dondurulmus GT okuyucusu (v11 sonrasi geri konur)
 from olcum23_iz import top_izi_k                           # noqa: E402
 
 OUT = os.path.join(HERE, "olcum23_top")
@@ -84,9 +85,20 @@ def c_param(yukseklik):
 
 
 def calistir(aday, gt_surum="v10"):
-    if gt_surum == "v11":
+    gt_bilgi = {"surum": gt_surum}
+    if gt_surum == "v11":                                  # tahmin_df de T.gt_oku kullanir; her cagrida acikca ayarlanir
+        from etiket_ortak import sha256
         from top_gt_v11_oku import gt_oku_v11
-        T.gt_oku = gt_oku_v11                              # tahmin_df de bunu kullanir
+        T.gt_oku = gt_oku_v11
+        v11 = os.path.join(T.SET_DIR, "top_gt_v11.csv")
+        gv = pd.read_csv(v11)
+        gt_bilgi.update(sha256=sha256(v11), gozden=int(gv["gozden"].sum()),
+                        hedef=int((_GT_OKU_V10()["durum"] != "gorunur").sum()))
+        gt_bilgi["tam"] = gt_bilgi["gozden"] == gt_bilgi["hedef"]
+        if not gt_bilgi["tam"]:
+            print(f"UYARI: top_gt_v11.csv yarim: {gt_bilgi['gozden']}/{gt_bilgi['hedef']} kare gozden gecirildi", flush=True)
+    else:
+        T.gt_oku = _GT_OKU_V10
     gt = T.gt_oku()
     sonuc, tahmin_tum = {}, []
     for mac in ["barcelona", "eng_jpn"]:
@@ -138,10 +150,11 @@ def calistir(aday, gt_surum="v10"):
         sonuc[mac]["iz_ms_kare"] = 1000 * iz_sure / max(iz_kare, 1)
         sonuc[mac]["A"] = A
         sonuc[mac]["C"] = C
-        sonuc[mac]["gt"] = gt_surum
+        sonuc[mac]["gt"] = gt_bilgi
     ek = "" if gt_surum == "v10" else "_" + gt_surum
     pd.concat(tahmin_tum).to_csv(os.path.join(OUT, f"tahminler_{aday}{ek}.csv"), index=False)
     json.dump(sonuc, open(os.path.join(OUT, f"sonuc_{aday}{ek}.json"), "w"), indent=1, default=float)
+    T.gt_oku = _GT_OKU_V10
     return sonuc
 
 

@@ -202,7 +202,7 @@
     "hata_medyan_tahminli_gorunur_px": 2.11009478460093
    }
   },
-  "iz_ms_kare": 0.9052076471380679,
+  "iz_ms_kare": 0.7192869959600549,
   "A": {
    "sabit_sn": 2.0,
    "sabit_m": 1.5,
@@ -212,6 +212,10 @@
    "yasak_m": 2.0,
    "yakalama_oyuncu": true,
    "oyuncu_px": 66.66666666666667
+  },
+  "C": null,
+  "gt": {
+   "surum": "v10"
   }
  },
  "eng_jpn": {
@@ -417,7 +421,7 @@
     "hata_medyan_tahminli_gorunur_px": 2.6196373794861163
    }
   },
-  "iz_ms_kare": 1.2442294990066083,
+  "iz_ms_kare": 1.0672743940351832,
   "A": {
    "sabit_sn": 2.0,
    "sabit_m": 1.5,
@@ -427,6 +431,10 @@
    "yasak_m": 2.0,
    "yakalama_oyuncu": true,
    "oyuncu_px": 100.0
+  },
+  "C": null,
+  "gt": {
+   "surum": "v10"
   }
  }
 }
