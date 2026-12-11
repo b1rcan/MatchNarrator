@@ -6,8 +6,13 @@ Olcum OLCUM_22 ile ayni: ayni +-3 sn parcalari (olcum22_top/onbellek), ayni GT v
   A     : best.pt adaylari + iz + Aday A kurallari (A_PARAM, asagida; teshisten, top_gt'de taranmadi)
   B     : yalniz-top modeli adaylari (olcum23_top/aday_b/<mac>_<f0>_<f1>.pkl; ayni dilimleme) + iz (A=None)
   A+B   : B adaylari + Aday A
+  C     : best.pt adaylari + iz + Aday C kurallari (C_PARAM, asagida; teshisten, top_gt'de taranmadi)
+  AC    : best.pt adaylari + iz + Aday A + Aday C
+  B2/AB2: Aday B2 modeli adaylari (olcum23_top/aday_b2/...) + iz (A=None) / + Aday A
+GT: --gt v10 (dondurulmus top_gt.csv, varsayilan) | v11 (top_gt_v11.csv, kullanici gozden gecirmesi); v11 ciktilari
+    sonuc_<aday>_v11.json / tahminler_<aday>_v11.csv.
 Homografi her durumda onbellekteki (best.pt taramasindaki saha modeli) - B yalniz top dedektorunu degistirir.
-Kullanim: python olcum23_top.py [--aday taban A B AB] ; cikti olcum23_top/sonuc_<aday>.json, tahminler_<aday>_<mac>.csv
+Kullanim: python olcum23_top.py [--aday taban A B AB C AC B2 AB2] [--gt v10 v11] ; cikti olcum23_top/sonuc_<aday>.json, tahminler_<aday>_<mac>.csv
 """
 import argparse
 import json
@@ -27,7 +32,8 @@ from olcum23_iz import top_izi_k                           # noqa: E402
 
 OUT = os.path.join(HERE, "olcum23_top")
 OYUNCU = os.path.join(OUT, "oyuncu")
-ADAY_B_DIR = os.path.join(OUT, "aday_b")
+ADAY_B_DIR = {"B": os.path.join(OUT, "aday_b"), "AB": os.path.join(OUT, "aday_b"),
+              "B2": os.path.join(OUT, "aday_b2"), "AB2": os.path.join(OUT, "aday_b2")}
 
 # ---- Aday A parametreleri (OLCUM_23 teshisi, olcum23_top/teshis; top_gt'de TARAMA YOK, tek set) ----
 # sabit_sn=2.0, sabit_m=1.5 : sahte kilitler (taca yakin duragan nesne, cim logosu) medyan 3.7 / 5.6 sn surer,
@@ -53,14 +59,41 @@ def a_param(yukseklik):
 
 YUKSEKLIK = {"barcelona": 720, "eng_jpn": 1080}
 
+# ---- Aday C parametreleri (OLCUM_23 teshisi; top_gt'de TARAMA YOK, tek set; kullanici tanimi + teshis) ----
+# yedek_tac_m=3.5 : teshiste taca yakin duragan sahte nesnelerin homografiye gore taca uzakligi kumesi ~3.0 m
+#     (97-99 m, 3.0 m); 35 hatanin 31'i < 3.5 m (2 m ile yalniz 11). Esik kullaniciyla birlikte teshis CSV'sinden
+#     secildi (hatalar.csv + hata_sinif.csv), top_gt olcumunden degil. 1 m'den disaridaki adaylar zaten elenir.
+# yedek_sabit_sn=2.0 : kullanici tanimi (>= 2 sn hareketsiz); sahte kilitler medyan 3.7 sn.
+# yedek_sabit_m=1.5 : sahte konumun kilit boyunca yayilimi %75'i 1.6 m (A ile ayni).
+# yedek_bosluk_sn=0.5 : dedektor sahte nesneyi her karede vermez; iz kaybi esigi TOP_KAYIP_SN = 0.5 sn.
+# oyuncu_px_1080=100 : koruyucu kosul (kullanici taniminda yok): taca yakin duran GERCEK top (korner, tac atisi,
+#     serbest vurus) duragan kaldiginda oyuncu 0-58 px yaninda; sahte taca yakin kilitlerde en yakin oyuncu medyan
+#     250 px (%25'i 91 px). Zincirin herhangi bir karesinde oyuncu 100 px @1080p icindeyse aday yedek sayilmaz.
+# gecis_sabit_sn=2.0, gecis_sabit_m=1.5 : "iz hareketsiz" tanimi A'nin duraganlik kuraliyla ayni gerekce.
+# gecis_kare=3, gecis_sure_sn=0.4 : kullanici tanimi (>= 3 kare); yeniden yakalama dogrulamasiyla ayni
+#     (DOGRULAMA_KARE=3, 0.4 sn, hiz tutarliligi PENCERE_TABAN_M + MAX_BALL_SPEED_MS*dt). Teshis: Ing-Jap yanlis yer
+#     karelerinin 31/56'sinda gercek top dedektorde var ama izden medyan 37 m uzakta (pencere 3.4 m) reddedilmis.
+C_PARAM = dict(yedek_tac_m=3.5, yedek_sabit_sn=2.0, yedek_sabit_m=1.5, yedek_bosluk_sn=0.5, oyuncu_px_1080=100.0,
+               gecis_sabit_sn=2.0, gecis_sabit_m=1.5, gecis_kare=3, gecis_sure_sn=0.4)
 
-def calistir(aday):
+
+def c_param(yukseklik):
+    C = dict(C_PARAM)
+    C["oyuncu_px"] = C.pop("oyuncu_px_1080") * yukseklik / 1080.0
+    return C
+
+
+def calistir(aday, gt_surum="v10"):
+    if gt_surum == "v11":
+        from top_gt_v11_oku import gt_oku_v11
+        T.gt_oku = gt_oku_v11                              # tahmin_df de bunu kullanir
     gt = T.gt_oku()
     sonuc, tahmin_tum = {}, []
     for mac in ["barcelona", "eng_jpn"]:
         g = gt[gt.mac == mac]
         gtk = set(g.kare)
-        A = a_param(YUKSEKLIK[mac]) if aday in ("A", "AB") else None
+        A = a_param(YUKSEKLIK[mac]) if aday in ("A", "AB", "AC", "AB2") else None
+        C = c_param(YUKSEKLIK[mac]) if aday in ("C", "AC") else None
         tahmin = {}
         iz_sure, iz_kare = 0.0, 0
         for fn in sorted(os.listdir(T.CACHE_DIR)):
@@ -68,17 +101,17 @@ def calistir(aday):
                 continue
             v = pickle.load(open(os.path.join(T.CACHE_DIR, fn), "rb"))
             cands = v["cands"]
-            if aday in ("B", "AB"):
-                b = pickle.load(open(os.path.join(ADAY_B_DIR, fn), "rb"))
+            if aday in ADAY_B_DIR:
+                b = pickle.load(open(os.path.join(ADAY_B_DIR[aday], fn), "rb"))
                 assert (b["f0"], b["f1"]) == (v["f0"], v["f1"])
                 cands = b["cands"]
             cdf = pd.DataFrame(cands, columns=["frame", "x1", "y1", "x2", "y2", "conf", "ic"])
             sc = cdf[cdf["ic"]][["frame", "x1", "y1", "x2", "y2", "conf"]].reset_index(drop=True)
             HOMO = T.homo_dict(v["hrows"])
             frames = np.arange(v["f0"], v["f1"] + 1)
-            oy = pickle.load(open(os.path.join(OYUNCU, fn), "rb")) if A is not None else None
+            oy = pickle.load(open(os.path.join(OYUNCU, fn), "rb")) if (A is not None or C is not None) else None
             t0 = time.perf_counter()
-            ball, _, log = top_izi_k(sc, HOMO, frames, v["fps"], A=A, oyuncu=oy)
+            ball, _, log = top_izi_k(sc, HOMO, frames, v["fps"], A=A, oyuncu=oy, C=C)
             iz_sure += time.perf_counter() - t0
             iz_kare += len(frames)
             for k in [k for k in gtk if v["f0"] <= k <= v["f1"]]:
@@ -98,13 +131,17 @@ def calistir(aday):
         for sev, tah in (("sistem", sis), ("ham", ham)):
             df = T.tahmin_df(mac, sev, tah)
             df["aday"] = aday
+            df["gt"] = gt_surum
             df["seviye"] = sev
             tahmin_tum.append(df)
             sonuc[mac][sev] = {k: T.olc(dd, 10.0) for k, dd in T.kirilimlar(df).items()}
         sonuc[mac]["iz_ms_kare"] = 1000 * iz_sure / max(iz_kare, 1)
         sonuc[mac]["A"] = A
-    pd.concat(tahmin_tum).to_csv(os.path.join(OUT, f"tahminler_{aday}.csv"), index=False)
-    json.dump(sonuc, open(os.path.join(OUT, f"sonuc_{aday}.json"), "w"), indent=1, default=float)
+        sonuc[mac]["C"] = C
+        sonuc[mac]["gt"] = gt_surum
+    ek = "" if gt_surum == "v10" else "_" + gt_surum
+    pd.concat(tahmin_tum).to_csv(os.path.join(OUT, f"tahminler_{aday}{ek}.csv"), index=False)
+    json.dump(sonuc, open(os.path.join(OUT, f"sonuc_{aday}{ek}.json"), "w"), indent=1, default=float)
     return sonuc
 
 
@@ -119,7 +156,10 @@ def ozet(sonuc, aday):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--aday", nargs="+", default=["taban", "A"], choices=["taban", "A", "B", "AB"])
+    ap.add_argument("--aday", nargs="+", default=["taban", "A"], choices=["taban", "A", "B", "AB", "C", "AC", "B2", "AB2"])
+    ap.add_argument("--gt", nargs="+", default=["v10"], choices=["v10", "v11"])
     a = ap.parse_args()
-    for ad in a.aday:
-        ozet(calistir(ad), ad)
+    for g in a.gt:
+        for ad in a.aday:
+            print(f"[GT {g}]", end=" ")
+            ozet(calistir(ad, g), ad)

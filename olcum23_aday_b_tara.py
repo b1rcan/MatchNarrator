@@ -5,7 +5,8 @@ saha ici bayragi extract_v2 field_mask/inside_field ile. Homografi taranmaz (olc
 Tek sinifli model: sinif 0 = top.
 Cikti: olcum23_top/aday_b/<mac>_<f0>_<f1>.pkl = {f0, f1, fps, cands:[(f,x1,y1,x2,y2,conf,ic)], sure}
        --hiz: iki dedektorun (best.pt sinif 3 ve yeni model) ayni karelerde dilimli cikarim hizi (kare/sn)
-Kullanim: python olcum23_aday_b_tara.py --model runs/top_b/weights/best.pt [--mac eng_jpn] [--hiz]
+Kullanim: python olcum23_aday_b_tara.py --model runs/top_b/egitim/weights/best.pt [--mac eng_jpn] [--hiz]
+          python olcum23_aday_b_tara.py --model runs/top_b/egitim_b2/weights/best.pt --ad b2 [--hiz]   (aday_b2/, hiz_b2.json)
 """
 import argparse
 import json
@@ -52,7 +53,7 @@ def parca_listesi(mac):
                   if fn.startswith(mac + "_") and fn.endswith(".pkl"))
 
 
-def tara(model_yolu, maclar):
+def tara(model_yolu, maclar, OUT=OUT):
     os.makedirs(OUT, exist_ok=True)
     slicer = slicer_kur(model_yolu, 0)
     for mac in maclar:
@@ -81,7 +82,7 @@ def tara(model_yolu, maclar):
         cap.release()
 
 
-def hiz(model_yolu, n=150):
+def hiz(model_yolu, n=150, ek=""):
     """Ayni karelerde (her macin ilk parcasindan n kare) dilimli top cikarimi hizi: best.pt vs yeni model."""
     sonuc = {}
     for ad, yol, sinif in (("best.pt", T.MODEL, 3), ("aday_b", model_yolu, 0)):
@@ -103,7 +104,7 @@ def hiz(model_yolu, n=150):
                 sl(fr)
             sonuc[f"{ad}_{mac}"] = len(kareler) / (time.perf_counter() - t0)
     print(sonuc)
-    json.dump(sonuc, open(os.path.join(HERE, "olcum23_top", "hiz_b.json"), "w"), indent=1)
+    json.dump(sonuc, open(os.path.join(HERE, "olcum23_top", f"hiz_b{ek}.json"), "w"), indent=1)
 
 
 if __name__ == "__main__":
@@ -111,8 +112,10 @@ if __name__ == "__main__":
     ap.add_argument("--model", required=True)
     ap.add_argument("--mac", nargs="*", default=["eng_jpn", "barcelona"])
     ap.add_argument("--hiz", action="store_true")
+    ap.add_argument("--ad", default="", help="cikti adi eki: b2 -> olcum23_top/aday_b2, hiz_b2.json")
     a = ap.parse_args()
+    ek = a.ad if a.ad else ""
     if a.hiz:
-        hiz(a.model)
+        hiz(a.model, ek=ek.replace("b", "", 1) if ek else "")
     else:
-        tara(a.model, a.mac)
+        tara(a.model, a.mac, OUT=os.path.join(HERE, "olcum23_top", "aday_" + ek) if ek else OUT)

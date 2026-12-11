@@ -1,0 +1,26 @@
+{
+ "barcelona": {
+  "toplam": 46,
+  "yedek_top": 0,
+  "kilit_30sn": 0,
+  "ikisi": 0,
+  "kalan": 46,
+  "kalan_sinif": {
+   "boya_isareti": 46
+  }
+ },
+ "eng_jpn": {
+  "toplam": 579,
+  "yedek_top": 467,
+  "kilit_30sn": 22,
+  "ikisi": 21,
+  "kalan": 111,
+  "kalan_sinif": {
+   "ekipman": 90,
+   "diger": 21
+  }
+ },
+ "toplam_kalan": 157,
+ "kalan_min_kilit_mesafe_sn": 70.0,
+ "kalan_min_gt_mesafe_sn": 5.56
+}

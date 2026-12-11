@@ -12,6 +12,16 @@ top_izi_k(cands, HOMO, frames, fps, A=None, oyuncu=None) -> (ball, by_frame, log
      yasak_sn, yasak_m   : birakilan konum yasak_sn boyunca yasak_m yaricapta yeniden yakalamaya ve iz gecisine kapali
      yakalama_oyuncu     : yeniden yakalamada hazir aday izler arasinda oyuncuya (oyuncu_px) yakin olan once secilir
      oyuncu (dict f -> Nx6 [x1,y1,x2,y2,conf,cls]) oyuncusuz kurali icin gerekir.
+  C (dict): Aday C kurallari (OLCUM_23 devam; parametreler olcum23_top.py C_PARAM, top_gt'de taranmaz):
+     yedek_tac_m, yedek_sabit_sn, yedek_sabit_m, yedek_bosluk_sn, oyuncu_px :
+         "yedek top" adayi = homografiye gore taca yedek_tac_m'den yakin (saha disi +1 m pay dahil; daha disarisi
+         zaten elenir) VE ayni noktada (yedek_sabit_m) en az yedek_sabit_sn boyunca (aralar <= yedek_bosluk_sn)
+         aday veren VE bu zincirde hicbir oyuncuya oyuncu_px'ten yakin olmayan aday. Iz bunlari ne bilinen
+         durumda secer ne yeniden yakalamada kullanir.
+     gecis_sabit_sn, gecis_sabit_m, gecis_kare, gecis_sure_sn :
+         bilinen iz son gecis_sabit_sn boyunca gecis_sabit_m icinde kaldiysa (hareketsiz) ve pencere DISINDA
+         gecis_kare kez, aralari <= gecis_sure_sn ve fiziksel hizla (PENCERE_TABAN_M + MAX_BALL_SPEED_MS*dt)
+         tutarli bir aday zinciri varsa ize gecilir (zincir kareleri geri doldurulur).
 """
 import os
 import sys
@@ -40,7 +50,7 @@ def oyuncu_mesafe_px(xy, kutular):
     return float(np.sqrt(dx * dx + dy * dy).min())
 
 
-def top_izi_k(cands, HOMO, frames, fps, A=None, oyuncu=None):
+def top_izi_k(cands, HOMO, frames, fps, A=None, oyuncu=None, C=None):
     from saha_geometri import L as PITCH_L, W as PITCH_W
     # ---- events_v2.py "0) SAHA DISI TOP ADAYLARINI ELEME" (aynen) ----
     cx_all = ((cands["x1"] + cands["x2"]) / 2).to_numpy(np.float32)
@@ -76,11 +86,13 @@ def top_izi_k(cands, HOMO, frames, fps, A=None, oyuncu=None):
         else:
             pm, spot = None, np.zeros(len(c), bool)
         by_frame[int(f)] = (img, pm, c[:, 4], spot)
+    yedek = _yedek_bayraklari(by_frame, C, oyuncu, fps, PITCH_W / 100.0) if C is not None else {}
 
     log = {}
     seg = 0
     gecmis = []                                    # Aday A: (f, pm, oyuncu_px) iz secimleri (yalniz bilinen iz)
     yasak = []                                     # Aday A: (f_bitis, pm) yeniden yakalamaya kapali konumlar
+    c_gecmis, c_ilk, alt = [], None, []            # Aday C: segmentteki secimler (f, pm), ilk secim karesi, pencere disi zincirler
 
     trk_pm, trk_img, trk_f = None, None, None
     tentative = []
@@ -90,6 +102,9 @@ def top_izi_k(cands, HOMO, frames, fps, A=None, oyuncu=None):
         if item is None:
             continue
         img, pm, conf, spot = item
+        yed = yedek.get(int(f))
+        if yed is None:
+            yed = np.zeros(len(img), bool)
 
         if pm is None:
             if last_xy is not None and f - last_f <= fps:
@@ -115,19 +130,45 @@ def top_izi_k(cands, HOMO, frames, fps, A=None, oyuncu=None):
                 yasak = [(fb, p) for fb, p in yasak if fb >= f]
                 for _, p in yasak:
                     in_win = in_win & (np.linalg.norm(pm - p, axis=1) > A["yasak_m"])
+            in_win = in_win & ~yed
             normal = in_win & ~spot
             kayit = dict(durum="bilinen", sec=None, seg=seg, trk_pm=trk_pm.copy(), r=r)
+            if C is not None:                              # Aday C: pencere disi tutarli zincir -> gecis
+                disari = (d > r) & ~spot & ~yed
+                if A is not None:
+                    for _, p in yasak:
+                        disari = disari & (np.linalg.norm(pm - p, axis=1) > A["yasak_m"])
+                alt = _zincir_guncelle(alt, np.where(disari)[0], pm, img, conf, f, fps, C["gecis_sure_sn"])
+                hazir = [t for t in alt if t["hits"] >= C["gecis_kare"] and t["f"] == f]
+                if hazir and _iz_sabit(c_gecmis, c_ilk, f, C, fps):
+                    t = max(hazir, key=lambda t: (t["hits"], t["maxconf"]))
+                    for ff, ii in t["hist"]:
+                        chosen[ff] = ii
+                    seg += 1
+                    for ff, _ in t["hist"]:
+                        if int(ff) in log:
+                            log[int(ff)]["geri_dolduruldu"] = seg
+                    trk_pm, trk_img, trk_f = t["pm"], t["hist"][-1][1], f
+                    kayit.update(seg=seg, sec=None, gecis=True, hits=t["hits"])
+                    log[int(f)] = kayit
+                    alt, c_gecmis, c_ilk, gecmis, tentative = [], [], None, [], []
+                    continue
             if normal.any():
                 i = np.where(normal)[0][np.argmin(d[normal])]
                 chosen[f] = img[i]
                 trk_pm, trk_img, trk_f = pm[i], img[i], f
                 kayit["sec"] = int(i)
                 log[int(f)] = kayit
+                if C is not None:
+                    c_ilk = f if c_ilk is None else c_ilk
+                    c_gecmis.append((f, pm[i].copy()))
+                    c_gecmis = [g for g in c_gecmis if g[0] >= f - C["gecis_sabit_sn"] * fps]
                 if A is not None and _birak_mi(A, gecmis, f, pm[i], img[i], oyuncu, fps):
                     yasak.append((f + A["yasak_sn"] * fps, pm[i].copy()))
                     kayit["birak"] = gecmis[-1][3]
                     trk_pm, trk_img, trk_f = None, None, None
                     gecmis = []
+                    c_gecmis, c_ilk, alt = [], None, []
                     seg += 1
                 continue
             spot_ok = in_win & spot & (d <= SPOT_TAKIP_M)
@@ -140,7 +181,7 @@ def top_izi_k(cands, HOMO, frames, fps, A=None, oyuncu=None):
             continue
 
         # --- top kayip: yeniden yakalama icin dogrulama ---
-        aday_ok = ~spot
+        aday_ok = ~spot & ~yed
         if A is not None and yasak:
             yasak = [(fb, p) for fb, p in yasak if fb >= f]
             for _, p in yasak:
@@ -183,6 +224,7 @@ def top_izi_k(cands, HOMO, frames, fps, A=None, oyuncu=None):
             kayit.update(yakalama=True, seg=seg, hits=t["hits"], maxconf=float(t["maxconf"]))
             tentative = []
             gecmis = []
+            c_gecmis, c_ilk, alt = [], None, []
         log[int(f)] = kayit
 
     ball = pd.DataFrame(index=pd.Index(frames, name="frame"), columns=["bx", "by"], dtype=float)
@@ -195,6 +237,73 @@ def top_izi_k(cands, HOMO, frames, fps, A=None, oyuncu=None):
     fill = isna & (gap_len <= MAX_INTERP_GAP) & interp["bx"].notna()
     ball.loc[fill, ["bx", "by"]] = interp.loc[fill]
     return ball, by_frame, log
+
+
+def _yedek_bayraklari(by_frame, C, oyuncu, fps, W_m):
+    """Aday C: kare -> aday basina 'yedek top' bayragi (aciklama modul basinda)."""
+    geri = C["yedek_sabit_sn"] * fps
+    bosluk = C["yedek_bosluk_sn"] * fps
+
+    def opx(xy, g):
+        return oyuncu_mesafe_px(xy, oyuncu.get(int(g)) if oyuncu is not None else None)
+
+    out = {}
+    for f, (img, pm, _, _) in by_frame.items():
+        fl = np.zeros(len(img), bool)
+        if pm is not None:
+            for i in range(len(img)):
+                y = pm[i, 1]
+                if min(y, W_m - y) >= C["yedek_tac_m"] or opx(img[i], f) <= C["oyuncu_px"]:
+                    continue
+                son, ok, g = f, True, f - 1
+                while g >= f - geri - bosluk and son - g <= bosluk and son > f - geri:
+                    it = by_frame.get(int(g))
+                    if it is not None and it[1] is not None:
+                        dd = np.linalg.norm(it[1] - pm[i], axis=1)
+                        j = int(np.argmin(dd))
+                        if dd[j] <= C["yedek_sabit_m"]:
+                            if opx(it[0][j], g) <= C["oyuncu_px"]:
+                                ok = False
+                                break
+                            son = g
+                    g -= 1
+                fl[i] = ok and son <= f - geri
+        out[f] = fl
+    return out
+
+
+def _zincir_guncelle(zincir, idx, pm, img, conf, f, fps, sure_sn):
+    """Aday C: pencere disi adaylardan yeniden yakalama dogrulamasiyla ayni eslestirme (hiz tutarliligi)."""
+    guncel = set()
+    for i in idx:
+        match = None
+        for k, t in enumerate(zincir):
+            dt = (f - t["f"]) / fps
+            if k not in guncel and 0 < dt <= sure_sn and \
+                    np.linalg.norm(pm[i] - t["pm"]) <= PENCERE_TABAN_M + MAX_BALL_SPEED_MS * dt:
+                match = k
+                break
+        if match is None:
+            zincir.append(dict(pm=pm[i], f=f, hits=1, hist=[(f, img[i])], maxconf=conf[i]))
+            guncel.add(len(zincir) - 1)
+        else:
+            t = zincir[match]
+            t.update(pm=pm[i], f=f, hits=t["hits"] + 1, maxconf=max(t["maxconf"], conf[i]))
+            t["hist"].append((f, img[i]))
+            guncel.add(match)
+    return [t for t in zincir if (f - t["f"]) <= sure_sn * fps]
+
+
+def _iz_sabit(c_gecmis, c_ilk, f, C, fps):
+    """Aday C: iz bu segmentte en az gecis_sabit_sn'dir var ve son gecis_sabit_sn'deki secimleri gecis_sabit_m icinde."""
+    bas = f - C["gecis_sabit_sn"] * fps
+    if c_ilk is None or c_ilk > bas:
+        return False
+    son = [p for g, p in c_gecmis if g >= bas]
+    if len(son) < 2:
+        return False
+    P = np.array(son)
+    return float(np.linalg.norm(P - P.mean(axis=0), axis=1).max()) <= C["gecis_sabit_m"]
 
 
 def _birak_mi(A, gecmis, f, pm, img, oyuncu, fps):
