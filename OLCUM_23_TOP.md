@@ -436,7 +436,7 @@ Arka planda iş başlatılmadı. GPU adımlarını (2–4) ön planda bir termin
 
 # 2) B2 eğitimi: Colab'da colab_egit_b2.ipynb ile (§4.1). Bitince Drive'dan
 #    MyDrive/futbol_b2/runs/egitim_b2/weights/best.pt dosyasını indirip şuraya koy:
-#    runs	op_b\egitim_b2\weightsest.pt   (SHA-256'yı defterin 7. hücresindekiyle karşılaştır)
+#    runs\top_b\egitim_b2\weights\best.pt   (SHA-256'yı defterin 7. hücresindekiyle karşılaştır)
 #    Yerel eğitim yedeği:
 #    .venv\Scripts\python.exe olcum23_egit.py --data C:/Users/gorur/veri/top_parca_v1/data_b2.yaml --ad b2
 
