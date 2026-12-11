@@ -16,7 +16,8 @@ Dal: `v3-temel`. Dondurulmuş dosyalara (`takim_gt`, `top_gt`, `kurulum_*`, `orn
 | `b1712fb` | C ve A+C ölçümü; bağımsız denetimden düzeltmeler: `--gt` sıra hatası, v11 tamlık kaydı, `hiz_b2` anahtarı, montaj betiği |
 | `6923c23` | GT aracına 30 görünür kontrol karesi |
 | `f3a00cf`, `d9ba0b4` | B2 için Colab: veri paketi, SHA-256, defter |
-| (bu commit) | GT v11 sonucu ve kontrol tutarlılığı (§6.1) |
+| `d48df86` | GT v11 sonucu ve kontrol tutarlılığı (§6.1) |
+| (bu commit) | B2 eğitimi Colab'da bitti; `best.pt` yerele alındı, SHA-256 doğrulandı (§4.1) |
 
 Kabul kuralı (özet): bir aday ancak şu iki koşulun ikisini de sağlarsa kabul edilir.
 
@@ -297,6 +298,13 @@ B2 eğitimi yerelde değil Colab'da yapılacak. Ayarlar aynı: yolov8s.pt, imgsz
 
 **Colab MCP** (`googlecolab/colab-mcp`): README'deki yolla kuruldu (`pip install uv`, ardından `uvx git+https://github.com/googlecolab/colab-mcp` yapılandırması, `claude mcp add-json` ile yerel kapsamda). İlk bağlantı 30 sn'lik zaman aşımına takıldı, çünkü paket ilk kez git'ten derleniyordu. Önbellek ısıtılınca `claude mcp list` "Connected" verdi. Araçları bu oturumda yüklenmedi; Claude Code yeniden başlatılınca gelir. README'ye göre sunucu tarayıcıda açık bir Colab oturumuna köprü kuruyor. Bu yüzden eğitim için asıl yol defter.
 
+**Eğitim sonucu (Colab):**
+
+- Eğitim Colab'da bitti. Drive'daki eğitim klasörünün adı, defterin beklediği `egitim_b2` değil, **`egitim`** çıktı: `MyDrive/futbol_b2/runs/egitim/...` (kullanıcının bildirimi). Defterde `AD = 'egitim_b2'`; farkın nedeni incelenmedi.
+- `best.pt` Drive'dan indirildi (22 517 930 bayt). SHA-256 `a314d4a642ceeffe37adc34ebb6084ddc23a5f215dc5f8e39ae14dd257c4812e`; indirilen dosyada da yerel kopyada da bu değer çıktı.
+- Kopyanın yeri `runs/top_b/egitim_b2/weights/best.pt`. Yarıda kalan eski B eğitimine (`runs/top_b/egitim/`) dokunulmadı. `runs/` git dışında; ağırlık commit'lenmedi.
+- `results.csv`, `args.yaml` ve `egitim_bilgi_b2.json` (GPU adı, batch, süre) henüz yerelde yok. Colab GPU'su ve kullanılan batch bu yüzden burada doğrulanmadı.
+
 ## 5. Aday C — yedek top yasağı ve hareketsiz izde pencere dışı geçiş (eğitimsiz, CPU)
 
 Kod: `olcum23_iz.py` (`C` sözlüğü). Parametreler `olcum23_top.py: C_PARAM` içinde, gerekçeleriyle, ölçümden önce `c45d4c1` ile commit'lendi. `top_gt`'de tarama yapılmadı, tek set ölçüldü. C kapalıyken iz tabanla aynı (`--esdeger`: 173 parça, 36 903 kare, 0 fark).
@@ -471,8 +479,8 @@ Arka planda iş başlatılmadı. GPU adımlarını (2–4) ön planda bir termin
 .venv\Scripts\python.exe top_gt_gozden.py --ozet
 
 # 2) B2 eğitimi: Colab'da colab_egit_b2.ipynb ile (§4.1). Bitince Drive'dan
-#    MyDrive/futbol_b2/runs/egitim_b2/weights/best.pt dosyasını indirip şuraya koy:
-#    runs\top_b\egitim_b2\weights\best.pt   (SHA-256'yı defterin 7. hücresindekiyle karşılaştır)
+#    MyDrive/futbol_b2/runs/egitim/weights/best.pt dosyasını (Drive'da klasör adı "egitim" çıktı) indirip şuraya koy:
+#    runs\top_b\egitim_b2\weights\best.pt   (YAPILDI; SHA-256 a314d4a6...812e doğrulandı, §4.1)
 #    Yerel eğitim yedeği:
 #    .venv\Scripts\python.exe olcum23_egit.py --data C:/Users/gorur/veri/top_parca_v1/data_b2.yaml --ad b2
 
