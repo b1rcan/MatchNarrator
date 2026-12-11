@@ -15,7 +15,8 @@ Dal: `v3-temel`. Dondurulmuş dosyalara (`takim_gt`, `top_gt`, `kurulum_*`, `orn
 | `c45d4c1` | **Aday C ve B2 ön kaydı**: C kuralları ve parametreleri (`olcum23_iz.py`, `olcum23_top.py: C_PARAM`), B2 veri süzmesi (`olcum23_b2_veri.py`, `olcum23_top/b2_sicak_sinif.csv`), GT gözden geçirme aracı (`top_gt_gozden.py`, `top_gt_v11_oku.py`), `--gt v11` ölçüm seçeneği |
 | `b1712fb` | C ve A+C ölçümü; bağımsız denetimden düzeltmeler: `--gt` sıra hatası, v11 tamlık kaydı, `hiz_b2` anahtarı, montaj betiği |
 | `6923c23` | GT aracına 30 görünür kontrol karesi |
-| (bu commit) | B2 için Colab: veri paketi, SHA-256, defter |
+| `f3a00cf`, `d9ba0b4` | B2 için Colab: veri paketi, SHA-256, defter |
+| (bu commit) | GT v11 sonucu ve kontrol tutarlılığı (§6.1) |
 
 Kabul kuralı (özet): bir aday ancak şu iki koşulun ikisini de sağlarsa kabul edilir.
 
@@ -380,19 +381,54 @@ Araç: `top_gt_gozden.py`. Ayrı bir Sonnet ajanı yazdı; kodu ben okudum, bağ
 - **Çıktı:** `olcum_setleri/top_gt_v11.csv`. 300 satırın tamamını içerir: 224 görünür satır aynen kopyalanır; yeniden etiketlenen satırlarda `gozden=1`. Dosya her işlemden sonra tam olarak yeniden yazılır.
 - `--ozet`: eski → yeni durum matrisini ve kontrol karelerindeki tutarlılığı verir. `--kontrol`: GUI açmadan sayıları gösterir.
 
-### 6.1 Etiketleyici tutarlılığı (30 görünür kontrol karesi)
+### 6.1 Gözden geçirme sonucu (v11) ve etiketleyici tutarlılığı
 
-**Henüz yok: etiketleme yapılmadı.** Etiketleme bitince `top_gt_gozden.py --ozet` çıktısından doldurulacak:
+Gözden geçirme 76 hedef karenin tamamında bitti. Kaynak: kullanıcının `top_gt_gozden.py --ozet` çıktısı; aynı dosyalardan yeniden çalıştırınca birebir aynı çıktı.
 
-| Maç | Etiketlenen | Yine görünür | Görünmüyor / emin değil | Dondurulmuş konuma uzaklık: medyan | ≤ 5 px | ≤ 10 px | En çok |
+**Hedef kareler** (eski → yeni):
+
+| Maç | Hedef | → görünür | → görünmüyor | → emin değil |
+|---|---|---|---|---|
+| Barcelona: görünmüyor | 53 | **19** | 33 | 1 |
+| Barcelona: emin değil | 1 | **1** | 0 | 0 |
+| İng–Jap: görünmüyor | 22 | **2** | 19 | 1 |
+
+- v11 toplamı: 300 satır; 246 görünür, 52 görünmüyor, 2 emin değil (v10'da 224 / 75 / 1).
+- Dosyalar ve SHA-256:
+  - `olcum_setleri/top_gt_v11.csv`: `76c35aa7e3e3a26fd45ee6ee6cc87e7cf50bc981ff4887126df03ed380a3d3a5`
+  - `top_gt_v11_kontrol.csv`: `c0868ba90f482b8a770c29ed595f8419f9de5c8ca0c14d947e41ef26842a1ee3`
+  - `top_gt_v11_ilerleme.json`: `6d1b25adde60f5cee91b82871afbe5488320b9cfc2e749fd88db7c7e5c7eeda4`
+- **Teşhisteki GT şüphesiyle (§1.2) karşılaştırma:**
+  - Barcelona'da şüpheli 11 karenin 6'sı görünür'e döndü. Dönmeyenler: 8105, 8309, 13004, 13400, 13423 (13400 ve 13423 baraj önündeki serbest vuruş topu).
+  - İng–Jap'ta şüpheli 5 karenin hiçbiri dönmedi; görünür'e dönen 2 kare şüphe listesinde değildi.
+  - Benim şüphem, sistemin gösterdiği konumun yakın plan kırpmasına bakılarak oluşmuştu. Kör gözden geçirme ise tam kareye ve kendi gözüne dayanıyor. Bu iki kaynak her durumda aynı sonucu vermiyor. Kabul kararı yine v10 ile.
+
+**Kontrol kareleri** (30 görünür kare; dondurulmuş konuma göre):
+
+| Maç | Etiketlenen | Yine görünür | Görünmüyor dendi | Uzaklık medyanı | ≤ 5 px | ≤ 10 px | En çok |
 |---|---|---|---|---|---|---|---|
-| Barcelona | –/15 | – | – | – | – | – | – |
-| İng–Jap | –/15 | – | – | – | – | – | – |
-| Toplam | –/30 | – | – | – | – | – | – |
+| Barcelona | 15/15 | 14 | 1 | 1,0 px | 14 | 14 | 2,2 px |
+| İng–Jap | 15/15 | 13 | 2 | 3,3 px | 10 | 11 | 642,7 px |
+| **Toplam** | **30/30** | **27** | **3** | **1,5 px** | **24** | **25** | 642,7 px |
 
-Okuma: kontrol karelerinde "görünür"den ayrılma ya da ≤ 10 px dışında kalma oranı, v11'deki yeniden etiketlerin ne kadar güvenilir olduğunun kabaca ölçüsüdür. Ölçüm eşiği 10 px.
-- **Bundan sonraki ölçümler iki GT ile ayrı ayrı raporlanacak:** `olcum23_top.py --gt v10 v11`. Sonuç JSON'una v11'in SHA-256'sı ve gözden geçirilen kare sayısı yazılır; v11 yarımsa uyarı basılır. Denetimin bulduğu sıra hatası düzeltildi (v11'den sonra v10 ölçülünce v11 GT'si kullanılıyordu); GT okuyucusu her çağrıda açıkça ayarlanıyor. v11 çıktıları `sonuc_<aday>_v11.json` ve `tahminler_<aday>_v11.csv`. Kabul kararı ön kayıtlı biçimde **v10 (dondurulmuş GT)** ile verilir; v11 ek bilgidir.
-- Sınır: v11 yalnız görünmeyen ve emin olunmayan kareleri düzeltir. Görünür etiketli karelerdeki olası konum hataları gözden geçirilmiyor.
+- Tutarlılık 10 px ölçüm eşiğinde **25/30 (%83)**. Barcelona 14/15; İng–Jap 11/15.
+- Sapan kareleri tek tek görüntüde inceledim; kırpmalar işaretsiz:
+  - **İng–Jap 37506 (642,7 px): tıklanan nesne kalecinin beyaz kramponu; yedek top değil.**
+    - Dondurulmuş GT topu orta noktaya koyuyor (saha 52,4; 33,3 m). Kare bir santra anı: iki takım kendi yarı sahasında, beyaz formalı oyuncu topun yanında bekliyor.
+    - Komşu karelere bakıldı (−75 … +75 kare). Orta noktadaki nesne +75 karede santra vuruşuyla hareket ediyor, yani gerçek top o. Dondurulmuş GT doğru.
+    - Yeni tık sarı formalı kalecinin ayaklarında (saha 30,4; 36,5 m; taça uzak). Komşu karelerde orada top yok; beyaz olan kalecinin kramponu.
+    - Bu nesne yedek top ya da teşhisteki taç yakını sahte nesne değil.
+    - Not: aynı kare C analizinde "yanlış yer → kaçırma" olan 37506.
+  - **İng–Jap 22190 (156,4 px):** GT topu beyaz formalı oyuncunun ayağında gösteriyor; top yakın planda açıkça görünüyor. Yeni tık orta çizgi yanındaki başka bir beyaz formalı oyuncunun ayaklarında; orada top görünmüyor. Etiketleme hatası.
+  - **İng–Jap 67832 (8,6 px):** aynı top; 10 px içinde.
+  - **"Görünmüyor" denen 3 kontrol karesi:**
+    - Barcelona 8569: top ceza sahası çizgisinin köşesinde, küçük ama görünüyor. Kaçırılmış.
+    - İng–Jap 50640 ve 62709: top oyuncu gövdesinin ya da kolunun önünde. Yakın planda ayırt etmek güç; belirsiz.
+- **Okuma:**
+  - Konum tutarlılığı yüksek: 27 görünür kontrolün 25'i ≤ 10 px, medyan 1,5 px.
+  - Hataların hepsi top ile oyuncu ayağı/kramponu karışmasından ya da küçük topun gözden kaçmasından geliyor.
+  - 30 kontrolün 1'inde gerçek top görünür olduğu hâlde "görünmüyor" dendi. Bu, v11'de görünmüyor kalan karelerin bir kısmında da top olabileceğini gösteriyor; 30 karelik örnek oranı sağlam kestirmek için küçük.
+  - v11, v10'un yerine geçmiyor; ek bilgi olarak ayrıca raporlanacak (§6).
 
 ## 7. Özet
 
@@ -412,7 +448,7 @@ Ham dedektör seviyesi taban, A, C ve A+C'de aynı (Barcelona 45/96, İng–Jap 
 
 - A varsayılan hatta (`events_v2.py`) **alınmadı**. Kabul edildi, ama varsayılan yapılması ayrı karar (`TOP_KABUL_KURALI.md`). Ayrıca A'nın 60 sn yasak bölgesi ve "oyuncusuz" kuralı bu ölçümde denenmiş olmadı (§2.2).
 - B2 / A+B2: eğitim ve tarama kullanıcıda, ön planda (§8).
-- GT gözden geçirmesi (v11): araç hazır, etiketleme kullanıcıda (§6). Dondurulmuş GT değiştirilmedi.
+- GT gözden geçirmesi (v11): tamamlandı (§6.1). Dondurulmuş GT değiştirilmedi; ölçümler bundan sonra v10 ve v11 ile ayrı raporlanacak.
 - Olay testine geçilmedi.
 
 **Çıktılar:**
