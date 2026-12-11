@@ -68,8 +68,16 @@ def tara(mac):
     kareler = [f for f in range(0, toplam, int(round(ADIM_SN * fps))) if uygun(video, f, fps, gtk)]
     print(f"{mac}: {len(kareler)} ornek kare taranacak", flush=True)
     hom = T.Homografi()
-    veri, t0 = [], time.time()
+    ara = kayit + ".ara"                                  # ara kayit: kesilirse kaldigi yerden devam
+    veri, gecen = (pickle.load(open(ara, "rb")) if os.path.exists(ara) else ([], 0.0))
+    yapildi = {d["f"] for d in veri}
+    t0 = time.time() - gecen
     for i, f in enumerate(kareler):
+        if f in yapildi:
+            continue
+        if (i + 1) % 100 == 0:
+            pickle.dump((veri, time.time() - t0), open(ara + ".tmp", "wb"))
+            os.replace(ara + ".tmp", ara)
         assert not kare_kilitli(video, f, fps)
         cap.set(cv2.CAP_PROP_POS_FRAMES, f)
         ok, fr = cap.read()

@@ -98,6 +98,7 @@ def calistir(aday):
         for sev, tah in (("sistem", sis), ("ham", ham)):
             df = T.tahmin_df(mac, sev, tah)
             df["aday"] = aday
+            df["seviye"] = sev
             tahmin_tum.append(df)
             sonuc[mac][sev] = {k: T.olc(dd, 10.0) for k, dd in T.kirilimlar(df).items()}
         sonuc[mac]["iz_ms_kare"] = 1000 * iz_sure / max(iz_kare, 1)
