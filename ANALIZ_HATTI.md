@@ -75,6 +75,7 @@ Tarih: 2026-12-11 · Dal: `v3-temel`. Bu belge ve kod kilitli olay testinden **�
 - Karşılaştırma için aynı B2 adaylarıyla, ham oyuncu dosyası ve v2.1 varsayılanlarıyla (K-means takım, A'sız yerleşik iz) `events_v2.py` çalıştırıldı: 6 PAS. Fark kaleci izinin rolünden geliyor.
 - Kutu düzeyinde M3 dağılımı: 37 955 kutunun 4740'ı hakem, 1651'i kaleci. Dedektörün kendisi 3029 kutuya hakem diyordu. M3'ün oyunculardan bir kısmını hakem saydığı görülüyor. Bu kesitte etiket yok; doğruluğu ölçülmedi. Yöntem kilitli olduğu için değiştirilmedi.
 - Bu bir duman testidir: kod uçtan uca çalışıyor ve çıktı biçimi doğru. Olay doğruluğu ölçülmedi.
+- **Tekrar (commit'li kodla):** denetim düzeltmelerinden sonra `2d42311` üstünde, çalışma ağacı temizken (`git_kirli` boş) yeniden çalıştırıldı. `olaylar.csv` ilk koşuyla bayt bayt aynı (6 olay). Ayrıca `bos_kutu_kare` 0, M3 hakeminden oyuncuya çevrilen iz yok, süre 338 sn.
 
 ## Kilitli test sırası
 
