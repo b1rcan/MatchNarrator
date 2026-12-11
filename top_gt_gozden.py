@@ -3,6 +3,9 @@ top_gt_gozden.py - top GT gozden gecirme araci (kor yeniden etiketleme).
 
 top_gt.csv'de durumu "gorunmuyor" / "emin_degil" olan TUM kareler (iki mac) karisik, sabit tohumlu
 sirayla yeniden etiketlenir. Ekranda eski etiket / sistem ciktisi / tahmin GOSTERILMEZ (yalniz mac adi, i/N).
+Kontrol kareleri: "gorunur" etiketli karelerden sabit tohumla (KONTROL_TOHUM) her mactan KONTROL_N kare ayni
+siraya karistirilir, ekranda ayirt edilemez. Bunlarin yeni etiketi v11'e YAZILMAZ (gorunur satirlar dondurulmus
+etiketle kopyalanir); yalniz etiketleyicinin tutarliligini olcmek icin top_gt_v11_kontrol.csv'ye yazilir.
 Tuslar top_etiket.py ile ayni: sol tik = top merkezi | N = gorunmuyor | U = emin degilim | Z = geri al |
 S/Esc = kaydet+cik | +/- zum.
 
@@ -11,6 +14,7 @@ Calistirma:  python top_gt_gozden.py [--maks 1400x760]
   --ozet    : GUI yok, top_gt_v11.csv ile top_gt.csv karsilastirmasi
 
 Cikti: olcum_setleri/top_gt_v11.csv (tum satirlar + gozden: 1 = yeniden etiketlendi, 0 = kopya)
+       olcum_setleri/top_gt_v11_kontrol.csv (kontrol kareleri: eski konum, yeni durum/konum, mesafe px)
 Ilerleme: olcum_setleri/top_gt_v11_ilerleme.json (sira + tamamlananlar). Her islemden sonra ikisi de yazilir.
 Dondurulmus top_gt.csv'ye dokunulmaz; SHA-256 etiket_hash.txt ile basta dogrulanir.
 """
@@ -30,10 +34,12 @@ ORNEK = "ornek_top.csv"
 GT = os.path.join(SET_DIR, "top_gt.csv")
 V11 = os.path.join(SET_DIR, "top_gt_v11.csv")
 ILERLEME = os.path.join(SET_DIR, "top_gt_v11_ilerleme.json")
+KONTROL = os.path.join(SET_DIR, "top_gt_v11_kontrol.csv")
 HASH = os.path.join(SET_DIR, "etiket_hash.txt")
 GT_ALAN = ["mac", "kare", "x", "y", "durum"]
 V11_ALAN = GT_ALAN + ["gozden"]
 TOHUM = 23
+KONTROL_TOHUM, KONTROL_N = 2311, 15                # gorunur kontrol kareleri: her mactan 15
 DURUMLAR = ("gorunur", "gorunmuyor", "emin_degil")
 
 
@@ -62,10 +68,35 @@ def gozden_listesi(gt):
     return sorted((r for r in gt if r["durum"] != "gorunur"), key=lambda r: (r["mac"], int(r["kare"])))
 
 
+def kontrol_listesi(gt):
+    """Gorunur etiketli karelerden sabit tohumla her mactan KONTROL_N kare (mac+kare'ye gore deterministik)."""
+    rng = random.Random(KONTROL_TOHUM)
+    out = []
+    for mac in sorted({r["mac"] for r in gt}):
+        aday = sorted((r for r in gt if r["mac"] == mac and r["durum"] == "gorunur"), key=lambda r: int(r["kare"]))
+        out += rng.sample(aday, KONTROL_N)
+    return out
+
+
 def karisik_sira(gt):
-    liste = [(r["mac"], int(r["kare"])) for r in gozden_listesi(gt)]
+    liste = [(r["mac"], int(r["kare"])) for r in gozden_listesi(gt) + kontrol_listesi(gt)]
     random.Random(TOHUM).shuffle(liste)
     return liste
+
+
+def kontrol_satirlari(gt, il):
+    """Kontrol kareleri: dondurulmus konum ile yeni etiket karsilastirmasi (etiketlenmemisler bos)."""
+    yeni = {f"{t['mac']}:{int(t['kare'])}": t for t in il["tamam"]}
+    out = []
+    for r in sorted(kontrol_listesi(gt), key=lambda r: (r["mac"], int(r["kare"]))):
+        t = yeni.get(anahtar(r))
+        d = ""
+        if t is not None and t["durum"] == "gorunur":
+            d = round(float(np.hypot(float(t["x"]) - float(r["x"]), float(t["y"]) - float(r["y"]))), 1)
+        out.append(dict(mac=r["mac"], kare=r["kare"], eski_x=r["x"], eski_y=r["y"],
+                        yeni_durum=t["durum"] if t else "", yeni_x=t["x"] if t else "", yeni_y=t["y"] if t else "",
+                        mesafe_px=d))
+    return out
 
 
 def ilerleme_oku():
@@ -85,7 +116,7 @@ def v11_satirlari(gt, il):
     yeni = {f"{t['mac']}:{int(t['kare'])}": t for t in il["tamam"]}
     out = []
     for r in gt:
-        t = yeni.get(anahtar(r))
+        t = yeni.get(anahtar(r)) if r["durum"] != "gorunur" else None     # kontrol kareleri v11'e yazilmaz
         if t is not None:
             out.append(dict(mac=r["mac"], kare=r["kare"], x=t["x"], y=t["y"], durum=t["durum"], gozden=1))
         else:
@@ -97,7 +128,8 @@ def kontrol():
     gt = gt_satirlari()
     liste = gozden_listesi(gt)
     c = collections.Counter((r["mac"], r["durum"]) for r in liste)
-    print(f"Gozden gecirilecek satir: {len(liste)} (toplam GT {len(gt)}, gorunur kopya {len(gt) - len(liste)})")
+    print(f"Gozden gecirilecek satir: {len(liste)} (toplam GT {len(gt)}, gorunur kopya {len(gt) - len(liste)})"
+          f" + gorunur kontrol karesi {len(kontrol_listesi(gt))} (her mactan {KONTROL_N}, tohum {KONTROL_TOHUM})")
     for (mac, d), n in sorted(c.items()):
         print(f"  {mac:10s} {d:12s} {n}")
     for mac in sorted({m for m, _ in c}):
@@ -127,6 +159,21 @@ def ozet():
         print("  " + " " * 12 + "".join(f"{d:>12s}" for d in DURUMLAR))
         for e in ("gorunmuyor", "emin_degil"):
             print("  " + f"{e:12s}" + "".join(f"{mat[(e, y)]:12d}" for y in DURUMLAR))
+    il = ilerleme_oku()
+    if il is None:
+        return
+    k = kontrol_satirlari(gt, il)
+    print(f"[kontrol] gorunur etiketli {len(k)} kare (dondurulmus konuma gore tutarlilik):")
+    for mac in sorted({r["mac"] for r in k}) + ["toplam"]:
+        kk = [r for r in k if mac == "toplam" or r["mac"] == mac]
+        bitti = [r for r in kk if r["yeni_durum"]]
+        gor = [r for r in bitti if r["yeni_durum"] == "gorunur"]
+        m = np.array([r["mesafe_px"] for r in gor], float)
+        ek = (f"; mesafe medyan {np.median(m):.1f} px, <=5 px {int((m <= 5).sum())}, <=10 px {int((m <= 10).sum())}, "
+              f"en cok {m.max():.1f} px") if len(m) else ""
+        print(f"  {mac:10s} etiketlenen {len(bitti)}/{len(kk)}; yine gorunur {len(gor)}, gorunmuyor "
+              f"{sum(r['yeni_durum'] == 'gorunmuyor' for r in bitti)}, emin_degil "
+              f"{sum(r['yeni_durum'] == 'emin_degil' for r in bitti)}{ek}")
 
 
 class Gozden:
@@ -144,7 +191,7 @@ class Gozden:
             beklenen = sorted(tuple(k) for k in il["sira"])
             gercek = sorted(karisik_sira(self.gt))
             if beklenen != gercek:
-                sys.exit("HATA: ilerleme dosyasindaki sira, top_gt.csv'deki gozden gecirme kumesiyle uyusmuyor.")
+                sys.exit("HATA: ilerleme dosyasindaki sira, top_gt.csv'deki gozden gecirme + kontrol kumesiyle uyusmuyor.")
         self.il = il
         self.okuyucu = {}
         self.fare = None
@@ -155,6 +202,8 @@ class Gozden:
     def kaydet(self):
         ilerleme_yaz(self.il)
         csv_yaz(V11, V11_ALAN, v11_satirlari(self.gt, self.il))
+        csv_yaz(KONTROL, ["mac", "kare", "eski_x", "eski_y", "yeni_durum", "yeni_x", "yeni_y", "mesafe_px"],
+                kontrol_satirlari(self.gt, self.il))
 
     def bitenler(self):
         return {(t["mac"], int(t["kare"])) for t in self.il["tamam"]}

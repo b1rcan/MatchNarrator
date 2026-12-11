@@ -341,11 +341,24 @@ Araç: `top_gt_gozden.py`. Ayrı bir Sonnet ajanı yazdı; kodu ben okudum, bağ
   | Barcelona | 53 | 1 |
   | İng–Jap | 22 | 0 |
 
+- **Kontrol kareleri (30):** "görünür" etiketli karelerden sabit tohumla (2311) her maçtan 15 kare aynı karışık sıraya eklendi; ekranda hedef karelerden ayırt edilemiyor. Toplam 106 kare. Kontrol karelerinin yeni etiketi v11'e **yazılmaz**; görünür satırlar dondurulmuş etiketle kopyalanır. Yeni etiketler yalnız etiketleyicinin tutarlılığını ölçmek için `olcum_setleri/top_gt_v11_kontrol.csv`'ye yazılır. Mantık GUI açılmadan sahte bir ilerleme dosyasıyla sınandı: 106 benzersiz kare, her maçtan 15 kontrol, v11'e sızma 0.
 - **Sıra:** karışık, sabit tohum 23. Sıra `olcum_setleri/top_gt_v11_ilerleme.json` dosyasına yazılır; araç kaldığı yerden devam eder.
-- **Körlük:** ekranda yalnız `i/N | maç` ve tuş ipucu var. Eski etiket, kare numarası, katman (duran top) ve sistem çıktısı gösterilmez; araç `olcum22_top` ve `olcum23_top` dosyalarını okumaz. **Sınır:** kümede yalnız görünmeyen ya da emin olunmayan kareler var, araya görünür kare karıştırılmıyor. Yani etiketleyen kişi eski etiketin "görünmüyor" olduğunu örtük olarak biliyor. İstenirse kümeye görünür karelerden rastgele bir kontrol örneği eklenebilir.
+- **Körlük:** ekranda yalnız `i/N | maç` ve tuş ipucu var. Eski etiket, kare numarası, katman (duran top) ve sistem çıktısı gösterilmez; araç `olcum22_top` ve `olcum23_top` dosyalarını okumaz. Araya görünür kontrol kareleri karıştırıldığı için bir karenin eski etiketi artık sıradan çıkarılamıyor (106 karenin 30'u görünür).
 - **Tuşlar `top_etiket.py` ile aynı:** sol tık = top merkezi, N = görünmüyor, U = emin değilim, Z = geri al, +/− = büyüteç, S/Esc = kaydet ve çık. Kilitli kare kontrolü `KareOkuyucu` içinde.
 - **Çıktı:** `olcum_setleri/top_gt_v11.csv`. 300 satırın tamamını içerir: 224 görünür satır aynen kopyalanır; yeniden etiketlenen satırlarda `gozden=1`. Dosya her işlemden sonra tam olarak yeniden yazılır.
-- `--ozet`: eski → yeni durum matrisini verir. `--kontrol`: GUI açmadan sayıları gösterir.
+- `--ozet`: eski → yeni durum matrisini ve kontrol karelerindeki tutarlılığı verir. `--kontrol`: GUI açmadan sayıları gösterir.
+
+### 6.1 Etiketleyici tutarlılığı (30 görünür kontrol karesi)
+
+**Henüz yok: etiketleme yapılmadı.** Etiketleme bitince `top_gt_gozden.py --ozet` çıktısından doldurulacak:
+
+| Maç | Etiketlenen | Yine görünür | Görünmüyor / emin değil | Dondurulmuş konuma uzaklık: medyan | ≤ 5 px | ≤ 10 px | En çok |
+|---|---|---|---|---|---|---|---|
+| Barcelona | –/15 | – | – | – | – | – | – |
+| İng–Jap | –/15 | – | – | – | – | – | – |
+| Toplam | –/30 | – | – | – | – | – | – |
+
+Okuma: kontrol karelerinde "görünür"den ayrılma ya da ≤ 10 px dışında kalma oranı, v11'deki yeniden etiketlerin ne kadar güvenilir olduğunun kabaca ölçüsüdür. Ölçüm eşiği 10 px.
 - **Bundan sonraki ölçümler iki GT ile ayrı ayrı raporlanacak:** `olcum23_top.py --gt v10 v11`. Sonuç JSON'una v11'in SHA-256'sı ve gözden geçirilen kare sayısı yazılır; v11 yarımsa uyarı basılır. Denetimin bulduğu sıra hatası düzeltildi (v11'den sonra v10 ölçülünce v11 GT'si kullanılıyordu); GT okuyucusu her çağrıda açıkça ayarlanıyor. v11 çıktıları `sonuc_<aday>_v11.json` ve `tahminler_<aday>_v11.csv`. Kabul kararı ön kayıtlı biçimde **v10 (dondurulmuş GT)** ile verilir; v11 ek bilgidir.
 - Sınır: v11 yalnız görünmeyen ve emin olunmayan kareleri düzeltir. Görünür etiketli karelerdeki olası konum hataları gözden geçirilmiyor.
 
@@ -384,7 +397,7 @@ Ham dedektör seviyesi taban, A, C ve A+C'de aynı (Barcelona 45/96, İng–Jap 
 Arka planda iş başlatılmadı. GPU adımlarını (2–4) ön planda bir terminalde çalıştır. Bellek için başka ağır uygulamaları kapatman iyi olur.
 
 ```
-# 1) GT gözden geçirme (GPU yok; 76 kare, istediğin zaman bölerek)
+# 1) GT gözden geçirme (GPU yok; 76 + 30 kontrol = 106 kare, istediğin zaman bölerek)
 .venv\Scripts\python.exe top_gt_gozden.py --kontrol
 .venv\Scripts\python.exe top_gt_gozden.py
 .venv\Scripts\python.exe top_gt_gozden.py --ozet
