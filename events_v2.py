@@ -62,6 +62,9 @@ _ap.add_argument("--in-dir", default=None,
                  help="girdi klasoru (players.csv, ball_candidates.csv, meta.json, homography.csv); verilmezse proje klasoru")
 _ap.add_argument("--teams", default=None, metavar="CSV",
                  help="takim atamasini bu CSV'den al (takim_siglip.py ciktisi). Verilmezse eski K-means (varsayilan)")
+_ap.add_argument("--top-izi", default=None, metavar="CSV",
+                 help="top izi secimlerini (frame,bx,by; interpolasyondan ONCE) bu CSV'den al (analiz.py: Aday A'li iz). "
+                      "Verilmezse asagidaki izleme (varsayilan). Parametreler ve sonraki adimlar degismez.")
 _args = _ap.parse_args()
 for _kv in _args.set:
     _k, _, _v = _kv.partition("=")
@@ -71,6 +74,7 @@ for _kv in _args.set:
     print(f"[--set] {_k} = {globals()[_k]!r}")
 _IN_DIR = os.path.abspath(_args.in_dir) if _args.in_dir else None
 _TEAMS_CSV = os.path.abspath(_args.teams) if _args.teams else None
+_TOP_IZI = os.path.abspath(_args.top_izi) if _args.top_izi else None   # chdir'den ONCE
 _OUT_DIR = os.path.abspath(_args.out_dir) if _args.out_dir else None
 if _OUT_DIR:
     os.makedirs(_OUT_DIR, exist_ok=True)
@@ -260,6 +264,13 @@ for f in frames:
         ball_stats["yeniden_yakalama"] += 1
         ball_stats["dogrulanmayan_aday"] += sum(1 for x in tentative if x is not t)
         tentative = []
+
+if _TOP_IZI:                                   # --top-izi: secimler disaridan (analiz.py); doldurma asagida aynen
+    _ti = pd.read_csv(_TOP_IZI)
+    chosen = {int(f): (float(x), float(y)) for f, x, y in zip(_ti["frame"], _ti["bx"], _ti["by"])
+              if meta["start_frame"] <= int(f) < meta["end_frame"]}
+    print(f"[--top-izi] {os.path.basename(_TOP_IZI)}: {len(chosen)} karede top secimi disaridan alindi "
+          f"(yukaridaki iz istatistikleri yerlesik ize aittir)")
 
 ball = pd.DataFrame(index=pd.Index(frames, name="frame"), columns=["bx", "by"], dtype=float)
 for f, (x, y) in chosen.items():

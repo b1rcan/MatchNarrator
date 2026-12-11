@@ -1,0 +1,83 @@
+# Analiz hattı: `analiz.py` (entegrasyon; yeni ölçüm yok)
+
+Tarih: 2026-12-11 · Dal: `v3-temel`. Bu belge ve kod kilitli olay testinden **önce** commit'lenir.
+
+## Komut
+
+```
+.venv\Scripts\python.exe analiz.py <video> --kurulum <kurulum_json> --aralik <bas_sn> <bit_sn> --cikti <klasor>
+```
+
+Çıktı klasörü boş ya da yok olmalı (`--uzerine` ile üstüne yazılır). Ana çıktı `olaylar.csv`: `events.csv` sütunları + `kimden_takim`, `kime_takim` (A/B; kaleci ve hakem boş). Ayrıca `analiz_bilgi.json` (model, SHA'lar, M3 tabanı, süreler, git) ve ara dosyalar (`players.csv`, `players_ham.csv`, `ball_candidates.csv`, `homography.csv`, `top_izi.csv`, `teams_m3.csv`, `izler_m3.csv`, `events_v2_log.txt`, events_v2'nin kendi çıktıları).
+
+## Ne yapıyor (hepsi ön kayıtlı parçalar)
+
+| Adım | Kaynak | Not |
+|---|---|---|
+| Kilit | `test_kilidi.kilit_kontrol` (aralık), `kare_kilitli` (her kare ve kurulum örnek kareleri) | Aralık kilide değerse hiçbir kare okunmadan durur. |
+| Oyuncu/kaleci/hakem | `best.pt` + BoT-SORT, `extract_v2.py` ayarları (sabitler dosyadan okunur), saha içi ayak, forma rengi | `extract_v2.py`'den farklı olarak video ve aralık parametreli. |
+| Top adayları | `TOP_MODEL_SECIM_KURALI.md` (`8505f6e`): yükseklik ≥ 1000 px → B2 (sınıf 0), aksi halde `best.pt` (sınıf 3); dilim 640/128, imgsz 640, conf 0,10 | İki modelin de SHA-256'sı denetlenir. |
+| Homografi | `olcum22_top.Homografi` (`saha_kalibrasyon.py` mantığının kopyası) | |
+| Takım/rol: **M3** | `TAKIM_YONTEM_KILIDI.md`: kurulum örneklerinden M1/M2 varyantları; taban LOO ile (eşitlikte liste sırası); kutu başına karar = aynı izin ±2 sn penceresinde `ts.oy_bol` | Kurulum dosyası dondurulmuşsa (`etiket_hash.txt`) hash'i denetlenir. |
+| Top izi + **Aday A** | `olcum23_iz.top_izi_k`, `olcum23_top.a_param` (`471fdd8`) | `top_izi.csv` |
+| Olay motoru (v2.1) | `events_v2.py --in-dir/--out-dir --teams teams_m3.csv --top-izi top_izi.csv` | Parametrelere dokunulmadı. |
+
+**M3'ün olay motoruna bağlanışı:**
+
+- M3 her kutuya bir sınıf verir (A_takimi, B_takimi, A_kaleci, B_kaleci, hakem, yanlis_tespit).
+- Bir izin içinde M3 kararı değişirse iz o noktadan alt izlere bölünür (yeni kimlik = eski × 1000 + parça no; eşleme `izler_m3.csv`).
+- Rol → `class_id`: takım 0, kaleci 1, hakem 2. `yanlis_tespit` kutuları atılır.
+- Takım → `teams_m3.csv` (A = 0, B = 1; kaleciler `rol=gk`). Hakemler CSV'de yok.
+- v2.1 davranışı gereği kaleciler **takımsız**. Kaleciyle ilgili sahiplik değişimleri bu yüzden `DEGISIM (takim belirsiz)` olarak çıkar.
+
+**Bilinen etkileşimler (bağımsız denetimden):**
+
+- **Hakem kuralı M3'ü ezebilir.** events_v2'nin v2.1 hakem kuralı ("bir takım renginde aynı anda > 1,5 hakem → hepsi oyuncu") M3'ün "hakem" dediği izleri oyuncuya çevirebilir. Bu izler `teams_m3.csv`'de olmadığı için K-means takımını alır; K-means numarası M3'ün A=0/B=1 numarasıyla hizalı değildir. v2.1 parametrelerine dokunulmadığı için bu durum engellenmiyor. `analiz.py` böyle izleri sayıp uyarıyor ve `analiz_bilgi.json`'a (`m3_hakem_oyuncuya_cevrilen_iz`) yazıyor. İng–Jap değerlendirmesinde M3'ün oyuncu→hakem karışıklığı 0 olduğu için olasılık düşük; Barcelona'da (A → hakem 11/59) gerçek risk.
+- **İz bölme**, aynı oyuncunun M3 etiketi değişen iki parçasını farklı kimliklere ayırır. Kısa ve yakın parçalar v2.1'in "aynı kişi, ID değişimi" kuralıyla yine birleşebilir; uzak olanlar birleşmez.
+- **Kaleci takımı kullanılmıyor:** M3 kalecinin takımını bilse de v2.1 kalecileri takımsız sayar.
+- **Aday A'nın oyuncu kutuları:** `.track()` yalnız onaylanmış izlerin, Kalman ile düzeltilmiş kutularını verir. İzleyici bir karede hiç iz döndürmezse kare "oyuncusuz" sayılır. Bu kare sayısı `analiz_bilgi.json`'a (`bos_kutu_kare`) yazılıyor. Etkinin yönü: biraz daha erken iz bırakma.
+- **M3 tabanı her çalıştırmada yeniden hesaplanıyor** (kilit kuralı böyle). Değerlendirmedeki tabandan (`takim_degerlendirme.json`) farklı çıkarsa uyarılıyor ve kayda geçiyor. İng–Jap'ta dört varyant LOO'da eşit; taban liste sırasıyla M1_knn.
+- **Eksik kurulum**, `takim_degerlendir.py`'deki gibi yalnız `--eksik-kurulum` ile kabul ediliyor (Barcelona kurulumu eksik).
+- **Kayıt:** `analiz_bilgi.json` git commit'ini, kirli dosyaları (`git_kirli`) ve hat kodunun SHA-256'larını içeriyor.
+
+**`events_v2.py` değişikliği:** yalnız isteğe bağlı `--top-izi CSV` girdisi eklendi. Top seçimleri (interpolasyondan önce) dışarıdan alınır; doldurma, sahiplik ve olay adımları ile bütün parametreler aynı. Seçenek verilmezse davranış eskisiyle aynı.
+
+**Değerlendirmeden farklar (bilinen):**
+
+- M3 değerlendirmesinde (`takim_degerlendir.py`) her GT penceresi için izleyici sıfırdan başlatılıyordu. Burada izleyici aralık boyunca süreklidir; ±2 sn penceresi aynı izin kutularından kurulur.
+- OLCUM_23'te A için oyuncu kutuları `olcum23_oyuncu.py` ile `.predict()` sonucundan (saha filtresiz) alınmıştı. Burada `.track()` kutuları (saha filtresiz) kullanılıyor; dedektör ve eşik aynı.
+
+**Anlatım hattı:** spiker, TTS ve video birleştirme betikleri (`spiker_akis.py`, `tts_uret.py`, `video_birlestir.py`) bu dalda (`v3-temel`) yok; `main` dalında. Bu yüzden `analiz.py` `olaylar.csv`'de duruyor. İstenirse ayrı bir iş olarak bu dala alınabilir.
+
+## Sınamalar
+
+**`--top-izi` eşdeğerliği** (duman testi verisiyle, CPU): Aday A kapalıyken `top_izi_k`'dan üretilen seçimler `--top-izi` ile verildiğinde `events.csv`, `possession.csv` ve `events_adaylar.csv` yerleşik izle bayt bayt aynı. `ball_track.csv`'de yalnız 1e-13 px düzeyinde kayan nokta farkı var (float32/float64).
+
+**Duman testi** (kilitsiz, 1. devre): İng–Jap 1200–1260 sn (kare 30000–31500), commit `8505f6e` üstünde, scratchpad'e.
+
+```
+.venv\Scripts\python.exe analiz.py videolar/england_japan_tactical_1080p.mp4 --kurulum olcum_setleri/kurulum_eng_jpn.json --aralik 1200 1260 --cikti <scratchpad>
+```
+
+| Ölçü | Değer |
+|---|---|
+| Top modeli | B2 (1920×1080 → kural) |
+| M3 tabanı | M1_knn (LOO: dört varyant da 0,962; eşitlikte liste sırası) |
+| Oyuncu izi | 303 ham iz → M3 bölmesiyle 316 |
+| Top adayı | 1777 |
+| Top seçilen kare (A'lı iz) | 876/1500; doldurma sonrası 1162/1500 |
+| Topun bir oyuncuda olduğu kare | %37,1 |
+| **Olay** | **6**: PAS 2, DEGISIM (takim belirsiz) 4. TOP KAYBI 0 |
+| Süre | kare döngüsü 327 sn (4,6 kare/sn), toplam 346 sn |
+
+- 4 "takım belirsiz" olayın hepsi aynı İngiltere kalecisi izini içeriyor: M3 onu `A_kaleci` diyor, v2.1 kalecileri takımsız sayıyor.
+- Bu kesitte A kuralı tetiklenmedi: A açık ve kapalı izler aynı 876 kareyi seçti.
+- Karşılaştırma için aynı B2 adaylarıyla, ham oyuncu dosyası ve v2.1 varsayılanlarıyla (K-means takım, A'sız yerleşik iz) `events_v2.py` çalıştırıldı: 6 PAS. Fark kaleci izinin rolünden geliyor.
+- Kutu düzeyinde M3 dağılımı: 37 955 kutunun 4740'ı hakem, 1651'i kaleci. Dedektörün kendisi 3029 kutuya hakem diyordu. M3'ün oyunculardan bir kısmını hakem saydığı görülüyor. Bu kesitte etiket yok; doğruluğu ölçülmedi. Yöntem kilitli olduğu için değiştirilmedi.
+- Bu bir duman testidir: kod uçtan uca çalışıyor ve çıktı biçimi doğru. Olay doğruluğu ölçülmedi.
+
+## Kilitli test sırası
+
+1. Kilitli aralıklar insan tarafından etiketlenir: `olay_etiket_test.py` (`TEST_KILIDI_ETIKET.md`). Çıktı `gercek_olaylar_engjpn_test.csv`, SHA-256'sı ile commit'lenir.
+2. **Etiketleme bitip commit'lenmeden `analiz.py` kilitli aralıklarda çalıştırılmaz.** `kilit_kontrol` zaten durdurur; kilidin açılması ayrı bir belge ve karar gerektirir (`TEST_KILIDI.md` kural 2–3).
+3. **Açık (karar gerekiyor):** Depoda kilidi açan bir yol ve etiketleri puanlayan bir betik yok. Testten önce, kilit açma koşulu ve puanlama kuralı (tolerans, tip eşleşmesi, takım belirsiz olayların sayılışı, aralık başına rapor) yeni bir belgeyle ön kayda alınmalı. Kilit açıldıktan sonra kodu değiştirmek ön kaydı bozar.
