@@ -1,0 +1,24 @@
+{
+ "zip": "top_b2.zip",
+ "zip_bayt": 1960934276,
+ "sha256": "02e57e8890d0943eabc005533d3ef59f8b74559d8193ad0aa8084cbcfa16a3b4",
+ "dosya_sayisi": 32573,
+ "veri_bayt": 1955764062,
+ "klasor_sayim": {
+  "top_b2/images/train": 10485,
+  "top_b2/labels/train": 10485,
+  "top_b2/images/val": 5644,
+  "top_b2/labels/val": 5644,
+  "top_b2/zor/images": 157,
+  "top_b2/zor/labels": 157
+ },
+ "klasor_bayt": {
+  "top_b2/images/train": 1158982959,
+  "top_b2/labels/train": 205803,
+  "top_b2/images/val": 780443825,
+  "top_b2/labels/val": 111033,
+  "top_b2/zor/images": 16020442,
+  "top_b2/zor/labels": 0
+ },
+ "data_yaml": "train:\n  - images/train\n  - zor/images\nval: images/val\nnames:\n  0: ball\n"
+}

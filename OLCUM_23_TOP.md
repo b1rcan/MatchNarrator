@@ -13,7 +13,9 @@ Dal: `v3-temel`. Dondurulmuş dosyalara (`takim_gt`, `top_gt`, `kurulum_*`, `orn
 | `f9f9b81` | **Aday B ön kaydı**: eğitim ayarları (`olcum23_egit.py`), veri hazırlama (`soccernet_top_veri.py`), B taraması (`olcum23_aday_b_tara.py`) |
 | `6e3b1a8` | Rapor ilk sürümü. B eğitimi epoch 3/50'de bellek baskısıyla durdu (§3.2) |
 | `c45d4c1` | **Aday C ve B2 ön kaydı**: C kuralları ve parametreleri (`olcum23_iz.py`, `olcum23_top.py: C_PARAM`), B2 veri süzmesi (`olcum23_b2_veri.py`, `olcum23_top/b2_sicak_sinif.csv`), GT gözden geçirme aracı (`top_gt_gozden.py`, `top_gt_v11_oku.py`), `--gt v11` ölçüm seçeneği |
-| (bu commit) | C ve A+C ölçümü; bağımsız denetimden düzeltmeler: `--gt` sıra hatası, v11 tamlık kaydı, `hiz_b2` anahtarı, montaj betiği; rapor güncellemesi |
+| `b1712fb` | C ve A+C ölçümü; bağımsız denetimden düzeltmeler: `--gt` sıra hatası, v11 tamlık kaydı, `hiz_b2` anahtarı, montaj betiği |
+| `6923c23` | GT aracına 30 görünür kontrol karesi |
+| (bu commit) | B2 için Colab: veri paketi, SHA-256, defter |
 
 Kabul kuralı (özet): bir aday ancak şu iki koşulun ikisini de sağlarsa kabul edilir.
 
@@ -264,6 +266,36 @@ B'nin 3 epoch'luk yarım eğitimi kullanılmıyor. B2 aynı ön kayıtlı ayarla
 
 Eğitim ve ölçüm komutları §8'de. **B2 ve A+B2 henüz ölçülmedi.**
 
+### 4.1 Eğitim yeri: Google Colab
+
+B2 eğitimi yerelde değil Colab'da yapılacak. Ayarlar aynı: yolov8s.pt, imgsz 640, 50 epoch (7 sa kuralı), batch 16, patience 10, seed 0, deterministic, workers 2, cache yok. ultralytics sürümü yereldekiyle aynı: 8.4.175. Torch ve GPU Colab'ınki olacak; bu yüzden sonuç yerel eğitimle bit düzeyinde aynı olmaz. GPU adı, sürümler ve batch, `egitim_bilgi_b2.json` dosyasına yazılıyor. Batch 16'dan değiştirilirse burada raporlanacak. ultralytics zaten nominal batch 64'e gradyan biriktiriyor.
+
+**Veri paketi** (`olcum23_colab_paket.py`; özet `olcum23_top/colab_b2_veri.json`):
+
+- `top_b2.zip`: **32 573 dosya** (data.yaml dahil), **1 960 934 276 bayt** (~1,96 GB). Sıkıştırmasız; veri 1 955 764 062 bayt.
+- SHA-256: `02e57e8890d0943eabc005533d3ef59f8b74559d8193ad0aa8084cbcfa16a3b4`.
+
+| Klasör | Dosya |
+|---|---|
+| `images/train` | 10 485 |
+| `labels/train` | 10 485 |
+| `images/val` | 5644 |
+| `labels/val` | 5644 |
+| `zor/images` | 157 |
+| `zor/labels` | 157 (boş) |
+
+- Yollar zip içinde göreli. `data.yaml`'da `path` yok; ultralytics, yaml'ın bulunduğu klasörü kök sayıyor.
+- Zip yerelde açılıp ultralytics ile tarandı: eğitim 10 642 görüntü (5243 pozitif), doğrulama 5644 (2822 pozitif), bozuk 0.
+
+**Defter:** `colab_egit_b2.ipynb`.
+
+- Drive'ı bağlar; zip'i `/content`'e kopyalayıp SHA-256'sını doğrular ve dosya sayılarını kontrol eder.
+- GPU adını ve sürümleri yazdırır; ultralytics 8.4.175'i kurar.
+- Önce süre ölçümü, sonra tam eğitim yapar. Proje klasörü Drive'da (`MyDrive/futbol_b2/runs/egitim_b2`); ultralytics `last.pt`'yi her epoch sonunda oraya yazar.
+- Bağlantı koparsa bir devam hücresi var. Sonunda `best.pt`, `last.pt`, `results.csv`, `args.yaml` ve `egitim_bilgi_b2.json` Drive'da kalır; `best.pt`'nin SHA-256'sı da yazdırılır.
+
+**Colab MCP** (`googlecolab/colab-mcp`): README'deki yolla kuruldu (`pip install uv`, ardından `uvx git+https://github.com/googlecolab/colab-mcp` yapılandırması, `claude mcp add-json` ile yerel kapsamda). İlk bağlantı 30 sn'lik zaman aşımına takıldı, çünkü paket ilk kez git'ten derleniyordu. Önbellek ısıtılınca `claude mcp list` "Connected" verdi. Araçları bu oturumda yüklenmedi; Claude Code yeniden başlatılınca gelir. README'ye göre sunucu tarayıcıda açık bir Colab oturumuna köprü kuruyor. Bu yüzden eğitim için asıl yol defter.
+
 ## 5. Aday C — yedek top yasağı ve hareketsiz izde pencere dışı geçiş (eğitimsiz, CPU)
 
 Kod: `olcum23_iz.py` (`C` sözlüğü). Parametreler `olcum23_top.py: C_PARAM` içinde, gerekçeleriyle, ölçümden önce `c45d4c1` ile commit'lendi. `top_gt`'de tarama yapılmadı, tek set ölçüldü. C kapalıyken iz tabanla aynı (`--esdeger`: 173 parça, 36 903 kare, 0 fark).
@@ -402,8 +434,11 @@ Arka planda iş başlatılmadı. GPU adımlarını (2–4) ön planda bir termin
 .venv\Scripts\python.exe top_gt_gozden.py
 .venv\Scripts\python.exe top_gt_gozden.py --ozet
 
-# 2) B2 eğitimi (önce ~3 dk süre ölçümü, sonra 50 epoch; önceki hızla ~3 sa)
-.venv\Scripts\python.exe olcum23_egit.py --data C:/Users/gorur/veri/top_parca_v1/data_b2.yaml --ad b2
+# 2) B2 eğitimi: Colab'da colab_egit_b2.ipynb ile (§4.1). Bitince Drive'dan
+#    MyDrive/futbol_b2/runs/egitim_b2/weights/best.pt dosyasını indirip şuraya koy:
+#    runs	op_b\egitim_b2\weightsest.pt   (SHA-256'yı defterin 7. hücresindekiyle karşılaştır)
+#    Yerel eğitim yedeği:
+#    .venv\Scripts\python.exe olcum23_egit.py --data C:/Users/gorur/veri/top_parca_v1/data_b2.yaml --ad b2
 
 # 3) B2 hız ölçümü ve iki maçın taranması (~2-3 sa)
 .venv\Scripts\python.exe olcum23_aday_b_tara.py --model runs/top_b/egitim_b2/weights/best.pt --ad b2 --hiz
