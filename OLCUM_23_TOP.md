@@ -514,7 +514,7 @@ Ham dedektör seviyesi taban, A, C ve A+C'de aynı (Barcelona 45/96, İng–Jap 
 **Yapılmayanlar ve karar bekleyenler:**
 
 - A varsayılan hatta (`events_v2.py`) **alınmadı**. Kabul edildi, ama varsayılan yapılması ayrı karar (`TOP_KABUL_KURALI.md`). Ayrıca A'nın 60 sn yasak bölgesi ve "oyuncusuz" kuralı bu ölçümde denenmiş olmadı (§2.2).
-- B2 / A+B2: ölçüldü ve reddedildi (§4.2).
+- B2 / A+B2: ölçüldü ve reddedildi (§4.2). Sonradan (post hoc), kullanıcı kararıyla ayrı bir kural ön kayda alındı: `TOP_MODEL_SECIM_KURALI.md` (video yüksekliği ≥ 1000 px → B2, aksi halde best.pt; A her iki durumda açık). Bu kural `top_gt`'ye bakılarak kurulduğu için bu ölçümle doğrulanmış sayılmaz; doğrulaması yalnız kilitli olay testinde yapılır. B2'yi ≥ 1000 px'te kullanmak, kabul kuralındaki "reddedilen aday varsayılan yapılmaz" ilkesinden bilinçli bir sapmadır; B2'nin reddi geçerli kalır.
 - GT gözden geçirmesi (v11): tamamlandı (§6.1). Dondurulmuş GT değiştirilmedi; ölçümler bundan sonra v10 ve v11 ile ayrı raporlanacak.
 - Olay testine geçilmedi.
 
