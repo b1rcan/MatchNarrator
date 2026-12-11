@@ -1,0 +1,24 @@
+{
+ "epoch_plan": 50,
+ "sure_sinir_saat": 7.0,
+ "patience": 10,
+ "ayarlar": {
+  "imgsz": 640,
+  "workers": 2,
+  "seed": 0,
+  "deterministic": true,
+  "cache": false,
+  "project": "C:\\Users\\gorur\\Desktop\\futbol-ai-tez\\runs\\top_b",
+  "exist_ok": true,
+  "plots": false,
+  "verbose": false
+ },
+ "batch": 16,
+ "olcum_train_10pct_sn": 30.245892763137817,
+ "olcum_val_sn": 64.62350225448608,
+ "tahmini_epoch_sn": 367.08242988586426,
+ "tahmini_toplam_saat_plan": 5.098367081748115,
+ "epochs": 50,
+ "epoch_dusuruldu": false,
+ "olcum_toplam_sn": 183.72565126419067
+}

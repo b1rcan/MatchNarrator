@@ -1,0 +1,46 @@
+eng_jpn: 1763 ornek kare taranacak
+  100/1763 0.90 kare/sn
+  200/1763 1.20 kare/sn
+  300/1763 1.03 kare/sn
+  400/1763 0.94 kare/sn
+  500/1763 0.89 kare/sn
+  600/1763 0.86 kare/sn
+  700/1763 0.84 kare/sn
+  800/1763 0.82 kare/sn
+  900/1763 0.84 kare/sn
+  1000/1763 0.87 kare/sn
+  1100/1763 0.86 kare/sn
+  1200/1763 0.88 kare/sn
+  1300/1763 0.91 kare/sn
+eng_jpn: 1763 ornek kare taranacak
+  100/1763 1.98 kare/sn
+  200/1763 1.99 kare/sn
+  300/1763 1.94 kare/sn
+  400/1763 1.96 kare/sn
+  500/1763 1.94 kare/sn
+  600/1763 1.94 kare/sn
+  700/1763 1.94 kare/sn
+  800/1763 1.94 kare/sn
+  900/1763 1.97 kare/sn
+  1000/1763 1.97 kare/sn
+  1100/1763 1.98 kare/sn
+  1200/1763 1.98 kare/sn
+  1300/1763 1.99 kare/sn
+  1400/1763 2.00 kare/sn
+  1500/1763 2.02 kare/sn
+  1600/1763 2.02 kare/sn
+  1700/1763 2.02 kare/sn
+eng_jpn {'ornek_kare': 1763, 'aday': 6094, 'sicak_hucre': 39, 'parca': 579}
+barcelona: 1119 ornek kare taranacak
+  100/1119 2.66 kare/sn
+  200/1119 2.65 kare/sn
+  300/1119 2.65 kare/sn
+  400/1119 2.60 kare/sn
+  500/1119 2.64 kare/sn
+  600/1119 2.69 kare/sn
+  700/1119 2.74 kare/sn
+  800/1119 2.78 kare/sn
+  900/1119 2.83 kare/sn
+  1000/1119 2.86 kare/sn
+  1100/1119 2.88 kare/sn
+barcelona {'ornek_kare': 1119, 'aday': 1244, 'sicak_hucre': 3, 'parca': 46}
