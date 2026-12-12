@@ -65,7 +65,14 @@ _ap.add_argument("--teams", default=None, metavar="CSV",
 _ap.add_argument("--top-izi", default=None, metavar="CSV",
                  help="top izi secimlerini (frame,bx,by; interpolasyondan ONCE) bu CSV'den al (analiz.py: Aday A'li iz). "
                       "Verilmezse asagidaki izleme (varsayilan). Parametreler ve sonraki adimlar degismez.")
+_ap.add_argument("--m3-roller", action="store_true",
+                 help="(yalniz --teams ile; analiz.py/M3) rol ve takim tamamen M3'ten: kaleci kendi takimina girer "
+                      "(A_kaleci->A, B_kaleci->B), M3 hakemi sahiplige girmez, K-means ve hakem->oyuncu kurali KAPALI. "
+                      "Olay parametreleri degismez. Verilmezse eski davranis (varsayilan).")
 _args = _ap.parse_args()
+if _args.m3_roller and not _args.teams:
+    _ap.error("--m3-roller yalniz --teams ile kullanilir")
+_M3_ROLLER = bool(_args.m3_roller)
 for _kv in _args.set:
     _k, _, _v = _kv.partition("=")
     if _k not in globals() or not _k.isupper() or _k.startswith("_"):
@@ -306,7 +313,7 @@ fixed_refs = 0
 fit = trk[(trk["cls"] == 0) & (trk["n"] >= 25)]
 if len(fit) < 4:
     fit = trk[trk["cls"] == 0]
-if len(fit) >= 2:
+if len(fit) >= 2 and not _M3_ROLLER:          # --m3-roller: K-means takim ve hakem->oyuncu kurali KAPALI
     criteria = (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 100, 0.1)
     _, labels, centers = cv2.kmeans(fit[["L", "A", "B"]].to_numpy(np.float32), 2, None,
                                     criteria, 10, cv2.KMEANS_PP_CENTERS)
@@ -347,7 +354,7 @@ if len(fit) >= 2:
 
 # --teams: takim etiketini disaridan al (hakem duzeltmesi ve sinif kararlari YUKARIDA oldugu gibi kalir;
 # yalniz zaten oyuncu sayilan izlerin takimi degisir). Kaleci (rol=gk) eskisi gibi takimsiz kalir.
-if _TEAMS_CSV:
+if _TEAMS_CSV and not _M3_ROLLER:
     _sig = pd.read_csv(_TEAMS_CSV).set_index("track_id")
     _chg = _miss = 0
     for _tid in list(team_of):
@@ -359,6 +366,23 @@ if _TEAMS_CSV:
             _miss += 1                                      # CSV'de yok -> eski K-means takimi korunur
     print(f"[--teams] {os.path.basename(_TEAMS_CSV)}: {len(team_of)} oyuncu izinden {_chg} tanesinin takimi degisti, "
           f"{_miss} izde CSV'de yok (eski takim korundu)")
+
+# --m3-roller (analiz.py): sinif = players.csv'deki M3 rolu (0 oyuncu, 1 kaleci, 2 hakem; izler M3 kararinin
+# degistigi yerden bolundugu icin iz icinde tek rol), takim = teams_m3.csv. Kaleci kendi takimina girer;
+# hakem (2) takimsiz kalir ve sahiplige girmez (asagida yalniz sinif 0/1). v2.1 hakem->oyuncu kurali uygulanmaz.
+if _M3_ROLLER:
+    _sig = pd.read_csv(_TEAMS_CSV).set_index("track_id")
+    for tid, row in trk.iterrows():
+        if row["cls"] not in (0, 1):
+            continue
+        if tid not in _sig.index:
+            sys.exit(f"HATA: --m3-roller: iz {tid} (sinif {row['cls']}) {os.path.basename(_TEAMS_CSV)} icinde yok")
+        if (_sig.at[tid, "rol"] == "gk") != (row["cls"] == 1):
+            sys.exit(f"HATA: --m3-roller: iz {tid} sinifi {row['cls']} ile rol '{_sig.at[tid, 'rol']}' tutarsiz")
+        team_of[tid] = int(_sig.at[tid, "team"])
+    _gk = int((trk["cls"] == 1).sum())
+    print(f"[--m3-roller] {os.path.basename(_TEAMS_CSV)}: {len(team_of)} iz takimli ({_gk} kaleci izi dahil), "
+          f"{int((trk['cls'] == 2).sum())} hakem izi sahiplik disi; K-means ve hakem->oyuncu kurali kapali")
 
 # Her izin tum satirlarina tek, tutarli sinif ver (iz icinde sinif titremesini de onler)
 players["class_id"] = players["track_id"].map(trk["cls"]).astype(int)

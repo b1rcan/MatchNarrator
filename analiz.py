@@ -14,8 +14,9 @@ Adimlar (hepsi mevcut, ON KAYITLI parcalar; v2.1 olay motoru parametrelerine DOK
      (degisim noktasindan bolme). Iz, M3 etiketinin degistigi yerlerden alt izlere bolunur; rol -> class_id
      (takim 0, kaleci 1, hakem 2; yanlis_tespit atilir), takim -> teams_m3.csv (--teams).
   3) Top izi: olcum23_iz.top_izi_k + Aday A (olcum23_top.A_PARAM, 471fdd8) -> top_izi.csv (--top-izi).
-  4) events_v2.py --in-dir/--out-dir <klasor> --teams teams_m3.csv --top-izi top_izi.csv -> events.csv
-     -> olaylar.csv (events.csv + takim harfleri).
+  4) events_v2.py --in-dir/--out-dir <klasor> --teams teams_m3.csv --top-izi top_izi.csv --m3-roller -> events.csv
+     -> olaylar.csv (events.csv + takim harfleri). --m3-roller (tutarlilik duzeltmesi, ayar degil): A_kaleci -> A,
+     B_kaleci -> B takimi olarak sahiplige girer; M3 hakemi sahiplik disi; K-means ve v2.1 hakem->oyuncu kurali kapali.
 
 TEST KILIDI: aralik kilitli araliga degerse hicbir sey okunmadan durur (test_kilidi.kilit_kontrol); her kare ayrica
 kare_kilitli ile denetlenir. Kurulum ornek kareleri de ayni denetimden gecer.
@@ -314,19 +315,23 @@ def main():
 
     # ---- 4) olay motoru (v2.1, parametreler degismez)
     komut = [sys.executable, os.path.join(HERE, "events_v2.py"), "--in-dir", cikti, "--out-dir", cikti,
-             "--teams", os.path.join(cikti, "teams_m3.csv"), "--top-izi", os.path.join(cikti, "top_izi.csv")]
+             "--teams", os.path.join(cikti, "teams_m3.csv"), "--top-izi", os.path.join(cikti, "top_izi.csv"), "--m3-roller"]
     log = subprocess.run(komut, capture_output=True, text=True, encoding="utf-8", errors="replace")
     open(os.path.join(cikti, "events_v2_log.txt"), "w", encoding="utf-8").write(log.stdout + log.stderr)
     if log.returncode != 0:
         raise SystemExit(f"HATA: events_v2.py cikis kodu {log.returncode} (bkz. events_v2_log.txt)")
-    # Denetim O1: events_v2'nin hakem kurali (MAX_REF_CONCURRENT) M3'un 'hakem' dedigi izi oyuncuya cevirebilir;
-    # o iz teams_m3.csv'de olmadigi icin K-means takimini alir (numaralari M3'un A=0/B=1'iyle hizali degil).
+    # --m3-roller denetimi: M3'un hakem dedigi hicbir iz oyuncuya donmemeli; teams.csv yalniz M3 takimlarini tasimali
+    # (kaleciler dahil, A=0/B=1).
     fx = pd.read_csv(os.path.join(cikti, "players_fixed.csv"), usecols=["track_id", "class_id"]).groupby("track_id")["class_id"].first()
     m3_hakem = set(izler.loc[izler["m3"] == "hakem", "track_id"])
-    hakem_oyuncu = sorted(int(t) for t in m3_hakem if fx.get(t) == 0)
+    hakem_oyuncu = sorted(int(t) for t in m3_hakem if fx.get(t) in (0, 1))
     if hakem_oyuncu:
-        print(f"UYARI: M3'un hakem dedigi {len(hakem_oyuncu)} iz events_v2 hakem kuraliyla oyuncuya cevrildi ve "
-              f"K-means takimi aldi (bkz. ANALIZ_HATTI.md)", flush=True)
+        raise SystemExit(f"HATA: --m3-roller altinda M3 hakemi {len(hakem_oyuncu)} iz oyuncu sinifinda: {hakem_oyuncu[:10]}")
+    tcsv = pd.read_csv(os.path.join(cikti, "teams.csv")).set_index("track_id")["team"]
+    m3_takim = tk.set_index("track_id")["team"]
+    uyumsuz = [int(t) for t, v in tcsv.items() if m3_takim.get(t) != v]
+    if uyumsuz:
+        raise SystemExit(f"HATA: teams.csv M3 takimlariyla uyusmuyor: {uyumsuz[:10]}")
     ev = pd.read_csv(os.path.join(cikti, "events.csv"))
     takim = pd.read_csv(os.path.join(cikti, "teams.csv")).set_index("track_id")["team"].to_dict()
     harf = lambda t: {0: "A", 1: "B"}.get(takim.get(t), "")                          # noqa: E731
@@ -346,7 +351,8 @@ def main():
         olay_tip={k: int(v) for k, v in ev["tip"].value_counts().items()},
         sure_sn=dict(kare_dongusu=round(sure_kare, 1), toplam=round(time.time() - t_bas, 1)),
         bos_kutu_kare=bos_kutu, m3_taban_degerlendirme=deg_taban, eksik_kurulum_izinli=bool(a.eksik_kurulum),
-        m3_hakem_oyuncuya_cevrilen_iz=hakem_oyuncu,
+        m3_hakem_oyuncuya_cevrilen_iz=hakem_oyuncu, events_v2_m3_roller=True,
+        takimli_kaleci_iz=int((tk["rol"] == "gk").sum()),
         kod_sha256={ad: dosya_sha(os.path.join(HERE, ad)) for ad in ("analiz.py", "events_v2.py", "olcum23_iz.py",
                                                                     "olcum23_top.py", "takim_siniflandirici.py")},
         git=subprocess.run(["git", "-C", HERE, "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip(),

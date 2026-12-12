@@ -8,7 +8,7 @@ Tarih: 2026-12-11 · Dal: `v3-temel`. Bu belge ve kod kilitli olay testinden **�
 .venv\Scripts\python.exe analiz.py <video> --kurulum <kurulum_json> --aralik <bas_sn> <bit_sn> --cikti <klasor>
 ```
 
-Çıktı klasörü boş ya da yok olmalı (`--uzerine` ile üstüne yazılır). Ana çıktı `olaylar.csv`: `events.csv` sütunları + `kimden_takim`, `kime_takim` (A/B; kaleci ve hakem boş). Ayrıca `analiz_bilgi.json` (model, SHA'lar, M3 tabanı, süreler, git) ve ara dosyalar (`players.csv`, `players_ham.csv`, `ball_candidates.csv`, `homography.csv`, `top_izi.csv`, `teams_m3.csv`, `izler_m3.csv`, `events_v2_log.txt`, events_v2'nin kendi çıktıları).
+Çıktı klasörü boş ya da yok olmalı (`--uzerine` ile üstüne yazılır). Ana çıktı `olaylar.csv`: `events.csv` sütunları + `kimden_takim`, `kime_takim` (A/B; kaleciler kendi takımında, 2026-12-12 düzeltmesinden önce boştu). Ayrıca `analiz_bilgi.json` (model, SHA'lar, M3 tabanı, süreler, git) ve ara dosyalar (`players.csv`, `players_ham.csv`, `ball_candidates.csv`, `homography.csv`, `top_izi.csv`, `teams_m3.csv`, `izler_m3.csv`, `events_v2_log.txt`, events_v2'nin kendi çıktıları).
 
 ## Ne yapıyor (hepsi ön kayıtlı parçalar)
 
@@ -20,7 +20,7 @@ Tarih: 2026-12-11 · Dal: `v3-temel`. Bu belge ve kod kilitli olay testinden **�
 | Homografi | `olcum22_top.Homografi` (`saha_kalibrasyon.py` mantığının kopyası) | |
 | Takım/rol: **M3** | `TAKIM_YONTEM_KILIDI.md`: kurulum örneklerinden M1/M2 varyantları; taban LOO ile (eşitlikte liste sırası); kutu başına karar = aynı izin ±2 sn penceresinde `ts.oy_bol` | Kurulum dosyası dondurulmuşsa (`etiket_hash.txt`) hash'i denetlenir. |
 | Top izi + **Aday A** | `olcum23_iz.top_izi_k`, `olcum23_top.a_param` (`471fdd8`) | `top_izi.csv` |
-| Olay motoru (v2.1) | `events_v2.py --in-dir/--out-dir --teams teams_m3.csv --top-izi top_izi.csv` | Parametrelere dokunulmadı. |
+| Olay motoru (v2.1) | `events_v2.py --in-dir/--out-dir --teams teams_m3.csv --top-izi top_izi.csv --m3-roller` | Olay parametrelerine dokunulmadı. `--m3-roller`: aşağıdaki tutarlılık düzeltmesi. |
 
 **M3'ün olay motoruna bağlanışı:**
 
@@ -28,19 +28,19 @@ Tarih: 2026-12-11 · Dal: `v3-temel`. Bu belge ve kod kilitli olay testinden **�
 - Bir izin içinde M3 kararı değişirse iz o noktadan alt izlere bölünür (yeni kimlik = eski × 1000 + parça no; eşleme `izler_m3.csv`).
 - Rol → `class_id`: takım 0, kaleci 1, hakem 2. `yanlis_tespit` kutuları atılır.
 - Takım → `teams_m3.csv` (A = 0, B = 1; kaleciler `rol=gk`). Hakemler CSV'de yok.
-- v2.1 davranışı gereği kaleciler **takımsız**. Kaleciyle ilgili sahiplik değişimleri bu yüzden `DEGISIM (takim belirsiz)` olarak çıkar.
+- ~~v2.1 davranışı gereği kaleciler takımsız~~ → **2026-12-12 tutarlılık düzeltmesi** (`--m3-roller`): A_kaleci → A, B_kaleci → B takımı olarak sahipliğe girer; M3'ün hakem dediği izler sahiplik dışı; K-means ve v2.1 hakem→oyuncu kuralı bu modda kapalı. Aşağıya bakın.
 
 **Bilinen etkileşimler (bağımsız denetimden):**
 
-- **Hakem kuralı M3'ü ezebilir.** events_v2'nin v2.1 hakem kuralı ("bir takım renginde aynı anda > 1,5 hakem → hepsi oyuncu") M3'ün "hakem" dediği izleri oyuncuya çevirebilir. Bu izler `teams_m3.csv`'de olmadığı için K-means takımını alır; K-means numarası M3'ün A=0/B=1 numarasıyla hizalı değildir. v2.1 parametrelerine dokunulmadığı için bu durum engellenmiyor. `analiz.py` böyle izleri sayıp uyarıyor ve `analiz_bilgi.json`'a (`m3_hakem_oyuncuya_cevrilen_iz`) yazıyor. İng–Jap değerlendirmesinde M3'ün oyuncu→hakem karışıklığı 0 olduğu için olasılık düşük; Barcelona'da (A → hakem 11/59) gerçek risk.
+- ~~**Hakem kuralı M3'ü ezebilir.**~~ (2026-12-12'den beri `--m3-roller` ile kapalı; `analiz.py` hakem izi oyuncuya dönerse durur.) events_v2'nin v2.1 hakem kuralı ("bir takım renginde aynı anda > 1,5 hakem → hepsi oyuncu") M3'ün "hakem" dediği izleri oyuncuya çevirebilir. Bu izler `teams_m3.csv`'de olmadığı için K-means takımını alır; K-means numarası M3'ün A=0/B=1 numarasıyla hizalı değildir. v2.1 parametrelerine dokunulmadığı için bu durum engellenmiyor. `analiz.py` böyle izleri sayıp uyarıyor ve `analiz_bilgi.json`'a (`m3_hakem_oyuncuya_cevrilen_iz`) yazıyor. İng–Jap değerlendirmesinde M3'ün oyuncu→hakem karışıklığı 0 olduğu için olasılık düşük; Barcelona'da (A → hakem 11/59) gerçek risk.
 - **İz bölme**, aynı oyuncunun M3 etiketi değişen iki parçasını farklı kimliklere ayırır. Kısa ve yakın parçalar v2.1'in "aynı kişi, ID değişimi" kuralıyla yine birleşebilir; uzak olanlar birleşmez.
-- **Kaleci takımı kullanılmıyor:** M3 kalecinin takımını bilse de v2.1 kalecileri takımsız sayar.
+- ~~**Kaleci takımı kullanılmıyor**~~ (2026-12-12'den beri kullanılıyor: `--m3-roller`).
 - **Aday A'nın oyuncu kutuları:** `.track()` yalnız onaylanmış izlerin, Kalman ile düzeltilmiş kutularını verir. İzleyici bir karede hiç iz döndürmezse kare "oyuncusuz" sayılır. Bu kare sayısı `analiz_bilgi.json`'a (`bos_kutu_kare`) yazılıyor. Etkinin yönü: biraz daha erken iz bırakma.
 - **M3 tabanı her çalıştırmada yeniden hesaplanıyor** (kilit kuralı böyle). Değerlendirmedeki tabandan (`takim_degerlendirme.json`) farklı çıkarsa uyarılıyor ve kayda geçiyor. İng–Jap'ta dört varyant LOO'da eşit; taban liste sırasıyla M1_knn.
 - **Eksik kurulum**, `takim_degerlendir.py`'deki gibi yalnız `--eksik-kurulum` ile kabul ediliyor (Barcelona kurulumu eksik).
 - **Kayıt:** `analiz_bilgi.json` git commit'ini, kirli dosyaları (`git_kirli`) ve hat kodunun SHA-256'larını içeriyor.
 
-**`events_v2.py` değişikliği:** yalnız isteğe bağlı `--top-izi CSV` girdisi eklendi. Top seçimleri (interpolasyondan önce) dışarıdan alınır; doldurma, sahiplik ve olay adımları ile bütün parametreler aynı. Seçenek verilmezse davranış eskisiyle aynı.
+**`events_v2.py` değişiklikleri:** (1) isteğe bağlı `--top-izi CSV` girdisi; (2) isteğe bağlı `--m3-roller` (aşağıda). İlki için: Top seçimleri (interpolasyondan önce) dışarıdan alınır; doldurma, sahiplik ve olay adımları ile bütün parametreler aynı. Seçenek verilmezse davranış eskisiyle aynı.
 
 **Değerlendirmeden farklar (bilinen):**
 
@@ -48,6 +48,21 @@ Tarih: 2026-12-11 · Dal: `v3-temel`. Bu belge ve kod kilitli olay testinden **�
 - OLCUM_23'te A için oyuncu kutuları `olcum23_oyuncu.py` ile `.predict()` sonucundan (saha filtresiz) alınmıştı. Burada `.track()` kutuları (saha filtresiz) kullanılıyor; dedektör ve eşik aynı.
 
 **Anlatım hattı:** spiker, TTS ve video birleştirme betikleri (`spiker_akis.py`, `tts_uret.py`, `video_birlestir.py`) bu dalda (`v3-temel`) yok; `main` dalında. Bu yüzden `analiz.py` `olaylar.csv`'de duruyor. İstenirse ayrı bir iş olarak bu dala alınabilir.
+
+## Tutarlılık düzeltmesi: `--m3-roller` (2026-12-12, ayar değil)
+
+Neden: M3 rolleri ve takımları belirliyor, ama v2.1 olay motoru (a) kalecileri takımsız saydığı için kaleciye/kaleciden geçişleri `DEGISIM (takim belirsiz)` yapıyor, (b) kendi K-means/hakem kuralıyla M3'ün hakem kararını ezebiliyordu. Bu, M3'ü kullanan hattın kendi içinde tutarsızlığı; olay parametresi değil.
+
+`events_v2.py --m3-roller` (yalnız `--teams` ile; `analiz.py` her zaman verir):
+
+- Sınıf = `players.csv`'deki M3 rolü (0 oyuncu, 1 kaleci, 2 hakem). Takım = `teams_m3.csv`; kaleciler dahil (A = 0, B = 1).
+- Hakem (2) takımsız ve sahiplik dışı (sahiplik zaten yalnız sınıf 0/1).
+- K-means takım kümelemesi ve v2.1 hakem→oyuncu kuralı (`REF_KEEP_RATIO`, `MAX_REF_CONCURRENT`) uygulanmaz.
+- Sınıf 0/1 bir iz `teams_m3.csv`'de yoksa ya da kaleci rolü sınıfla uyuşmazsa durur. `analiz.py` sonradan M3 hakemi oyuncu sınıfına dönmüşse veya `teams.csv` M3 takımlarından saparsa durur.
+- Olay parametreleri (`POSS_DIST`, `MIN_RECEIVE_FRAMES` vb.), sahiplik ve olay adımları aynı.
+- Bayrak verilmezse davranış değişmez: duman testi ara dosyalarıyla bayraksız koşu (`--teams --top-izi`) `events.csv`, `ball_track.csv`, `possession.csv`, `teams.csv`, `players_fixed.csv`, `events_adaylar.csv` dosyalarında önceki çıktıyla bayt bayt aynı. v2.1 tabanı (K-means, `--teams` yok) bu koddan hiç geçmez.
+
+`DEGISIM (takim belirsiz)` bu modda yalnız takımı bilinmeyen bir iz kalırsa çıkabilir; sınıf 0/1 izlerin hepsi takımlı olduğundan pratikte çıkmaz.
 
 ## Sınamalar
 
