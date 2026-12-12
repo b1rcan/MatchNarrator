@@ -6,6 +6,9 @@ AMAC
   yari acik) gercek olaylari (pas / top kaybi) insan olarak etiketler. Cikti: gercek_olaylar_engjpn_test.csv
   (sutunlar: zaman,tip,aralik,sec). zaman = video saati m:ss.ss (mutlak; dakika 59'u gecebilir, orn. 60:01.04),
   sec = mutlak video saniyesi (3601.04), aralik = T1/T2. Etiketleme araci (etiketleme.py) ile ayni tanimlar.
+  Ayrica OYUN DISI kesitleri (gol sevinci, sakatlik, uzun duraklama vb.) ayri dosyaya: oyun_disi_engjpn_test.csv
+  (sutunlar: bas_zaman,bit_zaman,aralik,bas_sec,bit_sec; kesit [bas, bit] kapali). bit bos = kesit henuz kapatilmadi
+  (nihai testten once acik kesit kalmamali; TEST_KILIDI_PUANLAMA.md).
 
 TANIMLAR (etiketleme.py ile AYNEN)
   PAS        : alici oyuncunun topa ILK temas ettigi an
@@ -16,7 +19,9 @@ TUSLAR
   bosluk : oynat / duraklat
   p      : PAS
   k      : TOP KAYBI
-  z      : bu aralikta son etiketi geri al
+  z      : bu aralikta son etiketi geri al (yalniz PAS / TOP KAYBI)
+  o      : OYUN DISI baslangic / bitis (ilk basis baslatir, ikinci basis o anda kapatir)
+  x      : bu aralikta son oyun disi kesitini geri al (aciksa acik olani)
   a / d  : 2 sn geri / ileri (aralik disina tasmaz)
   s / f  : yavaslat / hizlandir (0.25x - 2x)
   n / b  : sonraki / onceki aralik (yalniz --aralik hepsi)
@@ -25,15 +30,15 @@ TUSLAR
 
 KULLANIM
   python olay_etiket_test.py --insan-etiketi [--aralik T1|T2|hepsi]
-  python olay_etiket_test.py --ozet            (GUI/video acmadan aralik basina PAS / TOP KAYBI sayilari)
+  python olay_etiket_test.py --ozet            (GUI/video acmadan aralik basina PAS / TOP KAYBI / oyun disi)
 
 KILIT GEREKCESI
   TEST_KILIDI kural 1: kilitli araliklarda OTOMATIK islem (tespit, olcum, kare kaydi) yasaktir.
   Kural 2: nihai testten once etiketler dondurulmalidir; bunun icin etiketi bir INSAN girmelidir.
   Bu arac sistem ciktisi gostermez ve okumaz (model, tespit, events.csv, ball_track, olcum ciktisi, baska
   etiket dosyasi YOK); yalniz cv2 + pandas + test_kilidi kullanir. Ekranda yalniz video karesi, ust bilgi seridi
-  ve tus satiri vardir. Diske kare/goruntu/kucuk resim/log YAZILMAZ; yalniz CSV ve ayni adli .ilerleme.json
-  (son konum) yazilir. Video yolu ve araliklar sabittir (araliklar test_kilidi'nden alinir ve dogrulanir);
+  ve tus satiri vardir. Diske kare/goruntu/kucuk resim/log YAZILMAZ; yalniz iki CSV (olaylar, oyun disi) ve
+  olay CSV'siyle ayni adli .ilerleme.json (son konum) yazilir. Video yolu ve araliklar sabittir (araliklar test_kilidi'nden alinir ve dogrulanir);
   baska video/aralik parametresi kabul edilmez. --insan-etiketi bayragi olmadan calismaz.
 
   Etiketleme bitip CSV commit'lenmeden sistem bu araliklarda calistirilmaz.
@@ -54,6 +59,8 @@ BEKLENEN = [(3600.0, 3780.0), (4800.0, 4980.0)]
 SPEEDS = [0.25, 0.5, 0.75, 1.0, 1.5, 2.0]
 TIPLER = ("PAS", "TOP KAYBI")
 SUTUNLAR = ["zaman", "tip", "aralik", "sec"]
+OUT_OD = os.path.join(HERE, "oyun_disi_engjpn_test.csv")                       # sabit, parametre degil
+SUTUNLAR_OD = ["bas_zaman", "bit_zaman", "aralik", "bas_sec", "bit_sec"]
 
 
 def aralik_tablosu():
@@ -137,6 +144,83 @@ def yukle(yol, tablo):
     return sorted(out, key=lambda x: (x[0], x[1]))
 
 
+def kaydet_od(kesit, yol):
+    """kesit: [(bas, bit|None, aralik)]. Sirali yazar (atomik). bit None -> bos (acik kesit)."""
+    satir = sorted(kesit, key=lambda x: (x[0], x[2]))
+    df = pd.DataFrame(
+        {"bas_zaman": [fmt(b) for b, _, _ in satir], "bit_zaman": ["" if e is None else fmt(e) for _, e, _ in satir],
+         "aralik": [a for _, _, a in satir], "bas_sec": [f"{b:.2f}" for b, _, _ in satir],
+         "bit_sec": ["" if e is None else f"{e:.2f}" for _, e, _ in satir]},
+        columns=SUTUNLAR_OD)
+    tmp = yol + ".tmp"
+    df.to_csv(tmp, index=False)
+    os.replace(tmp, yol)
+
+
+def yukle_od(yol, tablo):
+    """Oyun disi CSV'sini okur ve dogrular; yoksa []. Aralik basina en fazla bir acik kesit, o da en sonda."""
+    if not os.path.exists(yol):
+        return []
+    df = pd.read_csv(yol, dtype=str, keep_default_na=False)
+    if list(df.columns) != SUTUNLAR_OD:
+        raise SystemExit(f"HATA: {yol} sutunlari {SUTUNLAR_OD} olmali, bulunan {list(df.columns)}")
+    out = []
+    for bz, ez, a, bs, es in zip(df["bas_zaman"], df["bit_zaman"], df["aralik"], df["bas_sec"], df["bit_sec"]):
+        b = round(float(bs), 2)
+        if aralik_bul(b, tablo) != a or abs(to_sec(bz) - b) > 0.011:
+            raise SystemExit(f"HATA: oyun disi baslangici {bz} / {bs} gecersiz ({yol})")
+        if (ez == "") != (es == ""):
+            raise SystemExit(f"HATA: oyun disi bitisi yarim: {bz} ({yol})")
+        e = None
+        if es != "":
+            e = round(float(es), 2)
+            lo, hi = tablo[a]
+            if not (b < e <= hi) or abs(to_sec(ez) - e) > 0.011:
+                raise SystemExit(f"HATA: oyun disi bitisi {ez} / {es} gecersiz ({yol})")
+        out.append((b, e, a))
+    out = sorted(out, key=lambda x: (x[0], x[2]))
+    for ad in tablo:
+        ic = [x for x in out if x[2] == ad]
+        aciklar = [x for x in ic if x[1] is None]
+        if len(aciklar) > 1 or (aciklar and ic[-1][1] is not None):
+            raise SystemExit(f"HATA: {ad} araliginda birden fazla ya da sonda olmayan acik oyun disi kesiti ({yol})")
+    return out
+
+
+def od_acik(kesit, aralik):
+    """Aralikta acik (bitisi girilmemis) kesit varsa onu, yoksa None."""
+    return next((x for x in kesit if x[2] == aralik and x[1] is None), None)
+
+
+def od_bas(kesit, t, aralik):
+    """Yeni kesit baslat. Acik kesit varsa ya da t kapali bir kesitin icindeyse None (reddedildi)."""
+    t = round(t, 2)
+    if od_acik(kesit, aralik) or any(x[2] == aralik and x[0] <= t <= x[1] for x in kesit):
+        return None
+    kesit.append((t, None, aralik))
+    return kesit[-1]
+
+
+def od_bit(kesit, t, aralik):
+    """Acik kesiti t'de kapat. t <= baslangic ise None (reddedildi; once ileri sar)."""
+    acik = od_acik(kesit, aralik)
+    t = round(t, 2)
+    if acik is None or t <= acik[0]:
+        return None
+    kesit[kesit.index(acik)] = (acik[0], t, aralik)
+    return (acik[0], t, aralik)
+
+
+def od_geri_al(kesit, aralik):
+    """Aralikta acik kesit varsa onu, yoksa baslangici en buyuk kesiti siler; silineni dondurur."""
+    ic = [x for x in kesit if x[2] == aralik]
+    if not ic:
+        return None
+    son = od_acik(kesit, aralik) or max(ic, key=lambda x: x[0])
+    kesit.remove(son)
+    return son
+
+
 def sayilar(labels, aralik=None):
     sel = [x for x in labels if aralik is None or x[2] == aralik]
     return sum(1 for x in sel if x[1] == "PAS"), sum(1 for x in sel if x[1] == "TOP KAYBI")
@@ -184,17 +268,22 @@ def baslangic_sn(ad, tablo, labels, ilerleme):
     return min(max(a, max(adaylar) - 2), b - 0.1)
 
 
-def ozet_yaz(yol, tablo):
+def ozet_yaz(yol, tablo, yol_od=OUT_OD):
     labels = yukle(yol, tablo)
+    kesit = yukle_od(yol_od, tablo)
     print(f"Dosya: {yol}" + ("" if os.path.exists(yol) else "  (YOK - henuz etiket yok)"))
+    print(f"Dosya: {yol_od}" + ("" if os.path.exists(yol_od) else "  (YOK - oyun disi kesit yok)"))
     for ad, (a, b) in tablo.items():
         p, k = sayilar(labels, ad)
-        print(f"  {ad} [{fmt(a)} - {fmt(b)})  PAS {p}  TOP KAYBI {k}")
+        ic = [x for x in kesit if x[2] == ad]
+        sure = sum(e - s for s, e, _ in ic if e is not None)
+        acik = " | ACIK KESIT VAR (bitis girilmedi)" if od_acik(kesit, ad) else ""
+        print(f"  {ad} [{fmt(a)} - {fmt(b)})  PAS {p}  TOP KAYBI {k}  | oyun disi {len(ic)} kesit, {sure:.1f} sn{acik}")
     p, k = sayilar(labels)
-    print(f"  TOPLAM  PAS {p}  TOP KAYBI {k}")
+    print(f"  TOPLAM  PAS {p}  TOP KAYBI {k}  | oyun disi {len(kesit)} kesit")
 
 
-def gui(tablo, adlar, labels, yol):
+def gui(tablo, adlar, labels, yol, kesit, yol_od):
     """Etiketleme dongusu. Yalniz adlar'daki araliklarin karelerini okur/gosterir (aralik disina tasmaz)."""
     import cv2                                   # yalniz GUI icin; --ozet cv2'ye ihtiyac duymaz
     cap = cv2.VideoCapture(VIDEO)
@@ -222,7 +311,8 @@ def gui(tablo, adlar, labels, yol):
 
     aralik_ac(idx)
     speed_i, playing, flash, flash_left = 1, True, "", 0
-    print("Tuslar: bosluk oynat/duraklat | p PAS | k TOP KAYBI | z geri al | a/d -/+2sn | s/f hiz | n/b aralik | q cik")
+    print("Tuslar: bosluk oynat/duraklat | p PAS | k TOP KAYBI | z geri al | o oyun disi bas/bit | x oyun disi geri al | "
+          "a/d -/+2sn | s/f hiz | n/b aralik | q cik")
     print("PAS = alici ilk temas; TOP KAYBI = rakip ilk temas. Zaman video saatinden alinir.")
     while True:
         ad, bas, bit = state["ad"], state["bas"], state["bit"]
@@ -249,9 +339,11 @@ def gui(tablo, adlar, labels, yol):
         cv2.rectangle(view, (0, 0), (w, 50), (0, 0, 0), -1)
         durum = "OYNATILIYOR" if playing else "DURAKLATILDI"
         n_pas, n_kay = sayilar(labels, ad)
-        cv2.putText(view, f"Video saati {fmt(t)} | {ad} | {durum} {SPEEDS[speed_i]}x | PAS {n_pas}  TOP KAYBI {n_kay}",
-                    (12, 33), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 255), 2)
-        cv2.putText(view, "bosluk:oynat  p:PAS  k:TOP KAYBI  z:geri al  a/d:-/+2sn  s/f:hiz  n/b:aralik  q:cik",
+        acik = od_acik(kesit, ad)
+        od_yazi = f" | OYUN DISI ACIK ({fmt(acik[0])})" if acik else ""
+        cv2.putText(view, f"Video saati {fmt(t)} | {ad} | {durum} {SPEEDS[speed_i]}x | PAS {n_pas}  TOP KAYBI {n_kay}{od_yazi}",
+                    (12, 33), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 165, 255) if acik else (255, 255, 255), 2)
+        cv2.putText(view, "bosluk:oynat p:PAS k:TOP KAYBI z:geri al o:oyun disi bas/bit x:od geri al a/d:-/+2sn s/f:hiz n/b q",
                     (12, h - 15), cv2.FONT_HERSHEY_SIMPLEX, 0.55, (255, 255, 255), 2)
         if flash_left > 0:
             cv2.putText(view, flash, (12, 100), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (0, 255, 255), 3)
@@ -278,6 +370,26 @@ def gui(tablo, adlar, labels, yol):
                 kaydet(labels, yol)
                 flash, flash_left = f"geri alindi: {son[1]} {fmt(son[0])}", 25
                 print(f"  geri alindi: {ad} {fmt(son[0])} {son[1]}")
+        elif key == ord("o"):
+            if od_acik(kesit, ad):
+                k_ = od_bit(kesit, t, ad)
+                msg = f"oyun disi BITTI {fmt(k_[0])} - {fmt(k_[1])}" if k_ else "RED: bitis baslangictan sonra olmali"
+            else:
+                k_ = od_bas(kesit, t, ad)
+                msg = f"oyun disi BASLADI {fmt(t)}" if k_ else "RED: bu an kayitli bir oyun disi kesitinin icinde"
+            if k_:
+                kaydet_od(kesit, yol_od)
+                ilerleme[ad] = t
+                ilerleme_yaz(yol, ilerleme)
+            flash, flash_left = msg, 25
+            print(f"  {ad} {fmt(t)}  {msg}")
+        elif key == ord("x"):
+            son = od_geri_al(kesit, ad)
+            if son:
+                kaydet_od(kesit, yol_od)
+                bit_ = "acik" if son[1] is None else fmt(son[1])
+                flash, flash_left = f"oyun disi geri alindi: {fmt(son[0])} - {bit_}", 25
+                print(f"  oyun disi geri alindi: {ad} {fmt(son[0])} - {bit_}")
         elif key in (ord("a"), ord("d")):
             nf = f + (-2 if key == ord("a") else 2) * int(round(fps))
             nf = min(max(bas, nf), bit - 2)
@@ -324,11 +436,15 @@ def main(argv=None):
     on_kayit_dogrula()
     adlar = list(tablo) if a.aralik == "hepsi" else [a.aralik]
     labels = yukle(OUT, tablo)
-    if labels:
-        print(f"{len(labels)} mevcut etiket yuklendi ({OUT})")
-    gui(tablo, adlar, labels, OUT)
+    kesit = yukle_od(OUT_OD, tablo)
+    if labels or kesit:
+        print(f"{len(labels)} mevcut etiket, {len(kesit)} oyun disi kesit yuklendi")
+    gui(tablo, adlar, labels, OUT, kesit, OUT_OD)
     kaydet(labels, OUT)
-    print(f"Kaydedildi: {OUT} ({len(labels)} etiket)")
+    kaydet_od(kesit, OUT_OD)
+    print(f"Kaydedildi: {OUT} ({len(labels)} etiket), {OUT_OD} ({len(kesit)} oyun disi kesit)")
+    if any(e is None for _, e, _ in kesit):
+        print("UYARI: kapatilmamis oyun disi kesiti var (o ile kapat ya da x ile sil); nihai testten once acik kesit kalmamali")
     ozet_yaz(OUT, tablo)
 
 
