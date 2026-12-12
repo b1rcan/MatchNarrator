@@ -1,0 +1,59 @@
+{
+ "olay": "v21 T1 kosusu baslatildi ve kullanici tarafindan Ctrl+C ile durduruldu (TEST_ONKAYIT_EK1.md)",
+ "neden": "T2 etiketlenmeden donduruldu (daf8d79: T1 40 olay, T2 0 olay)",
+ "tasima": "2026-12-12T14:01:29",
+ "eski_yol": "kilitli_test/v21_T1",
+ "yeni_yol": "kilitli_test_iptal/ek1_v21_T1",
+ "durum_json_ozet": {
+  "sistem": "v21",
+  "aralik_adi": "T1",
+  "durum": "yarim",
+  "deneme": 1,
+  "cikis_kodu": 1,
+  "baslangic": "2026-12-12T13:57:22",
+  "bitis": "2026-12-12T13:59:36",
+  "head": "daf8d7942e28ae2366cdf30e8a4128aad39d4929",
+  "etiket_commit": "daf8d7942e28ae2366cdf30e8a4128aad39d4929",
+  "etiket_sayisi": {
+   "T1": 40,
+   "T2": 0
+  }
+ },
+ "izin_json": {
+  "durum": "kapali",
+  "nonce": null
+ },
+ "dosyalar": [
+  {
+   "ad": "ball_candidates.csv",
+   "bayt": 225114,
+   "degisim": "2026-12-12T13:59:36",
+   "tur": "sistem ciktisi/log (ACILMADI, OKUNMADI)"
+  },
+  {
+   "ad": "durum.json",
+   "bayt": 861,
+   "degisim": "2026-12-12T13:59:36",
+   "tur": "nihai_test meta (okundu)"
+  },
+  {
+   "ad": "izin.json",
+   "bayt": 34,
+   "degisim": "2026-12-12T13:59:36",
+   "tur": "nihai_test meta (okundu)"
+  },
+  {
+   "ad": "log.txt",
+   "bayt": 644,
+   "degisim": "2026-12-12T13:59:36",
+   "tur": "sistem ciktisi/log (ACILMADI, OKUNMADI)"
+  },
+  {
+   "ad": "players.csv",
+   "bayt": 1208381,
+   "degisim": "2026-12-12T13:59:36",
+   "tur": "sistem ciktisi/log (ACILMADI, OKUNMADI)"
+  }
+ ],
+ "not_": "Sistem ciktilari (players.csv, ball_candidates.csv) ve log.txt acilmadi, okunmadi, hash'i alinmadi; yalniz ad/boyut/zaman kaydedildi. Bu ciktilar puanlamada kullanilmaz."
+}

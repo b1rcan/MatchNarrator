@@ -13,14 +13,17 @@ Sistemler (ikisi de parametre degistirmeden):
   v3  : analiz.py (M3 takim/rol + --m3-roller, cozunurluk kurali -> B2, Aday A).
 Cikti: kilitli_test/<sistem>_<aralik>/ (olaylar.csv, durum.json, log.txt, ara dosyalar). Puanlama: puanla_test.py.
 
-P (on kayit commit'i) = TEST_KILIDI_PUANLAMA.md'yi ILK ekleyen commit (sabit; belge sonradan degisirse K1 yakalar).
+P1 (on kayit commit'i) = TEST_ONKAYIT_EK1.md'yi ILK ekleyen commit (sabit; belge sonradan degisirse K1 yakalar).
+TEST_ONKAYIT_EK1.md: ilk dondurma F0 (daf8d79) T2'yi etiketsiz dondurdu; T1 F0'da kilitli kalir, T2 etiketlenip
+etiketler F1'de yeniden dondurulur; iki aralik icin kosular bastan, tek sefer. Puanlama kurali degismedi.
 Kilit acma kosullari (hepsi; biri tutmazsa hicbir kare okunmaz; HER kosudan once yeniden denetlenir):
   K1 P'den HEAD'e kod/veri/on kayit belgesi degismemis (*.py, *.json, *.yaml, *.yml, TEST_KILIDI*.md,
      TOP_MODEL_SECIM_KURALI*.md, ANALIZ_HATTI.md, TAKIM_YONTEM_KILIDI.md; kilitli_test/ haric). Izli dosyalarda
      calisma agaci temiz (kilitli_test/ haric). Kok dizinde izlenmeyen botsort.yaml yok.
-  K2 gercek_olaylar_engjpn_test.csv, oyun_disi_engjpn_test.csv ve TEST_ETIKET_HASH.txt (--dondur tek commit yapar): izli ve
-     degismemis, her biri git gecmisinde TEK commit'te (ayni commit F) ve F, P'nin torunu. Etiketler gecerli
-     (olay_etiket_test dogrulamasi), acik oyun disi kesiti yok, en az 1 olay.
+  K2 gercek_olaylar_engjpn_test.csv, oyun_disi_engjpn_test.csv ve TEST_ETIKET_HASH.txt: izli ve degismemis; her
+     birinin git gecmisi (butun dallar) tam olarak [F1, F0]: F0 ilk dondurma (sabit), F1 --dondur'un ek commit'i ve
+     P1'in torunu. T1 olaylari ve T1 oyun disi kesitleri F0'dakiyle ayni. Etiketler gecerli, acik kesit yok, HER
+     aralikta en az 1 olay. kilitli_test/ altinda P1'den baska bir on kayitla yapilmis kosu yok.
   K3 Hash dosyasi iki CSV'nin SHA-256'sini (LF normalize) tutuyor; onceki kosularin durum.json'larindaki etiket
      SHA'lariyla ayni (butun kosular ayni etiketlerle).
   K4 video ve model agirliklarinin SHA-256'si on kayitli degerlerle ayni; test_kilidi araliklari T1/T2.
@@ -56,9 +59,9 @@ DONMUS = (ETIKET, OYUN_DISI, HASH_DOSYA)
 KLASOR_AD = "kilitli_test"
 KLASOR = os.path.join(HERE, KLASOR_AD)
 PUANLAMA = os.path.join(KLASOR, "puanlama.json")
-ON_KAYIT_BELGE = "TEST_KILIDI_PUANLAMA.md"
-KORUNAN_KALIP = ("*.py", "*.json", "*.yaml", "*.yml", "TEST_KILIDI*.md", "TOP_MODEL_SECIM_KURALI*.md",
-                 "ANALIZ_HATTI.md", "TAKIM_YONTEM_KILIDI.md")
+ON_KAYIT_BELGE = "TEST_ONKAYIT_EK1.md"                # P1; ilk on kayit TEST_KILIDI_PUANLAMA.md (7b11ec8)
+KORUNAN_KALIP = ("*.py", "*.json", "*.yaml", "*.yml", "TEST_KILIDI*.md", "TEST_ONKAYIT*.md",
+                 "TOP_MODEL_SECIM_KURALI*.md", "ANALIZ_HATTI.md", "TAKIM_YONTEM_KILIDI.md")
 ARALIKLAR = {"T1": (3600.0, 3780.0), "T2": (4800.0, 4980.0)}
 SISTEMLER = ("v21", "v3")
 SHA = {                                                             # on kayitli (2026-12-12)
@@ -186,27 +189,38 @@ def kosullar(video_sha=True):
         h.append("K1: calisma agaci temiz degil:\n    " + "\n    ".join(kirli))
     if os.path.exists(os.path.join(HERE, "botsort.yaml")):
         h.append("K1: kok dizinde botsort.yaml var (izleyici ayarini ezebilir)")
-    # K2
+    # K2 (TEST_ONKAYIT_EK1.md: gecmis tam olarak [F1, F0])
+    import olay_etiket_test as oet
     f_commit = set()
     for yol in DONMUS:
         ad = os.path.basename(yol)
         cs = commitleri(ad)
         if not os.path.exists(yol) or not izli_ve_temiz(ad):
             h.append(f"K2: {ad} yok, izli degil ya da degistirilmis")
-        elif len(cs) != 1:
-            h.append(f"K2: {ad} git gecmisinde {len(cs)} commit'te (dondurulmus dosya tek commit'te olmali)")
+        elif len(cs) != 2 or cs[1] != oet.F0:
+            h.append(f"K2: {ad} git gecmisi [F1, F0={oet.F0[:7]}] olmali, bulunan {[c[:7] for c in cs]}")
         else:
             f_commit.add(cs[0])
     if len(f_commit) > 1:
-        h.append("K2: iki etiket CSV'si ve TEST_ETIKET_HASH.txt ayni commit'te degil")
+        h.append("K2: iki etiket CSV'si ve TEST_ETIKET_HASH.txt ayni F1 commit'inde degil")
     elif len(f_commit) == 1 and not torun_mu(p, next(iter(f_commit))):
-        h.append(f"K2: etiketler on kayit commit'inden ({p[:7]}) once ya da onunla birlikte commit'lenmis")
+        h.append(f"K2: etiketler on kayit ekinden ({p[:7]}) once ya da onunla birlikte yeniden dondurulmus")
     bilgi["etiket_commit"] = next(iter(f_commit)) if len(f_commit) == 1 else None
+    bilgi["etiket_commit_f0"] = oet.F0
+    for s_ in SISTEMLER:
+        for t_ in ARALIKLAR:
+            d_ = durum_oku(s_, t_)
+            if d_ and d_.get("on_kayit_commit") != p:
+                h.append(f"K2: kilitli_test/{s_}_{t_} baska bir on kayitla ({str(d_.get('on_kayit_commit'))[:7]}) "
+                         f"yapilmis; P1'den once ya da baska kurguyla. Tasinmali (TEST_ONKAYIT_EK1.md)")
     if os.path.exists(ETIKET) and os.path.exists(OYUN_DISI):
         try:
             olay, kesit = etiketleri_yukle()
-            if not olay:
-                h.append("K2: etiket dosyasinda hic olay yok")
+            for t_ in ARALIKLAR:
+                if not any(x[2] == t_ for x in olay):
+                    h.append(f"K2: {t_} araliginda hic olay etiketi yok")
+            if not oet.t1_degismedi(olay, kesit, oet.aralik_tablosu()):
+                h.append("K2: T1 olaylari ya da T1 oyun disi kesitleri F0'dakinden farkli")
             if any(e is None for _, e, _ in kesit):
                 h.append("K2: kapatilmamis oyun disi kesiti var")
             bilgi["etiket_sayisi"] = {t: sum(1 for x in olay if x[2] == t) for t in ARALIKLAR}
@@ -451,21 +465,25 @@ def calistir(sistemler, araliklar):
 
 
 def dondur():
+    """TEST_ONKAYIT_EK1.md: F0'daki ilk dondurmanin ardindan YALNIZ BIR KEZ yeniden dondurma (F1). T1 F0'dakiyle ayni,
+    her aralikta en az 1 olay; uc dosya tek commit'te."""
     _kilit = surec_kilidi()                                         # noqa: F841
-    if gecmiste_var(os.path.basename(HASH_DOSYA)):
-        raise SystemExit("HATA: TEST_ETIKET_HASH.txt zaten commit'lenmis; etiketler donmus, yeniden dondurulamaz")
+    import olay_etiket_test as oet
+    on_kayit_commit()
+    for y in DONMUS:
+        cs = commitleri(os.path.basename(y))
+        if cs != [oet.F0]:
+            raise SystemExit(f"HATA: {os.path.basename(y)} git gecmisi yalniz F0 ({oet.F0[:7]}) olmali, bulunan "
+                             f"{[c[:7] for c in cs]}. Etiketler yeniden dondurulmus olabilir; ikinci kez dondurulamaz. "
+                             f"('git stash -u' kalintisi da olabilir: git stash list)")
     olay, kesit = etiketleri_yukle()
-    if not olay:
-        raise SystemExit("HATA: etiket dosyasinda hic olay yok")
+    for t in ARALIKLAR:
+        if not any(x[2] == t for x in olay):
+            raise SystemExit(f"HATA: {t} araliginda hic olay etiketi yok; dondurulamaz")
     if any(e is None for _, e, _ in kesit):
         raise SystemExit("HATA: kapatilmamis oyun disi kesiti var (olay_etiket_test.py: o ile kapat ya da x ile sil)")
-    if not os.path.exists(OYUN_DISI):
-        raise SystemExit("HATA: oyun_disi_engjpn_test.csv yok (etiketleme aracini bir kez acip q ile cik)")
-    for y in (ETIKET, OYUN_DISI):
-        if gecmiste_var(os.path.basename(y)):
-            raise SystemExit(f"HATA: {os.path.basename(y)} git gecmisinde (butun dallar) zaten var; dondurulmus "
-                             f"dosyalar tek commit'te olmali. 'git stash -u' kalintisi olabilir: git stash list")
-    on_kayit_commit()
+    if not oet.t1_degismedi(olay, kesit, oet.aralik_tablosu()):
+        raise SystemExit("HATA: T1 olaylari/kesitleri F0'dakinden farkli; dondurulamaz (TEST_ONKAYIT_EK1.md)")
     satir = [f"{sha_lf(y)}  {os.path.basename(y)}" for y in (ETIKET, OYUN_DISI)]
     open(HASH_DOSYA, "w", encoding="utf-8", newline="\n").write("\n".join(satir) + "\n")
     for t in ARALIKLAR:
@@ -474,8 +492,8 @@ def dondur():
     adlar = [os.path.basename(y) for y in DONMUS]
     git("add", "--", *adlar)
     olay_sayi = ", ".join(f"{t} {sum(1 for x in olay if x[2] == t)}" for t in ARALIKLAR)
-    git("commit", "-m", f"Kilitli test etiketleri donduruldu ({olay_sayi} olay, {len(kesit)} oyun disi kesit; "
-                        f"TEST_ETIKET_HASH.txt)", "--", *adlar)            # yalniz bu uc dosya, tek commit
+    git("commit", "-m", f"Kilitli test etiketleri yeniden donduruldu (TEST_ONKAYIT_EK1.md; {olay_sayi} olay, "
+                        f"{len(kesit)} oyun disi kesit; T1 F0 ile ayni)", "--", *adlar)
     print(f"Commit'lendi: {git('rev-parse', '--short', 'HEAD').stdout.strip()} (yalniz {', '.join(adlar)})\n"
           f"Sonra: python nihai_test.py --denetle")
 

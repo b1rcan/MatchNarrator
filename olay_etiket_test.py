@@ -29,7 +29,7 @@ TUSLAR
   Her etiketten sonra CSV kaydedilir; yarida birakip tekrar acarsan kaldigin yerden devam eder.
 
 KULLANIM
-  python olay_etiket_test.py --insan-etiketi [--aralik T1|T2|hepsi]
+  python olay_etiket_test.py --insan-etiketi --aralik T2   (TEST_ONKAYIT_EK1.md: T1 kilitli, yalniz T2)
   python olay_etiket_test.py --ozet            (GUI/video acmadan aralik basina PAS / TOP KAYBI / oyun disi)
 
 KILIT GEREKCESI
@@ -80,35 +80,86 @@ def video_dogrula():
 
 
 ON_KAYIT_KOD = ("analiz.py", "events_v2.py", "TOP_MODEL_SECIM_KURALI.md", "ANALIZ_HATTI.md",
-                "TEST_KILIDI_PUANLAMA.md", "nihai_test.py", "puanla_test.py", "test_kilidi.py", "degerlendir.py")
+                "TEST_KILIDI_PUANLAMA.md", "nihai_test.py", "puanla_test.py", "test_kilidi.py", "degerlendir.py",
+                "TEST_ONKAYIT_EK1.md")
 
 
-def on_kayit_dogrula():
-    """TEST_KILIDI_ETIKET.md / TEST_KILIDI_PUANLAMA.md: etiketlemeden ONCE analiz hatti ve on kayit (kilit acma
-    kosulu + puanlama kurali) commit'li ve degistirilmemis olmali; on kayit commit'inden (P = TEST_KILIDI_PUANLAMA.md'yi
-    ILK ekleyen commit) bu yana kod/veri/on kayit belgesi degismemis olmali (nihai_test.py K1 ile ayni kural).
-    Etiketler dondurulduysa (TEST_ETIKET_HASH.txt varsa) arac acilmaz."""
-    import fnmatch
+# ---- TEST_ONKAYIT_EK1.md: T2 etiketsiz donduruldu (F0); T1 kilitli, yalniz T2 etiketlenir, sonra yeniden dondurulur (F1)
+EK1_BELGE = "TEST_ONKAYIT_EK1.md"
+F0 = "daf8d7942e28ae2366cdf30e8a4128aad39d4929"          # ilk dondurma: T1 40 olay + 2 oyun disi kesit, T2 0
+DONMUS_ADLAR = ("gercek_olaylar_engjpn_test.csv", "oyun_disi_engjpn_test.csv", "TEST_ETIKET_HASH.txt")
+KORUNAN_KALIP = ("*.py", "*.json", "*.yaml", "*.yml", "TEST_KILIDI*.md", "TEST_ONKAYIT*.md",
+                 "TOP_MODEL_SECIM_KURALI*.md", "ANALIZ_HATTI.md", "TAKIM_YONTEM_KILIDI.md")
+SONUC_KLASORU = "kilitli_test/"
+
+
+def _git(*a):
     import subprocess
-    if os.path.exists(os.path.join(HERE, "TEST_ETIKET_HASH.txt")):
-        raise SystemExit("HATA: TEST_ETIKET_HASH.txt var: etiketler dondurulmus, etiketleme araci acilmaz "
-                         "(TEST_KILIDI_PUANLAMA.md). Yalniz --ozet kullanilabilir.")
-    p = subprocess.run(["git", "-C", HERE, "log", "--diff-filter=A", "--format=%H", "--", "TEST_KILIDI_PUANLAMA.md"],
-                       capture_output=True, text=True).stdout.split()
-    if not p:
-        raise SystemExit("HATA: TEST_KILIDI_PUANLAMA.md commit'li degil (on kayit yok)")
-    degisen = subprocess.run(["git", "-c", "core.quotepath=false", "-C", HERE, "diff", "--name-only", p[-1], "HEAD"],
-                             capture_output=True, text=True).stdout.split()
-    kalip = ("*.py", "*.json", "*.yaml", "*.yml", "TEST_KILIDI*.md", "TOP_MODEL_SECIM_KURALI*.md", "ANALIZ_HATTI.md",
-             "TAKIM_YONTEM_KILIDI.md")
-    yasak = [x for x in degisen if not x.startswith("kilitli_test/")
-             and any(fnmatch.fnmatchcase(x.rsplit("/", 1)[-1], k) for k in kalip)]
+    return subprocess.run(["git", "-c", "core.quotepath=false", "-C", HERE, *a], capture_output=True, text=True,
+                          encoding="utf-8", errors="replace")
+
+
+def git_commitleri(ad):
+    """Dosyaya dokunan butun commit'ler (butun dallar), yeniden eskiye."""
+    return [c for c in _git("log", "--all", "--format=%H", "--", ad).stdout.split() if c]
+
+
+def korunan(yol):
+    import fnmatch
+    if yol.startswith(SONUC_KLASORU):
+        return False
+    return any(fnmatch.fnmatchcase(yol.rsplit("/", 1)[-1], k) for k in KORUNAN_KALIP)
+
+
+def ek1_commit():
+    """P1 = TEST_ONKAYIT_EK1.md'yi ILK ekleyen commit (yoksa None)."""
+    p = _git("log", "--diff-filter=A", "--format=%H", "--", EK1_BELGE).stdout.split()
+    return p[-1] if p else None
+
+
+def f0_etiketleri(tablo):
+    """F0'daki (ilk dondurma) iki CSV'yi okur: (olaylar, kesitler)."""
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        yollar = []
+        for ad in DONMUS_ADLAR[:2]:
+            r = _git("show", f"{F0}:{ad}")
+            if r.returncode != 0:
+                raise SystemExit(f"HATA: F0 ({F0[:7]}) icinde {ad} okunamadi")
+            y = os.path.join(d, ad)
+            open(y, "w", encoding="utf-8", newline="").write(r.stdout)
+            yollar.append(y)
+        return yukle(yollar[0], tablo), yukle_od(yollar[1], tablo)
+
+
+def t1_degismedi(labels, kesit, tablo):
+    """T1 olaylari ve T1 oyun disi kesitleri F0'dakiyle birebir ayni mi."""
+    l0, k0 = f0_etiketleri(tablo)
+    return ([x for x in labels if x[2] == "T1"] == [x for x in l0 if x[2] == "T1"]
+            and [x for x in kesit if x[2] == "T1"] == [x for x in k0 if x[2] == "T1"])
+
+
+def on_kayit_dogrula(aralik):
+    """TEST_ONKAYIT_EK1.md: etiketleme yalniz su durumda acilir:
+      - P1 (EK1'i ilk ekleyen commit) var ve P1'den bu yana korunan dosya (kod/veri/on kayit belgesi) degismemis;
+      - etiketler F0'da dondurulmus ve henuz yeniden dondurulmamis (TEST_ETIKET_HASH.txt yalniz F0'da);
+      - yalniz --aralik T2 (T1 kilitli; T1 olaylari ve kesitleri F0'dakiyle ayni kalmali);
+      - ON_KAYIT_KOD commit'li ve degistirilmemis."""
+    p1 = ek1_commit()
+    if p1 is None:
+        raise SystemExit(f"HATA: {EK1_BELGE} commit'li degil (on kayit eki yok)")
+    yasak = [x for x in _git("diff", "--name-only", p1, "HEAD").stdout.split() if korunan(x)]
     if yasak:
-        raise SystemExit(f"HATA: on kayittan ({p[-1][:7]}) sonra degisen kod/veri/belge: {yasak}")
+        raise SystemExit(f"HATA: on kayit ekinden ({p1[:7]}) sonra degisen kod/veri/belge: {yasak}")
+    if aralik != "T2":
+        raise SystemExit("HATA: TEST_ONKAYIT_EK1.md: T1 kilitli (F0'da donmus); yalniz --aralik T2 etiketlenebilir")
+    for ad in DONMUS_ADLAR:
+        if git_commitleri(ad) != [F0]:
+            raise SystemExit(f"HATA: {ad} git gecmisinde yalniz F0'da ({F0[:7]}) olmali; etiketler yeniden "
+                             f"dondurulmus ya da elle commit'lenmis olabilir. Etiketleme araci acilmaz.")
     for ad in ON_KAYIT_KOD:
-        izli = subprocess.run(["git", "-C", HERE, "ls-files", "--error-unmatch", ad], capture_output=True).returncode == 0
-        kirli = subprocess.run(["git", "-C", HERE, "status", "--porcelain", "--", ad],
-                               capture_output=True, text=True).stdout.strip()
+        izli = _git("ls-files", "--error-unmatch", ad).returncode == 0
+        kirli = _git("status", "--porcelain", "--", ad).stdout.strip()
         if not izli or kirli:
             raise SystemExit(f"HATA: {ad} commit'li degil ya da degistirilmis. Etiketlemeden once analiz hatti "
                              f"commit'lenmeli (TEST_KILIDI_ETIKET.md).")
@@ -458,13 +509,17 @@ def main(argv=None):
                          "karelerini yalniz BIR INSANIN gormesi ve etiketlemesi icindir; otomatik islem yasaktir. "
                          "Bkz. TEST_KILIDI_ETIKET.md")
     video_dogrula()
-    on_kayit_dogrula()
-    adlar = list(tablo) if a.aralik == "hepsi" else [a.aralik]
+    on_kayit_dogrula(a.aralik)
+    adlar = [a.aralik]                                   # EK1: yalniz T2; T1 kareleri okunmaz, T1 etiketleri degismez
     labels = yukle(OUT, tablo)
     kesit = yukle_od(OUT_OD, tablo)
+    if not t1_degismedi(labels, kesit, tablo):
+        raise SystemExit("HATA: T1 etiketleri/kesitleri F0'dakinden farkli; etiketleme acilmaz (TEST_ONKAYIT_EK1.md)")
     if labels or kesit:
-        print(f"{len(labels)} mevcut etiket, {len(kesit)} oyun disi kesit yuklendi")
+        print(f"{len(labels)} mevcut etiket, {len(kesit)} oyun disi kesit yuklendi (T1 kilitli, yalniz T2 acik)")
     gui(tablo, adlar, labels, OUT, kesit, OUT_OD)
+    if not t1_degismedi(labels, kesit, tablo):           # gui yalniz T2'ye yazar; yine de kaydetmeden once denetle
+        raise SystemExit("HATA: T1 etiketleri degismis gorunuyor; kaydedilmedi (TEST_ONKAYIT_EK1.md)")
     kaydet(labels, OUT)
     kaydet_od(kesit, OUT_OD)
     print(f"Kaydedildi: {OUT} ({len(labels)} etiket), {OUT_OD} ({len(kesit)} oyun disi kesit)")
