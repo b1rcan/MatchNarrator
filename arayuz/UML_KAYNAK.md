@@ -1,7 +1,7 @@
 # Arayuz ekranlari - UML kaynak listesi
 
 Calistirma: `.venv\Scripts\python.exe -m streamlit run arayuz/app.py --server.headless true --server.port 8501`
-Giris: `arayuz/app.py` (st.navigation, 3 sayfa) -> `arayuz/sayfalar/{izleme,olaylar,olcumler}.py`; ortak yardimcilar `arayuz/ortak.py` (JSON okuma, demo-cizelge eslestirme, VTT). Proje koku `Path(__file__).resolve().parents[1]`.
+Giris: `arayuz/app.py` (st.navigation, 5 sayfa) -> `arayuz/sayfalar/{izleme,olaylar,olcumler,analiz,sahiplik}.py`; ortak yardimcilar `arayuz/ortak.py` (JSON okuma, demo-cizelge eslestirme, VTT). Proje koku `Path(__file__).resolve().parents[1]`.
 
 ## 1. Anlatimli Izleme (`sayfalar/izleme.py`, arka plan sureci `uretim.py`)
 Girdiler (yan panel; varsayilanlar `ortak.VARSAYILAN`, her sayfada `ortak.varsayilanlar()` ile session_state'e yazilir):
@@ -40,3 +40,12 @@ Okur: `olaylar_zengin.json`, `config_takimlar.json`, secili demonun `video_birle
 Girdi yok (salt okunur). Bilesenler: F1 tablosu, TTS gecikme tablosu, kapsama tablosu, kabul/atilan tablosu; dosya yoksa st.info "Olcum bulunamadi".
 Betik tetiklemez.
 Okur: `olcum_ozet.json` (F1; OLCUM_09 / OLCUM_11 kaynakli), `tts_uret_*_log.json`, `piper_olcum.json`, `tts_olcum.json`, `anlatim_zaman_cizelgesi*_ozet.json`, `video_birlestir_*_log.json`. Yazmaz.
+
+## 4. Video yukle ve analiz et (`sayfalar/analiz.py`, arka plan isi `analiz_is.py`)
+Girdiler: video kaynagi radio {Klasorden sec, Dosya yukle}; Video selectbox / file_uploader; Kurulum selectbox (`olcum_setleri/kurulum_*.json`); Bas, Bit (sn; varsayilan 1200, 1210); `--eksik-kurulum` checkbox; `--anlatim` checkbox (`analiz.py --help`'te yoksa devre disi); Baslat; Iptal (durum panelinde, calisirken); sonuc icin Analiz selectbox; olay tablosu satir secimi.
+Tetikledigi betik: `analiz.py` (arka planda, `arayuz_calisma/analiz/<etiket>/`). Ayrinti ve sahiplik tanimi: `ANALIZ_VE_SAHIPLIK_EKRANLARI.md`.
+Okur: `analiz.py --help`, kurulum json, `<cikti>/{olaylar.csv, meta.json, possession.csv, teams.csv, analiz_bilgi.json, anlatim/anlatimli.mp4}`. Yazar: yalniz `arayuz_calisma/` altina.
+
+## 5. Analiz ciktisi ve sahiplik (`sayfalar/sahiplik.py`)
+Girdiler: cikti klasoru selectbox (possession.csv + meta.json iceren) ya da yol; Gosterilecek radio {Topa sahip olma, Olaylar + video + sahiplik}; kayan pencere kaydirgaci.
+Betik tetiklemez (ham aralik kesiti icin istege bagli ffmpeg, `arayuz_calisma/kesitler/`). Secilen klasore yazmaz.

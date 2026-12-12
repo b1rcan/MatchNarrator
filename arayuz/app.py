@@ -18,5 +18,7 @@ sayfalar = [
     st.Page(str(AD / "sayfalar" / "izleme.py"), title="Anlatimli Izleme", url_path="izleme", default=True),
     st.Page(str(AD / "sayfalar" / "olaylar.py"), title="Olaylar", url_path="olaylar"),
     st.Page(str(AD / "sayfalar" / "olcumler.py"), title="Olcumler", url_path="olcumler"),
+    st.Page(str(AD / "sayfalar" / "analiz.py"), title="Video yukle ve analiz et", url_path="analiz"),
+    st.Page(str(AD / "sayfalar" / "sahiplik.py"), title="Analiz ciktisi ve sahiplik", url_path="sahiplik"),
 ]
 st.navigation(sayfalar).run()
