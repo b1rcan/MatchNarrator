@@ -1,0 +1,35 @@
+{
+ "kural": "olgu_kontrol.YON_GENIS (g_yon); yalin 'kanat' bolge adi serbest, 'sol/sağ kanat' yasak",
+ "ozet": {
+  "demo_piper_1_00_3_00_v2.mp4": {
+   "cumle": 18,
+   "yon_ihlali": 0,
+   "olay_cumlesi": 15,
+   "olay_kelimesi_ilk3": 1
+  },
+  "demo_piper_korumali_1_00_3_00.mp4": {
+   "cumle": 18,
+   "yon_ihlali": 1,
+   "olay_cumlesi": 15,
+   "olay_kelimesi_ilk3": 1
+  },
+  "demo_piper_hizali_1_00_3_00.mp4": {
+   "cumle": 18,
+   "yon_ihlali": 0,
+   "olay_cumlesi": 15,
+   "olay_kelimesi_ilk3": 1
+  }
+ },
+ "ihlaller": [
+  {
+   "demo": "demo_piper_korumali_1_00_3_00.mp4",
+   "cizelge": "anlatim_zaman_cizelgesi_piper_korumali.json",
+   "id": "v18",
+   "kaynak": "llm_gemma3:4b",
+   "metin": "Espanyol topu yaklaşık 24 metre ilerletmiş gibi duruyor.",
+   "eslesen": [
+    "ilerletmiş"
+   ]
+  }
+ ]
+}

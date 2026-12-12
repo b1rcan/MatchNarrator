@@ -1,0 +1,7 @@
+# TTS ortami (C:\Users\gorur\tts_venv, proje disinda): Python 3.12.10
+# torch/torchaudio CUDA 12.4 wheel: pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124   (yerel surum: +cu124)
+chatterbox-tts==0.1.7
+torch==2.6.0
+torchaudio==2.6.0
+soundfile==0.14.0
+numpy==1.26.4

@@ -1,0 +1,30 @@
+{
+ "bas": 540.0,
+ "bit": 720.0,
+ "kaynak_segment": "veri_540_720",
+ "mod": "sablon",
+ "sablon_surumu": "v3",
+ "gecikme": 0.2,
+ "grup_zaman": "son",
+ "olaylar": "olaylar_zengin_540_720_kod_genel.json",
+ "pencere_ozeti_sayisi": 18,
+ "min_ara": 4.0,
+ "cumle_sayisi": 23,
+ "tur_dagilimi": {
+  "olay": 12,
+  "olay_grup": 6,
+  "pencere": 5
+ },
+ "olay_sayisi": 28,
+ "temsil_edilen_olay": 25,
+ "kapsama": 0.893,
+ "olay_basina_cumle": 0.643,
+ "cumle_olay_farki_ort_sn": 0.27,
+ "cumle_olay_farki_maks_sn": 1.28,
+ "min_aralik_sn": 4.0,
+ "min_ara_ihlali": 0,
+ "kaynak_dagilimi": {
+  "sablon_v3": 23
+ },
+ "llm": null
+}

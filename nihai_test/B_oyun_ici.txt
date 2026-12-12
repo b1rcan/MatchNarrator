@@ -1,0 +1,37 @@
+Aralik 9:00.00-12:00.00 | tol +/-1.0 sn | etiket 32 | tahmin 19 (aralik disi 0 yok sayildi)
+     grup  TP  FP  FN     P     R    F1  F1_CI95_alt  F1_CI95_ust
+    GENEL  13   6  19 0.684 0.406 0.510        0.348        0.667
+      PAS  12   2  14 0.857 0.462 0.600        0.400        0.756
+TOP KAYBI   1   4   5 0.200 0.167 0.182        0.000        0.462
+(F1_CI95: TP/FP/FN birimleri yerine koyarak 1000x bootstrap, yuzdelik %95 araligi)
+Isaretli zaman farki (tahmin-gercek, n=13): medyan -0.28 | ort -0.32 | std 0.15 | mutlak ort 0.32 sn
+Tip karisikligi (4): [('11:14.56', 'PAS', 'TOP KAYBI', '11:14.36'), ('10:59.04', 'PAS', 'TOP KAYBI', '10:58.68'), ('11:51.16', 'PAS', 'TOP KAYBI', '11:51.72'), ('11:15.80', 'PAS', 'TOP KAYBI', '11:16.60')]
+Haric tutulan aralik(lar) [[543.24, 617.28]]: 9 tahmin degerlendirme disi: [('9:14.24', 'PAS'), ('9:19.08', 'PAS'), ('9:31.68', 'PAS'), ('9:37.12', 'TOP KAYBI'), ('9:39.60', 'PAS'), ('9:41.64', 'PAS'), ('9:51.00', 'PAS'), ('9:53.80', 'PAS'), ('10:02.76', 'TOP KAYBI')] | aralikta etiket: []
+
+FN:
+  9:02.24  PAS        
+  9:02.48  PAS        
+  10:22.84  PAS        
+  10:27.28  TOP KAYBI  
+  10:36.36  TOP KAYBI  
+  10:53.76  PAS        
+  10:59.04  PAS        
+  11:09.68  PAS        
+  11:11.36  PAS        
+  11:12.92  PAS        
+  11:14.56  PAS        
+  11:15.80  PAS        
+  11:20.32  PAS        
+  11:37.76  TOP KAYBI  
+  11:39.32  PAS        
+  11:43.08  PAS        
+  11:46.52  TOP KAYBI  
+  11:51.16  PAS        
+  11:55.84  TOP KAYBI  
+FP:
+  10:18.88  PAS        1914->2312  
+  10:58.68  TOP KAYBI  2875->2817  
+  11:14.36  TOP KAYBI  2686->4109  
+  11:16.60  TOP KAYBI  4109->2665  
+  11:41.20  PAS        3836->4837  
+  11:51.72  TOP KAYBI  5236->5277  

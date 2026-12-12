@@ -1,0 +1,62 @@
+{
+ "klasor": "veri_540_720",
+ "aralik_sn": [
+  540.0,
+  720.0
+ ],
+ "kare": 4500,
+ "not_": "Etiket yok: F1/dogruluk hesaplanmadi.",
+ "olay": {
+  "toplam": 28,
+  "PAS": 21,
+  "TOP KAYBI": 7,
+  "dakika_basina": 9.3
+ },
+ "top": {
+  "tespit_edilen_kare_yuzde": 53.1,
+  "doldurma_sonrasi_bilinen_yuzde": 68.3,
+  "ball_track_detected_yuzde": 53.1,
+  "ball_track_konum_bilinen_yuzde": 68.3,
+  "oyuncuda_kare_yuzde": 25.9
+ },
+ "homografi": {
+  "kare": 4500,
+  "durum_1_yuzde": 100.0,
+  "gecerli_yuzde": 100.0,
+  "ort_hata_m_durum1": 0.42
+ },
+ "takim": {
+  "iz": {
+   "A": 1142,
+   "B": 365
+  },
+  "renk": {
+   "A": [
+    "Espanyol",
+    "sari",
+    "#c7bc4b"
+   ],
+   "B": [
+    "Barcelona",
+    "karisik/soluk (ad guvenilmez)",
+    "#7e6b61"
+   ]
+  },
+  "olay_kimden": {
+   "Espanyol|PAS": 7,
+   "Espanyol|TOP KAYBI": 4,
+   "Barcelona|PAS": 14,
+   "Barcelona|TOP KAYBI": 3
+  }
+ },
+ "hat_sureleri_sn": {
+  "extract_v2": 361,
+  "saha_kalibrasyon": 449,
+  "events_v2": 3,
+  "toplam": 813,
+  "durum": "TAMAMLANDI"
+ },
+ "zengin_olay": 28,
+ "konum_null_olay": 0,
+ "guven_top_tespit": 24
+}

@@ -1,0 +1,512 @@
+[
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 540,
+  "bitis_sn": 550,
+  "zaman": "9:00-9:10",
+  "olay_idleri": [],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 26,
+    "sahiplik_orani": 0.722
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 10,
+    "sahiplik_orani": 0.278
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 44.4,
+  "en_cok_topu_tutan": "Espanyol"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 550,
+  "bitis_sn": 560,
+  "zaman": "9:10-9:20",
+  "olay_idleri": [
+   "veri_540_720_13856",
+   "veri_540_720_13977"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 2,
+    "top_kaybi": 0,
+    "sahiplik_kare": 56,
+    "sahiplik_orani": 1.0
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 0,
+    "sahiplik_orani": 0.0
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 100.0,
+  "en_cok_topu_tutan": "Espanyol"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 560,
+  "bitis_sn": 570,
+  "zaman": "9:20-9:30",
+  "olay_idleri": [],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 31,
+    "sahiplik_orani": 1.0
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 0,
+    "sahiplik_orani": 0.0
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 100.0,
+  "en_cok_topu_tutan": "Espanyol"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 570,
+  "bitis_sn": 580,
+  "zaman": "9:30-9:40",
+  "olay_idleri": [
+   "veri_540_720_14292",
+   "veri_540_720_14428",
+   "veri_540_720_14490"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 1,
+    "top_kaybi": 1,
+    "sahiplik_kare": 17,
+    "sahiplik_orani": 0.288
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 1,
+    "top_kaybi": 0,
+    "sahiplik_kare": 42,
+    "sahiplik_orani": 0.712
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 42.4,
+  "en_cok_topu_tutan": "Barcelona"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 580,
+  "bitis_sn": 590,
+  "zaman": "9:40-9:50",
+  "olay_idleri": [
+   "veri_540_720_14541"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 0,
+    "sahiplik_orani": 0.0
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 1,
+    "top_kaybi": 0,
+    "sahiplik_kare": 123,
+    "sahiplik_orani": 1.0
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 100.0,
+  "en_cok_topu_tutan": "Barcelona"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 590,
+  "bitis_sn": 600,
+  "zaman": "9:50-10:00",
+  "olay_idleri": [
+   "veri_540_720_14775",
+   "veri_540_720_14845"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 42,
+    "sahiplik_orani": 0.545
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 2,
+    "top_kaybi": 0,
+    "sahiplik_kare": 35,
+    "sahiplik_orani": 0.455
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 9.1,
+  "en_cok_topu_tutan": "dengeli"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 600,
+  "bitis_sn": 610,
+  "zaman": "10:00-10:10",
+  "olay_idleri": [
+   "veri_540_720_15069"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 51,
+    "sahiplik_orani": 0.895
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 0,
+    "top_kaybi": 1,
+    "sahiplik_kare": 6,
+    "sahiplik_orani": 0.105
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 78.9,
+  "en_cok_topu_tutan": "Espanyol"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 610,
+  "bitis_sn": 620,
+  "zaman": "10:10-10:20",
+  "olay_idleri": [
+   "veri_540_720_15455",
+   "veri_540_720_15472"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 2,
+    "top_kaybi": 0,
+    "sahiplik_kare": 18,
+    "sahiplik_orani": 1.0
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 0,
+    "sahiplik_orani": 0.0
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 100.0,
+  "en_cok_topu_tutan": "Espanyol"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 620,
+  "bitis_sn": 630,
+  "zaman": "10:20-10:30",
+  "olay_idleri": [
+   "veri_540_720_15502",
+   "veri_540_720_15736"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 1,
+    "top_kaybi": 0,
+    "sahiplik_kare": 44,
+    "sahiplik_orani": 0.478
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 0,
+    "top_kaybi": 1,
+    "sahiplik_kare": 48,
+    "sahiplik_orani": 0.522
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 4.3,
+  "en_cok_topu_tutan": "dengeli"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 630,
+  "bitis_sn": 640,
+  "zaman": "10:30-10:40",
+  "olay_idleri": [],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 18,
+    "sahiplik_orani": 0.857
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 3,
+    "sahiplik_orani": 0.143
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 71.4,
+  "en_cok_topu_tutan": "Espanyol"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 640,
+  "bitis_sn": 650,
+  "zaman": "10:40-10:50",
+  "olay_idleri": [],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 0,
+    "sahiplik_orani": null
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 0,
+    "sahiplik_orani": null
+   }
+  },
+  "sahiplik_kaynagi": null,
+  "en_cok_topu_tutan": null,
+  "fark_puan": null
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 650,
+  "bitis_sn": 660,
+  "zaman": "10:50-11:00",
+  "olay_idleri": [
+   "veri_540_720_16467"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 1,
+    "sahiplik_kare": 2,
+    "sahiplik_orani": 0.057
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 33,
+    "sahiplik_orani": 0.943
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 88.6,
+  "en_cok_topu_tutan": "Barcelona"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 660,
+  "bitis_sn": 670,
+  "zaman": "11:00-11:10",
+  "olay_idleri": [
+   "veri_540_720_16607",
+   "veri_540_720_16692"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 0,
+    "sahiplik_orani": 0.0
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 2,
+    "top_kaybi": 0,
+    "sahiplik_kare": 105,
+    "sahiplik_orani": 1.0
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 100.0,
+  "en_cok_topu_tutan": "Barcelona"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 670,
+  "bitis_sn": 680,
+  "zaman": "11:10-11:20",
+  "olay_idleri": [
+   "veri_540_720_16859",
+   "veri_540_720_16915"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 1,
+    "sahiplik_kare": 8,
+    "sahiplik_orani": 0.127
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 0,
+    "top_kaybi": 1,
+    "sahiplik_kare": 55,
+    "sahiplik_orani": 0.873
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 74.6,
+  "en_cok_topu_tutan": "Barcelona"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 680,
+  "bitis_sn": 690,
+  "zaman": "11:20-11:30",
+  "olay_idleri": [
+   "veri_540_720_17120",
+   "veri_540_720_17157"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 0,
+    "sahiplik_orani": 0.0
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 2,
+    "top_kaybi": 0,
+    "sahiplik_kare": 137,
+    "sahiplik_orani": 1.0
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 100.0,
+  "en_cok_topu_tutan": "Barcelona"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 690,
+  "bitis_sn": 700,
+  "zaman": "11:30-11:40",
+  "olay_idleri": [
+   "veri_540_720_17285",
+   "veri_540_720_17344",
+   "veri_540_720_17417"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 1,
+    "sahiplik_orani": 0.014
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 3,
+    "top_kaybi": 0,
+    "sahiplik_kare": 70,
+    "sahiplik_orani": 0.986
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 97.2,
+  "en_cok_topu_tutan": "Barcelona"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 700,
+  "bitis_sn": 710,
+  "zaman": "11:40-11:50",
+  "olay_idleri": [
+   "veri_540_720_17530",
+   "veri_540_720_17540"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 0,
+    "top_kaybi": 0,
+    "sahiplik_kare": 66,
+    "sahiplik_orani": 0.688
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 2,
+    "top_kaybi": 0,
+    "sahiplik_kare": 30,
+    "sahiplik_orani": 0.312
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 37.5,
+  "en_cok_topu_tutan": "Espanyol"
+ },
+ {
+  "kaynak": "veri_540_720",
+  "baslangic_sn": 710,
+  "bitis_sn": 720,
+  "zaman": "11:50-12:00",
+  "olay_idleri": [
+   "veri_540_720_17793",
+   "veri_540_720_17830",
+   "veri_540_720_17952"
+  ],
+  "takimlar": {
+   "A": {
+    "ad": "Espanyol",
+    "pas": 1,
+    "top_kaybi": 1,
+    "sahiplik_kare": 49,
+    "sahiplik_orani": 0.563
+   },
+   "B": {
+    "ad": "Barcelona",
+    "pas": 1,
+    "top_kaybi": 0,
+    "sahiplik_kare": 38,
+    "sahiplik_orani": 0.437
+   }
+  },
+  "sahiplik_kaynagi": "possession.csv kare orani",
+  "fark_puan": 12.6,
+  "en_cok_topu_tutan": "Espanyol"
+ }
+]

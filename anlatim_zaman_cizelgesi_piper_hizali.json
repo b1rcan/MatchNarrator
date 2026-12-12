@@ -1,0 +1,299 @@
+[
+ {
+  "t_sn": 67.48,
+  "metin": "Barcelona art arda 2 pas yapmış gibi görünüyor.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v01",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "ana_60_360_1616",
+   "ana_60_360_1667"
+  ],
+  "olay_t_sn": 66.68,
+  "konusma_metni": "Barselona art arda iki pas yapmış gibi görünüyor.",
+  "sure_sn": 3.332,
+  "wav": "tts_cikti_piper_hizali/001.wav",
+  "uretim_sn": 0.147
+ },
+ {
+  "t_sn": 71.48,
+  "metin": "Barcelona topu arkadaşına aktarmış gibi görünüyor.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PAS",
+  "id": "v02",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "ana_60_360_1729"
+  ],
+  "olay_t_sn": 69.16,
+  "konusma_metni": "Barselona topu arkadaşına aktarmış gibi görünüyor.",
+  "sure_sn": 3.332,
+  "wav": "tts_cikti_piper_hizali/002.wav",
+  "uretim_sn": 0.093
+ },
+ {
+  "t_sn": 77.08,
+  "metin": "Top Espanyol oyuncusuna geçmiş gibi duruyor.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "TOP KAYBI",
+  "id": "v03",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "ana_60_360_1907"
+  ],
+  "olay_t_sn": 76.28,
+  "konusma_metni": "Top Espanyol oyuncusuna geçmiş gibi duruyor.",
+  "sure_sn": 2.902,
+  "wav": "tts_cikti_piper_hizali/003.wav",
+  "uretim_sn": 0.078
+ },
+ {
+  "t_sn": 81.8,
+  "metin": "Barcelona orta alanda, kanat tarafında topu kazanmış gibi görünüyor.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "TOP KAYBI",
+  "id": "v04",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "ana_60_360_2025"
+  ],
+  "olay_t_sn": 81.0,
+  "konusma_metni": "Barselona orta alanda, kanat tarafında topu kazanmış gibi görünüyor.",
+  "sure_sn": 4.319,
+  "wav": "tts_cikti_piper_hizali/004.wav",
+  "uretim_sn": 0.128
+ },
+ {
+  "t_sn": 91.16,
+  "metin": "Barcelona oyunu sahanın uç bölgelerinden birinde sürdürüyor gibi görünüyor.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PAS",
+  "id": "v05",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "ana_60_360_2259"
+  ],
+  "olay_t_sn": 90.36,
+  "konusma_metni": "Barselona oyunu sahanın uç bölgelerinden birinde sürdürüyor gibi görünüyor.",
+  "sure_sn": 4.656,
+  "wav": "tts_cikti_piper_hizali/005.wav",
+  "uretim_sn": 0.41
+ },
+ {
+  "t_sn": 103.0,
+  "metin": "Barcelona topu 2 pasla dolaştırıyor gibi görünüyor.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v06",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "ana_60_360_2476",
+   "ana_60_360_2555"
+  ],
+  "olay_t_sn": 102.2,
+  "konusma_metni": "Barselona topu iki pasla dolaştırıyor gibi görünüyor.",
+  "sure_sn": 3.495,
+  "wav": "tts_cikti_piper_hizali/006.wav",
+  "uretim_sn": 0.452
+ },
+ {
+  "t_sn": 108.48,
+  "metin": "Kısa sürede 2 pas görüldü, top Barcelona oyuncularında gibi.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v07",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "ana_60_360_2627",
+   "ana_60_360_2692"
+  ],
+  "olay_t_sn": 107.68,
+  "konusma_metni": "Kısa sürede iki pas görüldü, top Barselona oyuncularında gibi.",
+  "sure_sn": 3.982,
+  "wav": "tts_cikti_piper_hizali/007.wav",
+  "uretim_sn": 0.376
+ },
+ {
+  "t_sn": 113.32,
+  "metin": "Barcelona orta alanda, kanat tarafında 2 pas yapmış gibi duruyor.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v08",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "ana_60_360_2751",
+   "ana_60_360_2813"
+  ],
+  "olay_t_sn": 112.52,
+  "konusma_metni": "Barselona orta alanda, kanat tarafında iki pas yapmış gibi duruyor.",
+  "sure_sn": 4.226,
+  "wav": "tts_cikti_piper_hizali/008.wav",
+  "uretim_sn": 0.408
+ },
+ {
+  "t_sn": 122.76,
+  "metin": "Barcelona art arda 3 pas yapmış gibi görünüyor.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v09",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "ana_60_360_2968",
+   "ana_60_360_2991",
+   "ana_60_360_3049"
+  ],
+  "olay_t_sn": 121.96,
+  "konusma_metni": "Barselona art arda üç pas yapmış gibi görünüyor.",
+  "sure_sn": 3.309,
+  "wav": "tts_cikti_piper_hizali/009.wav",
+  "uretim_sn": 0.332
+ },
+ {
+  "t_sn": 126.76,
+  "metin": "Barcelona topu 2 pasla dolaştırıyor gibi görünüyor.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v10",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "ana_60_360_3076",
+   "ana_60_360_3137"
+  ],
+  "olay_t_sn": 125.48,
+  "konusma_metni": "Barselona topu iki pasla dolaştırıyor gibi görünüyor.",
+  "sure_sn": 3.495,
+  "wav": "tts_cikti_piper_hizali/010.wav",
+  "uretim_sn": 0.329
+ },
+ {
+  "t_sn": 131.4,
+  "metin": "Pasla top Barcelona oyuncusunun ayağına gitmiş gibi.",
+  "kaynak": "sablon_uretildi",
+  "olay_tipi": "PAS",
+  "id": "v11",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "ana_60_360_3265"
+  ],
+  "olay_t_sn": 130.6,
+  "konusma_metni": "Pasla top Barselona oyuncusunun ayağına gitmiş gibi.",
+  "sure_sn": 3.413,
+  "wav": "tts_cikti_piper_hizali/011.wav",
+  "uretim_sn": 0.342
+ },
+ {
+  "t_sn": 140.8,
+  "metin": "Son on saniyede topa daha çok Barcelona sahip olmuş gibi görünüyor.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v12",
+  "tur": "pencere",
+  "kaynak_olay_ids": [
+   "ana_60_360_3265"
+  ],
+  "olay_t_sn": null,
+  "konusma_metni": "Son on saniyede topa daha çok Barselona sahip olmuş gibi görünüyor.",
+  "sure_sn": 4.365,
+  "wav": "tts_cikti_piper_hizali/012.wav",
+  "uretim_sn": 0.483
+ },
+ {
+  "t_sn": 147.72,
+  "metin": "Kısa sürede 2 pas görüldü, top Barcelona oyuncularında gibi.",
+  "kaynak": "sablon_uretildi",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v13",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "ana_60_360_3635",
+   "ana_60_360_3673"
+  ],
+  "olay_t_sn": 146.92,
+  "konusma_metni": "Kısa sürede iki pas görüldü, top Barselona oyuncularında gibi.",
+  "sure_sn": 3.982,
+  "wav": "tts_cikti_piper_hizali/013.wav",
+  "uretim_sn": 0.377
+ },
+ {
+  "t_sn": 151.8,
+  "metin": "Bu bölümde top ağırlıklı olarak Barcelona tarafında gibi.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v14",
+  "tur": "pencere",
+  "kaynak_olay_ids": [
+   "ana_60_360_3635",
+   "ana_60_360_3673"
+  ],
+  "olay_t_sn": null,
+  "konusma_metni": "Bu bölümde top ağırlıklı olarak Barselona tarafında gibi.",
+  "sure_sn": 3.506,
+  "wav": "tts_cikti_piper_hizali/014.wav",
+  "uretim_sn": 0.393
+ },
+ {
+  "t_sn": 157.8,
+  "metin": "Barcelona topu arkadaşına aktarmış gibi görünüyor.",
+  "kaynak": "sablon_uretildi",
+  "olay_tipi": "PAS",
+  "id": "v15",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "ana_60_360_3925"
+  ],
+  "olay_t_sn": 157.0,
+  "konusma_metni": "Barselona topu arkadaşına aktarmış gibi görünüyor.",
+  "sure_sn": 3.332,
+  "wav": "tts_cikti_piper_hizali/015.wav",
+  "uretim_sn": 0.342
+ },
+ {
+  "t_sn": 161.8,
+  "metin": "Son on saniyede Barcelona 1 pas, Espanyol 0 pas yaptı.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v16",
+  "tur": "pencere",
+  "kaynak_olay_ids": [
+   "ana_60_360_3925"
+  ],
+  "olay_t_sn": null,
+  "konusma_metni": "Son on saniyede Barselona bir pas, Espanyol sıfır pas yaptı.",
+  "sure_sn": 4.214,
+  "wav": "tts_cikti_piper_hizali/016.wav",
+  "uretim_sn": 0.4
+ },
+ {
+  "t_sn": 169.84,
+  "metin": "Barcelona sahanın ortasında pas yapmış gibi görünüyor.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PAS",
+  "id": "v17",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "ana_60_360_4226"
+  ],
+  "olay_t_sn": 169.04,
+  "konusma_metni": "Barselona sahanın ortasında pas yapmış gibi görünüyor.",
+  "sure_sn": 3.541,
+  "wav": "tts_cikti_piper_hizali/017.wav",
+  "uretim_sn": 0.398
+ },
+ {
+  "t_sn": 178.8,
+  "metin": "Espanyol topu yaklaşık 24 metre taşımış gibi duruyor.",
+  "kaynak": "sablon_v2_json",
+  "olay_tipi": "PAS",
+  "id": "v18",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "ana_60_360_4450"
+  ],
+  "olay_t_sn": 178.0,
+  "konusma_metni": "Espanyol topu yaklaşık yirmi dört metre taşımış gibi duruyor.",
+  "sure_sn": 3.82,
+  "wav": "tts_cikti_piper_hizali/018.wav",
+  "uretim_sn": 0.373
+ }
+]

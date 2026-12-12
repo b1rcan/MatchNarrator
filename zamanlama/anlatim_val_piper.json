@@ -1,0 +1,86 @@
+[
+ {
+  "t_sn": 370.8,
+  "metin": "Son on saniyede topa daha çok Barcelona sahip olmuş gibi görünüyor.",
+  "kaynak": "sablon_uretildi",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v01",
+  "tur": "pencere",
+  "kaynak_olay_ids": [],
+  "olay_t_sn": null,
+  "sure_sn": 4.377,
+  "wav": "zamanlama/wav_val/001.wav"
+ },
+ {
+  "t_sn": 376.96,
+  "metin": "Espanyol topu kaybetmiş gibi görünüyor, Barcelona topu aldı.",
+  "kaynak": "sablon_uretildi",
+  "olay_tipi": "TOP KAYBI",
+  "id": "v02",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "veri_360_540_9404"
+  ],
+  "olay_t_sn": 376.16,
+  "sure_sn": 3.982,
+  "wav": "zamanlama/wav_val/002.wav"
+ },
+ {
+  "t_sn": 383.08,
+  "metin": "Top Barcelona oyuncusuna geçmiş gibi duruyor.",
+  "kaynak": "sablon_uretildi",
+  "olay_tipi": "TOP KAYBI",
+  "id": "v03",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "veri_360_540_9557"
+  ],
+  "olay_t_sn": 382.28,
+  "sure_sn": 2.798,
+  "wav": "zamanlama/wav_val/003.wav"
+ },
+ {
+  "t_sn": 390.8,
+  "metin": "Bu bölümde top ağırlıklı olarak Barcelona tarafında gibi.",
+  "kaynak": "sablon_uretildi",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v04",
+  "tur": "pencere",
+  "kaynak_olay_ids": [
+   "veri_360_540_9557",
+   "veri_360_540_9614"
+  ],
+  "olay_t_sn": null,
+  "sure_sn": 3.529,
+  "wav": "zamanlama/wav_val/004.wav"
+ },
+ {
+  "t_sn": 403.04,
+  "metin": "Barcelona topu yaklaşık 20 metre taşımış gibi duruyor.",
+  "kaynak": "sablon_uretildi",
+  "olay_tipi": "PAS",
+  "id": "v05",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "veri_360_540_10056"
+  ],
+  "olay_t_sn": 402.24,
+  "sure_sn": 3.68,
+  "wav": "zamanlama/wav_val/005.wav"
+ },
+ {
+  "t_sn": 413.6,
+  "metin": "Barcelona art arda 2 pas yapmış gibi görünüyor.",
+  "kaynak": "sablon_uretildi",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v06",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "veri_360_540_10259",
+   "veri_360_540_10320"
+  ],
+  "olay_t_sn": 412.8,
+  "sure_sn": 3.402,
+  "wav": "zamanlama/wav_val/006.wav"
+ }
+]

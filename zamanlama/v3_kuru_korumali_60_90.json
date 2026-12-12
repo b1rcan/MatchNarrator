@@ -1,0 +1,55 @@
+[
+ {
+  "t_sn": 67.48,
+  "metin": "2 pas art arda, Barcelona yapmış gibi görünüyor.",
+  "kaynak": "sablon_v3_geri_donus",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v01",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "ana_60_360_1616",
+   "ana_60_360_1667"
+  ],
+  "olay_t_sn": 66.68,
+  "sablon_surumu": "v3"
+ },
+ {
+  "t_sn": 71.48,
+  "metin": "Pas, Barcelona topu takım arkadaşına aktarmış gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PAS",
+  "id": "v02",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "ana_60_360_1729"
+  ],
+  "olay_t_sn": 69.16,
+  "sablon_surumu": "v3"
+ },
+ {
+  "t_sn": 77.08,
+  "metin": "Top kaybı, top Espanyol oyuncusuna geçmiş gibi duruyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "TOP KAYBI",
+  "id": "v03",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "ana_60_360_1907"
+  ],
+  "olay_t_sn": 76.28,
+  "sablon_surumu": "v3"
+ },
+ {
+  "t_sn": 81.8,
+  "metin": "Top kaybı, Barcelona orta alanda, kanat tarafında topu elde etmiş gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "TOP KAYBI",
+  "id": "v04",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "ana_60_360_2025"
+  ],
+  "olay_t_sn": 81.0,
+  "sablon_surumu": "v3"
+ }
+]

@@ -1,0 +1,166 @@
+{
+ "backend": "chatterbox",
+ "python": "C:\\Users\\gorur\\tts_venv\\Scripts\\python.exe",
+ "model": "ChatterboxMultilingualTTS tr (varsayilan ses)",
+ "sample_rate": 24000,
+ "girdi": "anlatim_zaman_cizelgesi.json",
+ "cumle": 18,
+ "yukleme_sn": 46.97,
+ "uretim_ort_sn": 10.898,
+ "uretim_ort_ilk_haric_sn": 10.67,
+ "uretim_maks_sn": 16.082,
+ "uretim_toplam_sn": 196.16,
+ "ses_toplam_sn": 73.6,
+ "rtf_ort": 2.665,
+ "tepe_ram_mib": 4928.6,
+ "gpu_once_mib": 0,
+ "gpu_model_yuklu_mib": 3181,
+ "gpu_tepe_mib": 3635,
+ "gpu_sonra_mib": 3635,
+ "cumleler": [
+  {
+   "no": 1,
+   "id": "v01",
+   "uretim_sn": 14.765,
+   "sure_sn": 3.64,
+   "rtf": 4.056,
+   "gpu_mib": 3435
+  },
+  {
+   "no": 2,
+   "id": "v02",
+   "uretim_sn": 8.681,
+   "sure_sn": 3.04,
+   "rtf": 2.856,
+   "gpu_mib": 3435
+  },
+  {
+   "no": 3,
+   "id": "v03",
+   "uretim_sn": 7.921,
+   "sure_sn": 2.8,
+   "rtf": 2.829,
+   "gpu_mib": 3435
+  },
+  {
+   "no": 4,
+   "id": "v04",
+   "uretim_sn": 7.794,
+   "sure_sn": 4.08,
+   "rtf": 1.91,
+   "gpu_mib": 3475
+  },
+  {
+   "no": 5,
+   "id": "v05",
+   "uretim_sn": 10.652,
+   "sure_sn": 4.92,
+   "rtf": 2.165,
+   "gpu_mib": 3487
+  },
+  {
+   "no": 6,
+   "id": "v06",
+   "uretim_sn": 11.117,
+   "sure_sn": 3.64,
+   "rtf": 3.054,
+   "gpu_mib": 3487
+  },
+  {
+   "no": 7,
+   "id": "v07",
+   "uretim_sn": 12.283,
+   "sure_sn": 5.44,
+   "rtf": 2.258,
+   "gpu_mib": 3587
+  },
+  {
+   "no": 8,
+   "id": "v08",
+   "uretim_sn": 8.548,
+   "sure_sn": 3.96,
+   "rtf": 2.159,
+   "gpu_mib": 3587
+  },
+  {
+   "no": 9,
+   "id": "v09",
+   "uretim_sn": 7.416,
+   "sure_sn": 2.8,
+   "rtf": 2.649,
+   "gpu_mib": 3587
+  },
+  {
+   "no": 10,
+   "id": "v10",
+   "uretim_sn": 9.273,
+   "sure_sn": 3.64,
+   "rtf": 2.548,
+   "gpu_mib": 3587
+  },
+  {
+   "no": 11,
+   "id": "v11",
+   "uretim_sn": 7.769,
+   "sure_sn": 2.88,
+   "rtf": 2.698,
+   "gpu_mib": 3587
+  },
+  {
+   "no": 12,
+   "id": "v12",
+   "uretim_sn": 13.726,
+   "sure_sn": 5.88,
+   "rtf": 2.334,
+   "gpu_mib": 3635
+  },
+  {
+   "no": 13,
+   "id": "v13",
+   "uretim_sn": 13.21,
+   "sure_sn": 5.44,
+   "rtf": 2.428,
+   "gpu_mib": 3635
+  },
+  {
+   "no": 14,
+   "id": "v14",
+   "uretim_sn": 16.082,
+   "sure_sn": 4.88,
+   "rtf": 3.295,
+   "gpu_mib": 3635
+  },
+  {
+   "no": 15,
+   "id": "v15",
+   "uretim_sn": 9.634,
+   "sure_sn": 3.04,
+   "rtf": 3.169,
+   "gpu_mib": 3635
+  },
+  {
+   "no": 16,
+   "id": "v16",
+   "uretim_sn": 11.987,
+   "sure_sn": 4.88,
+   "rtf": 2.456,
+   "gpu_mib": 3635
+  },
+  {
+   "no": 17,
+   "id": "v17",
+   "uretim_sn": 12.191,
+   "sure_sn": 4.32,
+   "rtf": 2.822,
+   "gpu_mib": 3635
+  },
+  {
+   "no": 18,
+   "id": "v18",
+   "uretim_sn": 13.113,
+   "sure_sn": 4.32,
+   "rtf": 3.035,
+   "gpu_mib": 3635
+  }
+ ]
+}

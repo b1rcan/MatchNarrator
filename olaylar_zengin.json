@@ -1,0 +1,6527 @@
+[
+ {
+  "id": "ana_60_360_1616",
+  "kaynak": "ana_60_360",
+  "kare": 1616,
+  "zaman_sn": 64.64,
+  "zaman": "1:04",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 1,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 50.48,
+   "y": 42.31
+  },
+  "konum_bitis_m": {
+   "x": 56.39,
+   "y": 55.36
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 14.3,
+  "yon_x": "+x",
+  "dx_m": 5.9,
+  "dy_m": 13.0,
+  "top_hizi_ms": 6.3,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.04,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 48.0,
+    "kime": 51.0
+   },
+   "yeni_sahip_seri_kare": 4,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_1667",
+  "kaynak": "ana_60_360",
+  "kare": 1667,
+  "zaman_sn": 66.68,
+  "zaman": "1:06",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 1,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 56.72,
+   "y": 55.68
+  },
+  "konum_bitis_m": {
+   "x": 52.54,
+   "y": 42.42
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 13.9,
+  "yon_x": "-x",
+  "dx_m": -4.2,
+  "dy_m": -13.3,
+  "top_hizi_ms": 6.5,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.92,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 50.0,
+    "kime": 46.0
+   },
+   "yeni_sahip_seri_kare": 5,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_1729",
+  "kaynak": "ana_60_360",
+  "kare": 1729,
+  "zaman_sn": 69.16,
+  "zaman": "1:09",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 8,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 54.07,
+   "y": 37.27
+  },
+  "konum_bitis_m": {
+   "x": 61.1,
+   "y": 19.35
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 19.3,
+  "yon_x": "+x",
+  "dx_m": 7.0,
+  "dy_m": -17.9,
+  "top_hizi_ms": 15.8,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.12,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 37.0,
+    "kime": 32.0
+   },
+   "yeni_sahip_seri_kare": 7,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_1907",
+  "kaynak": "ana_60_360",
+  "kare": 1907,
+  "zaman_sn": 76.28,
+  "zaman": "1:16",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 392,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 505,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 76.34,
+   "y": 18.39
+  },
+  "konum_bitis_m": {
+   "x": 87.13,
+   "y": 20.37
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 11.0,
+  "yon_x": "+x",
+  "dx_m": 10.8,
+  "dy_m": 2.0,
+  "top_hizi_ms": 4.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.68,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 28.0,
+    "kime": 29.0
+   },
+   "yeni_sahip_seri_kare": 10,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_1969",
+  "kaynak": "ana_60_360",
+  "kare": 1969,
+  "zaman_sn": 78.76,
+  "zaman": "1:18",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 505,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 476,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 87.08,
+   "y": 20.4
+  },
+  "konum_bitis_m": {
+   "x": 90.69,
+   "y": 6.09
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 14.8,
+  "yon_x": "+x",
+  "dx_m": 3.6,
+  "dy_m": -14.3,
+  "top_hizi_ms": 6.3,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.12,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 31.0,
+    "kime": 27.0
+   },
+   "yeni_sahip_seri_kare": 22,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_2025",
+  "kaynak": "ana_60_360",
+  "kare": 2025,
+  "zaman_sn": 81.0,
+  "zaman": "1:21",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 476,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 597,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 90.83,
+   "y": 3.02
+  },
+  "konum_bitis_m": {
+   "x": 54.4,
+   "y": 8.7
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 36.9,
+  "yon_x": "-x",
+  "dx_m": -36.4,
+  "dy_m": 5.7,
+  "top_hizi_ms": 25.3,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.4,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 27.0,
+    "kime": 28.0
+   },
+   "yeni_sahip_seri_kare": 7,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_2060",
+  "kaynak": "ana_60_360",
+  "kare": 2060,
+  "zaman_sn": 82.4,
+  "zaman": "1:22",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 597,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 768,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 54.88,
+   "y": 8.03
+  },
+  "konum_bitis_m": {
+   "x": 62.42,
+   "y": 4.03
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 8.5,
+  "yon_x": "+x",
+  "dx_m": 7.5,
+  "dy_m": -4.0,
+  "top_hizi_ms": 6.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.16,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 26.0,
+    "kime": 26.0
+   },
+   "yeni_sahip_seri_kare": 4,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_2071",
+  "kaynak": "ana_60_360",
+  "kare": 2071,
+  "zaman_sn": 82.84,
+  "zaman": "1:22",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 768,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 843,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 61.88,
+   "y": 3.99
+  },
+  "konum_bitis_m": {
+   "x": 57.62,
+   "y": 9.47
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 6.9,
+  "yon_x": "-x",
+  "dx_m": -4.3,
+  "dy_m": 5.5,
+  "top_hizi_ms": 17.0,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.32,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 28.0,
+    "kime": 39.0
+   },
+   "yeni_sahip_seri_kare": 7,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_2259",
+  "kaynak": "ana_60_360",
+  "kare": 2259,
+  "zaman_sn": 90.36,
+  "zaman": "1:30",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 597,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 38.03,
+   "y": 3.74
+  },
+  "konum_bitis_m": {
+   "x": 34.42,
+   "y": 24.26
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 20.8,
+  "yon_x": "-x",
+  "dx_m": -3.6,
+  "dy_m": 20.5,
+  "top_hizi_ms": 8.3,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.32,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "dusuk_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 31.0,
+    "kime": 34.0
+   },
+   "yeni_sahip_seri_kare": 27,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_2476",
+  "kaynak": "ana_60_360",
+  "kare": 2476,
+  "zaman_sn": 99.04,
+  "zaman": "1:39",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 597,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 48.91,
+   "y": 28.45
+  },
+  "konum_bitis_m": {
+   "x": 53.47,
+   "y": 12.55
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 16.5,
+  "yon_x": "+x",
+  "dx_m": 4.6,
+  "dy_m": -15.9,
+  "top_hizi_ms": 14.5,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.04,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 32.0,
+    "kime": 30.0
+   },
+   "yeni_sahip_seri_kare": 41,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_2555",
+  "kaynak": "ana_60_360",
+  "kare": 2555,
+  "zaman_sn": 102.2,
+  "zaman": "1:42",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 597,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 1047,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 56.36,
+   "y": 13.05
+  },
+  "konum_bitis_m": {
+   "x": 65.48,
+   "y": 11.67
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 9.2,
+  "yon_x": "+x",
+  "dx_m": 9.1,
+  "dy_m": -1.4,
+  "top_hizi_ms": 8.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.96,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 35.0,
+    "kime": 29.0
+   },
+   "yeni_sahip_seri_kare": 5,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_2627",
+  "kaynak": "ana_60_360",
+  "kare": 2627,
+  "zaman_sn": 105.08,
+  "zaman": "1:45",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 1047,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 61.35,
+   "y": 11.43
+  },
+  "konum_bitis_m": {
+   "x": 49.3,
+   "y": 27.81
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 20.3,
+  "yon_x": "-x",
+  "dx_m": -12.0,
+  "dy_m": 16.4,
+  "top_hizi_ms": 9.6,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.96,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 23.0,
+    "kime": 34.0
+   },
+   "yeni_sahip_seri_kare": 6,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_2692",
+  "kaynak": "ana_60_360",
+  "kare": 2692,
+  "zaman_sn": 107.68,
+  "zaman": "1:47",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 601,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 50.28,
+   "y": 30.84
+  },
+  "konum_bitis_m": {
+   "x": 51.36,
+   "y": 50.91
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 20.1,
+  "yon_x": "+x",
+  "dx_m": 1.1,
+  "dy_m": 20.1,
+  "top_hizi_ms": 14.5,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.28,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 35.0,
+    "kime": 49.0
+   },
+   "yeni_sahip_seri_kare": 14,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_2751",
+  "kaynak": "ana_60_360",
+  "kare": 2751,
+  "zaman_sn": 110.04,
+  "zaman": "1:50",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 601,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 51.13,
+   "y": 51.2
+  },
+  "konum_bitis_m": {
+   "x": 49.59,
+   "y": 39.24
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 12.1,
+  "yon_x": "-x",
+  "dx_m": -1.5,
+  "dy_m": -12.0,
+  "top_hizi_ms": 10.6,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.0,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 52.0,
+    "kime": 44.0
+   },
+   "yeni_sahip_seri_kare": 12,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_2813",
+  "kaynak": "ana_60_360",
+  "kare": 2813,
+  "zaman_sn": 112.52,
+  "zaman": "1:52",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 12,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 50.53,
+   "y": 35.6
+  },
+  "konum_bitis_m": {
+   "x": 67.28,
+   "y": 52.71
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 23.9,
+  "yon_x": "+x",
+  "dx_m": 16.7,
+  "dy_m": 17.1,
+  "top_hizi_ms": 18.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.24,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 37.0,
+    "kime": 45.0
+   },
+   "yeni_sahip_seri_kare": 22,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_2968",
+  "kaynak": "ana_60_360",
+  "kare": 2968,
+  "zaman_sn": 118.72,
+  "zaman": "1:58",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 12,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 601,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 66.19,
+   "y": 57.69
+  },
+  "konum_bitis_m": {
+   "x": 61.09,
+   "y": 59.28
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 5.3,
+  "yon_x": "-x",
+  "dx_m": -5.1,
+  "dy_m": 1.6,
+  "top_hizi_ms": 19.2,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.2,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 45.0,
+    "kime": 49.0
+   },
+   "yeni_sahip_seri_kare": 10,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_2991",
+  "kaynak": "ana_60_360",
+  "kare": 2991,
+  "zaman_sn": 119.64,
+  "zaman": "1:59",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 601,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 12,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 61.39,
+   "y": 58.87
+  },
+  "konum_bitis_m": {
+   "x": 65.81,
+   "y": 58.39
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 4.5,
+  "yon_x": "+x",
+  "dx_m": 4.4,
+  "dy_m": -0.5,
+  "top_hizi_ms": 5.3,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.56,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 45.0,
+    "kime": 47.0
+   },
+   "yeni_sahip_seri_kare": 6,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_3049",
+  "kaynak": "ana_60_360",
+  "kare": 3049,
+  "zaman_sn": 121.96,
+  "zaman": "2:01",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 12,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 1047,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 65.78,
+   "y": 58.47
+  },
+  "konum_bitis_m": {
+   "x": 60.09,
+   "y": 42.36
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 17.1,
+  "yon_x": "-x",
+  "dx_m": -5.7,
+  "dy_m": -16.1,
+  "top_hizi_ms": 7.4,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.12,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 47.0,
+    "kime": 38.0
+   },
+   "yeni_sahip_seri_kare": 6,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_3076",
+  "kaynak": "ana_60_360",
+  "kare": 3076,
+  "zaman_sn": 123.04,
+  "zaman": "2:03",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 1047,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 60.1,
+   "y": 43.14
+  },
+  "konum_bitis_m": {
+   "x": 51.11,
+   "y": 48.84
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 10.7,
+  "yon_x": "-x",
+  "dx_m": -9.0,
+  "dy_m": 5.7,
+  "top_hizi_ms": 10.4,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.88,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 38.0,
+    "kime": 46.0
+   },
+   "yeni_sahip_seri_kare": 12,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_3137",
+  "kaynak": "ana_60_360",
+  "kare": 3137,
+  "zaman_sn": 125.48,
+  "zaman": "2:05",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 1511,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 51.5,
+   "y": 49.42
+  },
+  "konum_bitis_m": {
+   "x": 54.92,
+   "y": 23.3
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 26.3,
+  "yon_x": "+x",
+  "dx_m": 3.4,
+  "dy_m": -26.1,
+  "top_hizi_ms": 12.4,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.0,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 47.0,
+    "kime": 36.0
+   },
+   "yeni_sahip_seri_kare": 19,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_3265",
+  "kaynak": "ana_60_360",
+  "kare": 3265,
+  "zaman_sn": 130.6,
+  "zaman": "2:10",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 1511,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 1342,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 56.37,
+   "y": 15.96
+  },
+  "konum_bitis_m": {
+   "x": 51.24,
+   "y": 29.7
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 14.7,
+  "yon_x": "-x",
+  "dx_m": -5.1,
+  "dy_m": 13.7,
+  "top_hizi_ms": 7.7,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.72,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 33.0,
+    "kime": 35.0
+   },
+   "yeni_sahip_seri_kare": 4,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_3635",
+  "kaynak": "ana_60_360",
+  "kare": 3635,
+  "zaman_sn": 145.4,
+  "zaman": "2:25",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 7,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 2857,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": null,
+  "konum_bitis_m": {
+   "x": 65.43,
+   "y": 65.67
+  },
+  "konum_saha_icinde": {
+   "baslangic": null,
+   "bitis": true
+  },
+  "mesafe_m": null,
+  "yon_x": null,
+  "dx_m": null,
+  "dy_m": null,
+  "top_hizi_ms": 3.5,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.68,
+  "bolge_baslangic": null,
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": null,
+    "kime": 61.0
+   },
+   "yeni_sahip_seri_kare": 4,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_3673",
+  "kaynak": "ana_60_360",
+  "kare": 3673,
+  "zaman_sn": 146.92,
+  "zaman": "2:26",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 2857,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 65.45,
+   "y": 65.74
+  },
+  "konum_bitis_m": {
+   "x": 56.74,
+   "y": 43.87
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 23.5,
+  "yon_x": "-x",
+  "dx_m": -8.7,
+  "dy_m": -21.9,
+  "top_hizi_ms": 15.7,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.4,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 61.0,
+    "kime": 41.0
+   },
+   "yeni_sahip_seri_kare": 12,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_3925",
+  "kaynak": "ana_60_360",
+  "kare": 3925,
+  "zaman_sn": 157.0,
+  "zaman": "2:37",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 1018,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 1511,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 63.29,
+   "y": 11.3
+  },
+  "konum_bitis_m": {
+   "x": 49.28,
+   "y": 14.68
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 14.4,
+  "yon_x": "-x",
+  "dx_m": -14.0,
+  "dy_m": 3.4,
+  "top_hizi_ms": 8.7,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.48,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 26.0,
+    "kime": 31.0
+   },
+   "yeni_sahip_seri_kare": 12,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_4226",
+  "kaynak": "ana_60_360",
+  "kare": 4226,
+  "zaman_sn": 169.04,
+  "zaman": "2:49",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 1511,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 49.68,
+   "y": 22.43
+  },
+  "konum_bitis_m": {
+   "x": 53.14,
+   "y": 40.16
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 18.1,
+  "yon_x": "+x",
+  "dx_m": 3.5,
+  "dy_m": 17.7,
+  "top_hizi_ms": 11.2,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.48,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 37.0,
+    "kime": 44.0
+   },
+   "yeni_sahip_seri_kare": 29,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_4450",
+  "kaynak": "ana_60_360",
+  "kare": 4450,
+  "zaman_sn": 178.0,
+  "zaman": "2:58",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 3839,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 3894,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 82.79,
+   "y": 28.69
+  },
+  "konum_bitis_m": {
+   "x": 59.51,
+   "y": 33.41
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 23.8,
+  "yon_x": "-x",
+  "dx_m": -23.3,
+  "dy_m": 4.7,
+  "top_hizi_ms": 8.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.76,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 43.0,
+    "kime": 42.0
+   },
+   "yeni_sahip_seri_kare": 15,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_4535",
+  "kaynak": "ana_60_360",
+  "kare": 4535,
+  "zaman_sn": 181.4,
+  "zaman": "3:01",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 3894,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 2694,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 57.25,
+   "y": 36.28
+  },
+  "konum_bitis_m": {
+   "x": 58.32,
+   "y": 45.12
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 8.9,
+  "yon_x": "+x",
+  "dx_m": 1.1,
+  "dy_m": 8.8,
+  "top_hizi_ms": 2.7,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.76,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 43.0,
+    "kime": 37.0
+   },
+   "yeni_sahip_seri_kare": 14,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_4584",
+  "kaynak": "ana_60_360",
+  "kare": 4584,
+  "zaman_sn": 183.36,
+  "zaman": "3:03",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 2694,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 977,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 56.93,
+   "y": 47.21
+  },
+  "konum_bitis_m": {
+   "x": 46.19,
+   "y": 54.0
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 12.7,
+  "yon_x": "-x",
+  "dx_m": -10.7,
+  "dy_m": 6.8,
+  "top_hizi_ms": 8.0,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.4,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 40.0,
+    "kime": 44.0
+   },
+   "yeni_sahip_seri_kare": 8,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_5497",
+  "kaynak": "ana_60_360",
+  "kare": 5497,
+  "zaman_sn": 219.88,
+  "zaman": "3:39",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 4055,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 4512,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 46.04,
+   "y": 46.49
+  },
+  "konum_bitis_m": {
+   "x": 31.63,
+   "y": 34.31
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 18.9,
+  "yon_x": "-x",
+  "dx_m": -14.4,
+  "dy_m": -12.2,
+  "top_hizi_ms": 12.4,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.4,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "dusuk_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 34.0,
+    "kime": 34.0
+   },
+   "yeni_sahip_seri_kare": 79,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_5600",
+  "kaynak": "ana_60_360",
+  "kare": 5600,
+  "zaman_sn": 224.0,
+  "zaman": "3:44",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 4512,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 4801,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 39.12,
+   "y": 30.53
+  },
+  "konum_bitis_m": {
+   "x": 44.21,
+   "y": 14.48
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 16.8,
+  "yon_x": "+x",
+  "dx_m": 5.1,
+  "dy_m": -16.1,
+  "top_hizi_ms": 15.3,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.0,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 30.0,
+    "kime": 28.0
+   },
+   "yeni_sahip_seri_kare": 40,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_5684",
+  "kaynak": "ana_60_360",
+  "kare": 5684,
+  "zaman_sn": 227.36,
+  "zaman": "3:47",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 4801,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 4512,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 44.4,
+   "y": 14.98
+  },
+  "konum_bitis_m": {
+   "x": 41.16,
+   "y": 29.12
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 14.5,
+  "yon_x": "-x",
+  "dx_m": -3.2,
+  "dy_m": 14.1,
+  "top_hizi_ms": 7.2,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.8,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 30.0,
+    "kime": 30.0
+   },
+   "yeni_sahip_seri_kare": 23,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_5802",
+  "kaynak": "ana_60_360",
+  "kare": 5802,
+  "zaman_sn": 232.08,
+  "zaman": "3:52",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 4512,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 4701,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 46.08,
+   "y": 33.49
+  },
+  "konum_bitis_m": {
+   "x": 42.46,
+   "y": 47.23
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 14.2,
+  "yon_x": "-x",
+  "dx_m": -3.6,
+  "dy_m": 13.7,
+  "top_hizi_ms": 8.8,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.44,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 35.0,
+    "kime": 43.0
+   },
+   "yeni_sahip_seri_kare": 51,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_5874",
+  "kaynak": "ana_60_360",
+  "kare": 5874,
+  "zaman_sn": 234.96,
+  "zaman": "3:54",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 4701,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 4512,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 42.35,
+   "y": 46.0
+  },
+  "konum_bitis_m": {
+   "x": 43.9,
+   "y": 34.09
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 12.0,
+  "yon_x": "+x",
+  "dx_m": 1.5,
+  "dy_m": -11.9,
+  "top_hizi_ms": 11.9,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.88,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 38.0,
+    "kime": 35.0
+   },
+   "yeni_sahip_seri_kare": 25,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_5959",
+  "kaynak": "ana_60_360",
+  "kare": 5959,
+  "zaman_sn": 238.36,
+  "zaman": "3:58",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 4512,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 4801,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 51.14,
+   "y": 25.59
+  },
+  "konum_bitis_m": {
+   "x": 53.52,
+   "y": 12.09
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 13.7,
+  "yon_x": "+x",
+  "dx_m": 2.4,
+  "dy_m": -13.5,
+  "top_hizi_ms": 33.9,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.36,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 31.0,
+    "kime": 29.0
+   },
+   "yeni_sahip_seri_kare": 8,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_6148",
+  "kaynak": "ana_60_360",
+  "kare": 6148,
+  "zaman_sn": 245.92,
+  "zaman": "4:05",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 6631,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6078,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": null,
+  "konum_bitis_m": {
+   "x": 77.06,
+   "y": 19.34
+  },
+  "konum_saha_icinde": {
+   "baslangic": null,
+   "bitis": true
+  },
+  "mesafe_m": null,
+  "yon_x": null,
+  "dx_m": null,
+  "dy_m": null,
+  "top_hizi_ms": 7.4,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.96,
+  "bolge_baslangic": null,
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": null,
+    "kime": 29.0
+   },
+   "yeni_sahip_seri_kare": 17,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_6182",
+  "kaynak": "ana_60_360",
+  "kare": 6182,
+  "zaman_sn": 247.28,
+  "zaman": "4:07",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 6078,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6745,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 82.66,
+   "y": 20.63
+  },
+  "konum_bitis_m": {
+   "x": 80.97,
+   "y": 19.47
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 2.0,
+  "yon_x": "-x",
+  "dx_m": -1.7,
+  "dy_m": -1.2,
+  "top_hizi_ms": 6.8,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.08,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 27.0,
+    "kime": 32.0
+   },
+   "yeni_sahip_seri_kare": 5,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_6199",
+  "kaynak": "ana_60_360",
+  "kare": 6199,
+  "zaman_sn": 247.96,
+  "zaman": "4:07",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 6745,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 6678,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 81.15,
+   "y": 19.75
+  },
+  "konum_bitis_m": {
+   "x": 83.11,
+   "y": 16.32
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 4.0,
+  "yon_x": "+x",
+  "dx_m": 2.0,
+  "dy_m": -3.4,
+  "top_hizi_ms": 4.7,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.52,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 32.0,
+    "kime": 34.0
+   },
+   "yeni_sahip_seri_kare": 8,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_6247",
+  "kaynak": "ana_60_360",
+  "kare": 6247,
+  "zaman_sn": 249.88,
+  "zaman": "4:09",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 6678,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 4982,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 83.58,
+   "y": 15.2
+  },
+  "konum_bitis_m": {
+   "x": 90.17,
+   "y": 68.23
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 53.4,
+  "yon_x": "+x",
+  "dx_m": 6.6,
+  "dy_m": 53.0,
+  "top_hizi_ms": 31.7,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.64,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 31.0,
+    "kime": 48.0
+   },
+   "yeni_sahip_seri_kare": 34,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_6458",
+  "kaynak": "ana_60_360",
+  "kare": 6458,
+  "zaman_sn": 258.32,
+  "zaman": "4:18",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 7075,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 7116,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 68.72,
+   "y": 16.17
+  },
+  "konum_bitis_m": {
+   "x": 76.28,
+   "y": 16.87
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 7.6,
+  "yon_x": "+x",
+  "dx_m": 7.6,
+  "dy_m": 0.7,
+  "top_hizi_ms": 2.3,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.72,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 36.0,
+    "kime": 46.0
+   },
+   "yeni_sahip_seri_kare": 9,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_6521",
+  "kaynak": "ana_60_360",
+  "kare": 6521,
+  "zaman_sn": 260.84,
+  "zaman": "4:20",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 7116,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 4801,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 75.14,
+   "y": 17.41
+  },
+  "konum_bitis_m": {
+   "x": 56.37,
+   "y": 7.97
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 21.0,
+  "yon_x": "-x",
+  "dx_m": -18.8,
+  "dy_m": -9.4,
+  "top_hizi_ms": 11.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.76,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 33.0,
+    "kime": 33.0
+   },
+   "yeni_sahip_seri_kare": 18,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_6907",
+  "kaynak": "ana_60_360",
+  "kare": 6907,
+  "zaman_sn": 276.28,
+  "zaman": "4:36",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 2694,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 7096,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 79.99,
+   "y": 9.59
+  },
+  "konum_bitis_m": {
+   "x": 66.57,
+   "y": 4.67
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 14.3,
+  "yon_x": "-x",
+  "dx_m": -13.4,
+  "dy_m": -4.9,
+  "top_hizi_ms": 8.4,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.52,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 31.0,
+    "kime": 28.0
+   },
+   "yeni_sahip_seri_kare": 10,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_6958",
+  "kaynak": "ana_60_360",
+  "kare": 6958,
+  "zaman_sn": 278.32,
+  "zaman": "4:38",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 7096,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 7487,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 65.78,
+   "y": 10.79
+  },
+  "konum_bitis_m": {
+   "x": 72.03,
+   "y": 13.84
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 6.9,
+  "yon_x": "+x",
+  "dx_m": 6.2,
+  "dy_m": 3.0,
+  "top_hizi_ms": 8.5,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.64,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 30.0,
+    "kime": 33.0
+   },
+   "yeni_sahip_seri_kare": 7,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_6991",
+  "kaynak": "ana_60_360",
+  "kare": 6991,
+  "zaman_sn": 279.64,
+  "zaman": "4:39",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 7487,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 6796,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 72.49,
+   "y": 14.73
+  },
+  "konum_bitis_m": {
+   "x": 79.4,
+   "y": 22.7
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 10.5,
+  "yon_x": "+x",
+  "dx_m": 6.9,
+  "dy_m": 8.0,
+  "top_hizi_ms": 8.4,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.08,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 34.0,
+    "kime": 34.0
+   },
+   "yeni_sahip_seri_kare": 14,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_7017",
+  "kaynak": "ana_60_360",
+  "kare": 7017,
+  "zaman_sn": 280.68,
+  "zaman": "4:40",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 6796,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 7550,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 81.83,
+   "y": 25.5
+  },
+  "konum_bitis_m": {
+   "x": 84.04,
+   "y": 17.44
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 8.4,
+  "yon_x": "+x",
+  "dx_m": 2.2,
+  "dy_m": -8.1,
+  "top_hizi_ms": 13.2,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.52,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 34.0,
+    "kime": 30.0
+   },
+   "yeni_sahip_seri_kare": 6,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_7031",
+  "kaynak": "ana_60_360",
+  "kare": 7031,
+  "zaman_sn": 281.24,
+  "zaman": "4:41",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 7550,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 7260,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 85.25,
+   "y": 17.31
+  },
+  "konum_bitis_m": {
+   "x": 75.18,
+   "y": 19.87
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 10.4,
+  "yon_x": "-x",
+  "dx_m": -10.1,
+  "dy_m": 2.6,
+  "top_hizi_ms": 24.7,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.36,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 29.0,
+    "kime": 31.0
+   },
+   "yeni_sahip_seri_kare": 8,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_7263",
+  "kaynak": "ana_60_360",
+  "kare": 7263,
+  "zaman_sn": 290.52,
+  "zaman": "4:50",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 7641,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 6802,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 92.46,
+   "y": 24.5
+  },
+  "konum_bitis_m": {
+   "x": 78.85,
+   "y": 33.65
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 16.4,
+  "yon_x": "-x",
+  "dx_m": -13.6,
+  "dy_m": 9.1,
+  "top_hizi_ms": 18.6,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.8,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 32.0,
+    "kime": 33.0
+   },
+   "yeni_sahip_seri_kare": 6,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_7320",
+  "kaynak": "ana_60_360",
+  "kare": 7320,
+  "zaman_sn": 292.8,
+  "zaman": "4:52",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 6802,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 7309,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 78.76,
+   "y": 33.59
+  },
+  "konum_bitis_m": {
+   "x": 58.55,
+   "y": 4.3
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 35.6,
+  "yon_x": "-x",
+  "dx_m": -20.2,
+  "dy_m": -29.3,
+  "top_hizi_ms": 16.4,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.08,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 33.0,
+    "kime": 29.0
+   },
+   "yeni_sahip_seri_kare": 5,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_7403",
+  "kaynak": "ana_60_360",
+  "kare": 7403,
+  "zaman_sn": 296.12,
+  "zaman": "4:56",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 7309,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 4512,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 58.87,
+   "y": 10.41
+  },
+  "konum_bitis_m": {
+   "x": 58.2,
+   "y": 31.76
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 21.4,
+  "yon_x": "~0",
+  "dx_m": -0.7,
+  "dy_m": 21.4,
+  "top_hizi_ms": 12.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.64,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 32.0,
+    "kime": 36.0
+   },
+   "yeni_sahip_seri_kare": 6,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_7575",
+  "kaynak": "ana_60_360",
+  "kare": 7575,
+  "zaman_sn": 303.0,
+  "zaman": "5:03",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 8020,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 8044,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 66.88,
+   "y": 12.97
+  },
+  "konum_bitis_m": {
+   "x": 71.96,
+   "y": 9.03
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 6.4,
+  "yon_x": "+x",
+  "dx_m": 5.1,
+  "dy_m": -3.9,
+  "top_hizi_ms": 2.5,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.0,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 26.0,
+    "kime": 30.0
+   },
+   "yeni_sahip_seri_kare": 7,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_7717",
+  "kaynak": "ana_60_360",
+  "kare": 7717,
+  "zaman_sn": 308.68,
+  "zaman": "5:08",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 8194,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 8148,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 53.34,
+   "y": 26.61
+  },
+  "konum_bitis_m": {
+   "x": 53.97,
+   "y": 42.42
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 15.8,
+  "yon_x": "~0",
+  "dx_m": 0.6,
+  "dy_m": 15.8,
+  "top_hizi_ms": 12.8,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.12,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 37.0,
+    "kime": 41.0
+   },
+   "yeni_sahip_seri_kare": 8,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_7810",
+  "kaynak": "ana_60_360",
+  "kare": 7810,
+  "zaman_sn": 312.4,
+  "zaman": "5:12",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 8148,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 8044,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 56.27,
+   "y": 45.39
+  },
+  "konum_bitis_m": {
+   "x": 71.16,
+   "y": 32.2
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 19.9,
+  "yon_x": "+x",
+  "dx_m": 14.9,
+  "dy_m": -13.2,
+  "top_hizi_ms": 7.8,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.36,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 37.0,
+    "kime": 33.0
+   },
+   "yeni_sahip_seri_kare": 5,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_7818",
+  "kaynak": "ana_60_360",
+  "kare": 7818,
+  "zaman_sn": 312.72,
+  "zaman": "5:12",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 8044,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 8172,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 71.51,
+   "y": 32.61
+  },
+  "konum_bitis_m": {
+   "x": 73.07,
+   "y": 35.72
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 3.5,
+  "yon_x": "+x",
+  "dx_m": 1.6,
+  "dy_m": 3.1,
+  "top_hizi_ms": 12.4,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.16,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 35.0,
+    "kime": 27.0
+   },
+   "yeni_sahip_seri_kare": 12,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_8335",
+  "kaynak": "ana_60_360",
+  "kare": 8335,
+  "zaman_sn": 333.4,
+  "zaman": "5:33",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 9257,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 9397,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 101.3,
+   "y": 39.67
+  },
+  "konum_bitis_m": {
+   "x": 63.51,
+   "y": 43.61
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 38.0,
+  "yon_x": "-x",
+  "dx_m": -37.8,
+  "dy_m": 3.9,
+  "top_hizi_ms": 17.9,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.04,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 33.0,
+    "kime": 38.0
+   },
+   "yeni_sahip_seri_kare": 10,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_8425",
+  "kaynak": "ana_60_360",
+  "kare": 8425,
+  "zaman_sn": 337.0,
+  "zaman": "5:37",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 9397,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 9460,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": null,
+  "konum_bitis_m": {
+   "x": 100.51,
+   "y": 42.24
+  },
+  "konum_saha_icinde": {
+   "baslangic": null,
+   "bitis": true
+  },
+  "mesafe_m": null,
+  "yon_x": null,
+  "dx_m": null,
+  "dy_m": null,
+  "top_hizi_ms": 15.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.48,
+  "bolge_baslangic": null,
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": null,
+    "kime": 33.0
+   },
+   "yeni_sahip_seri_kare": 5,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_8737",
+  "kaynak": "ana_60_360",
+  "kare": 8737,
+  "zaman_sn": 349.48,
+  "zaman": "5:49",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 8839,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 8933,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 45.33,
+   "y": 44.4
+  },
+  "konum_bitis_m": {
+   "x": 48.37,
+   "y": 58.74
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 14.7,
+  "yon_x": "+x",
+  "dx_m": 3.0,
+  "dy_m": 14.3,
+  "top_hizi_ms": 6.9,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.92,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 36.0,
+    "kime": 48.0
+   },
+   "yeni_sahip_seri_kare": 4,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "ana_60_360_8802",
+  "kaynak": "ana_60_360",
+  "kare": 8802,
+  "zaman_sn": 352.08,
+  "zaman": "5:52",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#7f6c61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 191
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c6bb4a",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 213
+   }
+  },
+  "kimden": {
+   "iz": 8933,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 10049,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 48.8,
+   "y": 58.22
+  },
+  "konum_bitis_m": {
+   "x": 57.08,
+   "y": 61.94
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 9.1,
+  "yon_x": "+x",
+  "dx_m": 8.3,
+  "dy_m": 3.7,
+  "top_hizi_ms": 3.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.48,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 44.0,
+    "kime": 72.0
+   },
+   "yeni_sahip_seri_kare": 4,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_9404",
+  "kaynak": "veri_360_540",
+  "kare": 9404,
+  "zaman_sn": 376.16,
+  "zaman": "6:16",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 522,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 670,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 45.87,
+   "y": 62.7
+  },
+  "konum_bitis_m": {
+   "x": 40.93,
+   "y": 66.34
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 6.1,
+  "yon_x": "-x",
+  "dx_m": -4.9,
+  "dy_m": 3.6,
+  "top_hizi_ms": 1.8,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.64,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 47.0,
+    "kime": 41.0
+   },
+   "yeni_sahip_seri_kare": 5,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_9426",
+  "kaynak": "veri_360_540",
+  "kare": 9426,
+  "zaman_sn": 377.04,
+  "zaman": "6:17",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 670,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 86,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 41.73,
+   "y": 66.22
+  },
+  "konum_bitis_m": {
+   "x": 49.93,
+   "y": 58.98
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 10.9,
+  "yon_x": "+x",
+  "dx_m": 8.2,
+  "dy_m": -7.2,
+  "top_hizi_ms": 13.9,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.68,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 38.0,
+    "kime": 38.0
+   },
+   "yeni_sahip_seri_kare": 16,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_9491",
+  "kaynak": "veri_360_540",
+  "kare": 9491,
+  "zaman_sn": 379.64,
+  "zaman": "6:19",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 86,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 971,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 49.96,
+   "y": 58.55
+  },
+  "konum_bitis_m": {
+   "x": 53.73,
+   "y": 54.95
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 5.2,
+  "yon_x": "+x",
+  "dx_m": 3.8,
+  "dy_m": -3.6,
+  "top_hizi_ms": 5.8,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.64,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 37.0,
+    "kime": 43.0
+   },
+   "yeni_sahip_seri_kare": 32,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_9557",
+  "kaynak": "veri_360_540",
+  "kare": 9557,
+  "zaman_sn": 382.28,
+  "zaman": "6:22",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 971,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 53.6,
+   "y": 54.1
+  },
+  "konum_bitis_m": {
+   "x": 41.75,
+   "y": 52.74
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 11.9,
+  "yon_x": "-x",
+  "dx_m": -11.9,
+  "dy_m": -1.4,
+  "top_hizi_ms": 8.7,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.2,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 37.0,
+    "kime": 45.0
+   },
+   "yeni_sahip_seri_kare": 9,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_9614",
+  "kaynak": "veri_360_540",
+  "kare": 9614,
+  "zaman_sn": 384.56,
+  "zaman": "6:24",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 1143,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 44.64,
+   "y": 52.2
+  },
+  "konum_bitis_m": {
+   "x": 49.28,
+   "y": 56.11
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 6.1,
+  "yon_x": "+x",
+  "dx_m": 4.6,
+  "dy_m": 3.9,
+  "top_hizi_ms": 19.0,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.24,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 46.0,
+    "kime": 31.0
+   },
+   "yeni_sahip_seri_kare": 5,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_10056",
+  "kaynak": "veri_360_540",
+  "kare": 10056,
+  "zaman_sn": 402.24,
+  "zaman": "6:42",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 1143,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 50.18,
+   "y": 56.16
+  },
+  "konum_bitis_m": {
+   "x": 48.11,
+   "y": 36.31
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 20.0,
+  "yon_x": "-x",
+  "dx_m": -2.1,
+  "dy_m": -19.9,
+  "top_hizi_ms": 11.0,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.68,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 46.0,
+    "kime": 40.0
+   },
+   "yeni_sahip_seri_kare": 8,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_10259",
+  "kaynak": "veri_360_540",
+  "kare": 10259,
+  "zaman_sn": 410.36,
+  "zaman": "6:50",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 13,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 56.99,
+   "y": 17.12
+  },
+  "konum_bitis_m": {
+   "x": 51.13,
+   "y": 31.44
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 15.5,
+  "yon_x": "-x",
+  "dx_m": -5.9,
+  "dy_m": 14.3,
+  "top_hizi_ms": 14.0,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.0,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 35.0,
+    "kime": 37.0
+   },
+   "yeni_sahip_seri_kare": 31,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_10320",
+  "kaynak": "veri_360_540",
+  "kare": 10320,
+  "zaman_sn": 412.8,
+  "zaman": "6:52",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 291,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 51.29,
+   "y": 34.15
+  },
+  "konum_bitis_m": {
+   "x": 52.09,
+   "y": 50.52
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 16.4,
+  "yon_x": "~0",
+  "dx_m": 0.8,
+  "dy_m": 16.4,
+  "top_hizi_ms": 12.0,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.24,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 38.0,
+    "kime": 47.0
+   },
+   "yeni_sahip_seri_kare": 44,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_10504",
+  "kaynak": "veri_360_540",
+  "kare": 10504,
+  "zaman_sn": 420.16,
+  "zaman": "7:00",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 291,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 2,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 58.93,
+   "y": 52.83
+  },
+  "konum_bitis_m": {
+   "x": 58.33,
+   "y": 19.76
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 33.1,
+  "yon_x": "~0",
+  "dx_m": -0.6,
+  "dy_m": -33.1,
+  "top_hizi_ms": 17.2,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.84,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 48.0,
+    "kime": 31.0
+   },
+   "yeni_sahip_seri_kare": 5,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_10657",
+  "kaynak": "veri_360_540",
+  "kare": 10657,
+  "zaman_sn": 426.28,
+  "zaman": "7:06",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 2,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 2329,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 70.73,
+   "y": 19.55
+  },
+  "konum_bitis_m": {
+   "x": 92.89,
+   "y": 62.63
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 48.4,
+  "yon_x": "+x",
+  "dx_m": 22.2,
+  "dy_m": 43.1,
+  "top_hizi_ms": 15.6,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 3.0,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 27.0,
+    "kime": 43.0
+   },
+   "yeni_sahip_seri_kare": 9,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_10768",
+  "kaynak": "veri_360_540",
+  "kare": 10768,
+  "zaman_sn": 430.72,
+  "zaman": "7:10",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 2329,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 2284,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 97.74,
+   "y": 61.06
+  },
+  "konum_bitis_m": {
+   "x": 98.77,
+   "y": 56.86
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 4.3,
+  "yon_x": "+x",
+  "dx_m": 1.0,
+  "dy_m": -4.2,
+  "top_hizi_ms": 4.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.68,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 42.0,
+    "kime": 33.0
+   },
+   "yeni_sahip_seri_kare": 13,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_10796",
+  "kaynak": "veri_360_540",
+  "kare": 10796,
+  "zaman_sn": 431.84,
+  "zaman": "7:11",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 2284,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 2745,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": null,
+  "konum_bitis_m": {
+   "x": 95.64,
+   "y": 51.81
+  },
+  "konum_saha_icinde": {
+   "baslangic": null,
+   "bitis": true
+  },
+  "mesafe_m": null,
+  "yon_x": null,
+  "dx_m": null,
+  "dy_m": null,
+  "top_hizi_ms": 9.9,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.16,
+  "bolge_baslangic": null,
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": null,
+    "kime": 31.0
+   },
+   "yeni_sahip_seri_kare": 6,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_10907",
+  "kaynak": "veri_360_540",
+  "kare": 10907,
+  "zaman_sn": 436.28,
+  "zaman": "7:16",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 2745,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 2284,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 91.46,
+   "y": 52.2
+  },
+  "konum_bitis_m": {
+   "x": 94.07,
+   "y": 48.05
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 4.9,
+  "yon_x": "+x",
+  "dx_m": 2.6,
+  "dy_m": -4.1,
+  "top_hizi_ms": 1.5,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.2,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 41.0,
+    "kime": 35.0
+   },
+   "yeni_sahip_seri_kare": 30,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_10976",
+  "kaynak": "veri_360_540",
+  "kare": 10976,
+  "zaman_sn": 439.04,
+  "zaman": "7:19",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 2284,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 3210,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 91.83,
+   "y": 46.43
+  },
+  "konum_bitis_m": {
+   "x": 84.51,
+   "y": 23.49
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 24.1,
+  "yon_x": "-x",
+  "dx_m": -7.3,
+  "dy_m": -22.9,
+  "top_hizi_ms": 19.5,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.16,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 35.0,
+    "kime": 30.0
+   },
+   "yeni_sahip_seri_kare": 4,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_11008",
+  "kaynak": "veri_360_540",
+  "kare": 11008,
+  "zaman_sn": 440.32,
+  "zaman": "7:20",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 3210,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 2108,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 77.74,
+   "y": 24.83
+  },
+  "konum_bitis_m": {
+   "x": 76.21,
+   "y": 25.95
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 1.9,
+  "yon_x": "-x",
+  "dx_m": -1.5,
+  "dy_m": 1.1,
+  "top_hizi_ms": 9.8,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.04,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 34.0,
+    "kime": 34.0
+   },
+   "yeni_sahip_seri_kare": 5,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_11060",
+  "kaynak": "veri_360_540",
+  "kare": 11060,
+  "zaman_sn": 442.4,
+  "zaman": "7:22",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 2108,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 76.16,
+   "y": 24.87
+  },
+  "konum_bitis_m": {
+   "x": 65.21,
+   "y": 25.51
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 11.0,
+  "yon_x": "-x",
+  "dx_m": -11.0,
+  "dy_m": 0.6,
+  "top_hizi_ms": 4.9,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.92,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 31.0,
+    "kime": 34.0
+   },
+   "yeni_sahip_seri_kare": 7,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_11081",
+  "kaynak": "veri_360_540",
+  "kare": 11081,
+  "zaman_sn": 443.24,
+  "zaman": "7:23",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 2,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 64.8,
+   "y": 25.28
+  },
+  "konum_bitis_m": {
+   "x": 65.16,
+   "y": 15.87
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 9.4,
+  "yon_x": "~0",
+  "dx_m": 0.4,
+  "dy_m": -9.4,
+  "top_hizi_ms": 13.2,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.6,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 31.0,
+    "kime": 31.0
+   },
+   "yeni_sahip_seri_kare": 27,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_11306",
+  "kaynak": "veri_360_540",
+  "kare": 11306,
+  "zaman_sn": 452.24,
+  "zaman": "7:32",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 2,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 67.13,
+   "y": 15.92
+  },
+  "konum_bitis_m": {
+   "x": 61.24,
+   "y": 33.07
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 18.1,
+  "yon_x": "-x",
+  "dx_m": -5.9,
+  "dy_m": 17.2,
+  "top_hizi_ms": 8.5,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.96,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 32.0,
+    "kime": 35.0
+   },
+   "yeni_sahip_seri_kare": 13,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_11368",
+  "kaynak": "veri_360_540",
+  "kare": 11368,
+  "zaman_sn": 454.72,
+  "zaman": "7:34",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 2,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 60.1,
+   "y": 35.49
+  },
+  "konum_bitis_m": {
+   "x": 62.72,
+   "y": 21.29
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 14.4,
+  "yon_x": "+x",
+  "dx_m": 2.6,
+  "dy_m": -14.2,
+  "top_hizi_ms": 14.7,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.88,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 37.0,
+    "kime": 34.0
+   },
+   "yeni_sahip_seri_kare": 10,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_11625",
+  "kaynak": "veri_360_540",
+  "kare": 11625,
+  "zaman_sn": 465.0,
+  "zaman": "7:45",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 291,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 61.97,
+   "y": 28.83
+  },
+  "konum_bitis_m": {
+   "x": 59.78,
+   "y": 51.28
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 22.6,
+  "yon_x": "-x",
+  "dx_m": -2.2,
+  "dy_m": 22.4,
+  "top_hizi_ms": 8.5,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.48,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 32.0,
+    "kime": 45.0
+   },
+   "yeni_sahip_seri_kare": 25,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_11679",
+  "kaynak": "veri_360_540",
+  "kare": 11679,
+  "zaman_sn": 467.16,
+  "zaman": "7:47",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 291,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 60.04,
+   "y": 52.14
+  },
+  "konum_bitis_m": {
+   "x": 57.59,
+   "y": 38.79
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 13.6,
+  "yon_x": "-x",
+  "dx_m": -2.4,
+  "dy_m": -13.4,
+  "top_hizi_ms": 10.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.2,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 48.0,
+    "kime": 40.0
+   },
+   "yeni_sahip_seri_kare": 7,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_11732",
+  "kaynak": "veri_360_540",
+  "kare": 11732,
+  "zaman_sn": 469.28,
+  "zaman": "7:49",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 2464,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 59.23,
+   "y": 35.61
+  },
+  "konum_bitis_m": {
+   "x": 64.75,
+   "y": 19.11
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 17.4,
+  "yon_x": "+x",
+  "dx_m": 5.5,
+  "dy_m": -16.5,
+  "top_hizi_ms": 18.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.88,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 32.0,
+    "kime": 31.0
+   },
+   "yeni_sahip_seri_kare": 16,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_11939",
+  "kaynak": "veri_360_540",
+  "kare": 11939,
+  "zaman_sn": 477.56,
+  "zaman": "7:57",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 4091,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 4684,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 94.63,
+   "y": 35.99
+  },
+  "konum_bitis_m": {
+   "x": 94.96,
+   "y": 36.49
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 0.6,
+  "yon_x": "~0",
+  "dx_m": 0.3,
+  "dy_m": 0.5,
+  "top_hizi_ms": 0.0,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.48,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 36.0,
+    "kime": 44.0
+   },
+   "yeni_sahip_seri_kare": 12,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_12033",
+  "kaynak": "veri_360_540",
+  "kare": 12033,
+  "zaman_sn": 481.32,
+  "zaman": "8:01",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 4721,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 4684,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 92.73,
+   "y": 35.7
+  },
+  "konum_bitis_m": {
+   "x": 93.21,
+   "y": 36.9
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 1.3,
+  "yon_x": "~0",
+  "dx_m": 0.5,
+  "dy_m": 1.2,
+  "top_hizi_ms": 0.0,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.04,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 41.0,
+    "kime": 37.0
+   },
+   "yeni_sahip_seri_kare": 10,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_12176",
+  "kaynak": "veri_360_540",
+  "kare": 12176,
+  "zaman_sn": 487.04,
+  "zaman": "8:07",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 5181,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 44.66,
+   "y": 24.4
+  },
+  "konum_bitis_m": {
+   "x": 38.83,
+   "y": 25.45
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 5.9,
+  "yon_x": "-x",
+  "dx_m": -5.8,
+  "dy_m": 1.1,
+  "top_hizi_ms": 4.6,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.96,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 33.0,
+    "kime": 40.0
+   },
+   "yeni_sahip_seri_kare": 22,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_12251",
+  "kaynak": "veri_360_540",
+  "kare": 12251,
+  "zaman_sn": 490.04,
+  "zaman": "8:10",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 5181,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 4684,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 38.96,
+   "y": 25.86
+  },
+  "konum_bitis_m": {
+   "x": 69.52,
+   "y": 45.76
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 36.5,
+  "yon_x": "+x",
+  "dx_m": 30.6,
+  "dy_m": 19.9,
+  "top_hizi_ms": 16.5,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.12,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 36.0,
+    "kime": 44.0
+   },
+   "yeni_sahip_seri_kare": 21,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_12371",
+  "kaynak": "veri_360_540",
+  "kare": 12371,
+  "zaman_sn": 494.84,
+  "zaman": "8:14",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 4684,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 67.45,
+   "y": 47.85
+  },
+  "konum_bitis_m": {
+   "x": 48.94,
+   "y": 35.45
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 22.3,
+  "yon_x": "-x",
+  "dx_m": -18.5,
+  "dy_m": -12.4,
+  "top_hizi_ms": 10.8,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.92,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 44.0,
+    "kime": 43.0
+   },
+   "yeni_sahip_seri_kare": 19,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_12459",
+  "kaynak": "veri_360_540",
+  "kare": 12459,
+  "zaman_sn": 498.36,
+  "zaman": "8:18",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 2464,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 54.45,
+   "y": 29.57
+  },
+  "konum_bitis_m": {
+   "x": 66.02,
+   "y": 15.36
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 18.3,
+  "yon_x": "+x",
+  "dx_m": 11.6,
+  "dy_m": -14.2,
+  "top_hizi_ms": 13.6,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.24,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_dusuk"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 37.0,
+    "kime": 35.0
+   },
+   "yeni_sahip_seri_kare": 14,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_12569",
+  "kaynak": "veri_360_540",
+  "kare": 12569,
+  "zaman_sn": 502.76,
+  "zaman": "8:22",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 2464,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 73.88,
+   "y": 14.99
+  },
+  "konum_bitis_m": {
+   "x": 65.04,
+   "y": 24.62
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 13.1,
+  "yon_x": "-x",
+  "dx_m": -8.8,
+  "dy_m": 9.6,
+  "top_hizi_ms": 12.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.96,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_dusuk"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 35.0,
+    "kime": 37.0
+   },
+   "yeni_sahip_seri_kare": 36,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_12612",
+  "kaynak": "veri_360_540",
+  "kare": 12612,
+  "zaman_sn": 504.48,
+  "zaman": "8:24",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 3,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 5474,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 65.01,
+   "y": 28.21
+  },
+  "konum_bitis_m": {
+   "x": 64.32,
+   "y": 37.07
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 8.9,
+  "yon_x": "~0",
+  "dx_m": -0.7,
+  "dy_m": 8.9,
+  "top_hizi_ms": 23.1,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.32,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 39.0,
+    "kime": 44.0
+   },
+   "yeni_sahip_seri_kare": 4,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_12668",
+  "kaynak": "veri_360_540",
+  "kare": 12668,
+  "zaman_sn": 506.72,
+  "zaman": "8:26",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 5474,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 291,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 64.14,
+   "y": 37.01
+  },
+  "konum_bitis_m": {
+   "x": 64.13,
+   "y": 53.76
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 16.8,
+  "yon_x": "~0",
+  "dx_m": -0.0,
+  "dy_m": 16.8,
+  "top_hizi_ms": 7.2,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.12,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 42.0,
+    "kime": 52.0
+   },
+   "yeni_sahip_seri_kare": 14,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_12736",
+  "kaynak": "veri_360_540",
+  "kare": 12736,
+  "zaman_sn": 509.44,
+  "zaman": "8:29",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 291,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 5486,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 64.42,
+   "y": 54.59
+  },
+  "konum_bitis_m": {
+   "x": 74.0,
+   "y": 51.93
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 9.9,
+  "yon_x": "+x",
+  "dx_m": 9.6,
+  "dy_m": -2.7,
+  "top_hizi_ms": 3.8,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.2,
+  "bolge_baslangic": {
+   "x_ucte_bir": "orta",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 52.0,
+    "kime": 41.0
+   },
+   "yeni_sahip_seri_kare": 49,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_12832",
+  "kaynak": "veri_360_540",
+  "kare": 12832,
+  "zaman_sn": 513.28,
+  "zaman": "8:33",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 5486,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6229,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 81.05,
+   "y": 50.74
+  },
+  "konum_bitis_m": {
+   "x": 89.09,
+   "y": 64.72
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 16.1,
+  "yon_x": "+x",
+  "dx_m": 8.0,
+  "dy_m": 14.0,
+  "top_hizi_ms": 7.6,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.92,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 41.0,
+    "kime": 43.0
+   },
+   "yeni_sahip_seri_kare": 10,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_12874",
+  "kaynak": "veri_360_540",
+  "kare": 12874,
+  "zaman_sn": 514.96,
+  "zaman": "8:34",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 6229,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 291,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 88.33,
+   "y": 64.38
+  },
+  "konum_bitis_m": {
+   "x": 94.55,
+   "y": 57.7
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 9.1,
+  "yon_x": "+x",
+  "dx_m": 6.2,
+  "dy_m": -6.7,
+  "top_hizi_ms": 5.8,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.32,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 45.0,
+    "kime": 42.0
+   },
+   "yeni_sahip_seri_kare": 7,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_12889",
+  "kaynak": "veri_360_540",
+  "kare": 12889,
+  "zaman_sn": 515.56,
+  "zaman": "8:35",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 291,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 5486,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 95.86,
+   "y": 57.75
+  },
+  "konum_bitis_m": {
+   "x": 90.64,
+   "y": 46.46
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 12.4,
+  "yon_x": "-x",
+  "dx_m": -5.2,
+  "dy_m": -11.3,
+  "top_hizi_ms": 30.4,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.36,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 43.0,
+    "kime": 35.0
+   },
+   "yeni_sahip_seri_kare": 16,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_13101",
+  "kaynak": "veri_360_540",
+  "kare": 13101,
+  "zaman_sn": 524.04,
+  "zaman": "8:44",
+  "tip": "PAS",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 2464,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6229,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": {
+   "x": 81.73,
+   "y": 34.42
+  },
+  "konum_bitis_m": {
+   "x": 102.86,
+   "y": 64.31
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 36.6,
+  "yon_x": "+x",
+  "dx_m": 21.1,
+  "dy_m": 29.9,
+  "top_hizi_ms": 28.3,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.24,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "interpole",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 37.0,
+    "kime": 43.0
+   },
+   "yeni_sahip_seri_kare": 9,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_13186",
+  "kaynak": "veri_360_540",
+  "kare": 13186,
+  "zaman_sn": 527.44,
+  "zaman": "8:47",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 6229,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6895,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 103.82,
+   "y": 66.18
+  },
+  "konum_bitis_m": {
+   "x": 95.18,
+   "y": 33.44
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 33.9,
+  "yon_x": "-x",
+  "dx_m": -8.6,
+  "dy_m": -32.7,
+  "top_hizi_ms": 18.8,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 1.72,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "kanat_y_yuksek"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "interpole",
+   "kutu_yuksekligi_px": {
+    "kimden": 41.0,
+    "kime": 35.0
+   },
+   "yeni_sahip_seri_kare": 10,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_13253",
+  "kaynak": "veri_360_540",
+  "kare": 13253,
+  "zaman_sn": 530.12,
+  "zaman": "8:50",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 6895,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "kime": {
+   "iz": 6506,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "konum_baslangic_m": null,
+  "konum_bitis_m": {
+   "x": 92.94,
+   "y": 37.68
+  },
+  "konum_saha_icinde": {
+   "baslangic": null,
+   "bitis": true
+  },
+  "mesafe_m": null,
+  "yon_x": null,
+  "dx_m": null,
+  "dy_m": null,
+  "top_hizi_ms": 1.4,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 2.16,
+  "bolge_baslangic": null,
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": null,
+    "kime": 36.0
+   },
+   "yeni_sahip_seri_kare": 5,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ },
+ {
+  "id": "veri_360_540_13321",
+  "kaynak": "veri_360_540",
+  "kare": 13321,
+  "zaman_sn": 532.84,
+  "zaman": "8:52",
+  "tip": "TOP KAYBI",
+  "takimlar": {
+   "A": {
+    "ad": "Barcelona",
+    "forma_rengi_hex": "#816b61",
+    "ad_yaklasik": "karisik/soluk (ad guvenilmez)",
+    "iz_sayisi": 144
+   },
+   "B": {
+    "ad": "Espanyol",
+    "forma_rengi_hex": "#c7bc48",
+    "ad_yaklasik": "sari",
+    "iz_sayisi": 144
+   }
+  },
+  "kimden": {
+   "iz": 6506,
+   "takim": "A",
+   "takim_adi": "Barcelona"
+  },
+  "kime": {
+   "iz": 6733,
+   "takim": "B",
+   "takim_adi": "Espanyol"
+  },
+  "konum_baslangic_m": {
+   "x": 89.02,
+   "y": 36.51
+  },
+  "konum_bitis_m": {
+   "x": 94.95,
+   "y": 33.66
+  },
+  "konum_saha_icinde": {
+   "baslangic": true,
+   "bitis": true
+  },
+  "mesafe_m": 6.6,
+  "yon_x": "+x",
+  "dx_m": 5.9,
+  "dy_m": -2.9,
+  "top_hizi_ms": 18.2,
+  "top_hizi_yontem": "(mesafe_m - 1.5) / bosluk_sn (yaklasik)",
+  "bosluk_sn": 0.28,
+  "bolge_baslangic": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "bolge_bitis": {
+   "x_ucte_bir": "yuksek_x",
+   "enine": "merkez"
+  },
+  "guven": {
+   "top_durumu_olay_kare": "tespit",
+   "top_durumu_eski_sahip_son_kare": "tespit",
+   "kutu_yuksekligi_px": {
+    "kimden": 33.0,
+    "kime": 43.0
+   },
+   "yeni_sahip_seri_kare": 7,
+   "homografi_durum_olay_kare": "bu karede hesaplandi"
+  }
+ }
+]

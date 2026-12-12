@@ -1,0 +1,14 @@
+{
+ "_aciklama": "TTS telaffuz sozlugu. Yalniz SESLENDIRILEN metne uygulanir; altyazi ve cizelgedeki 'metin' alani ORIJINAL kalir. 'kelimeler': tam kelime degisimi (buyuk/kucuk harf duyarli, ek almis bicim de yakalanir: Barcelona'nin). 'birimler': yalniz sayidan sonra gelen birim ('24 m' -> 'yirmi dört metre'); '%' sayidan once ya da sonra. 'sayilar': 'yaziya' ise rakamlar Turkce yaziya cevrilir, 'oldugu_gibi' ise dokunulmaz. 'bilinen_ozel_adlar': bilinmeyen-kelime loguna yazilmasin istenen, degistirilmeyecek ozel adlar.",
+ "kelimeler": {
+  "Barcelona": "Barselona",
+  "Espanyol": "Espanyol"
+ },
+ "birimler": {
+  "m": "metre",
+  "sn": "saniye",
+  "%": "yüzde"
+ },
+ "sayilar": "yaziya",
+ "bilinen_ozel_adlar": []
+}

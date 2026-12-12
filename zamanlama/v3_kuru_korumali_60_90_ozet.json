@@ -1,0 +1,47 @@
+{
+ "bas": 60.0,
+ "bit": 90.0,
+ "kaynak_segment": "ana_60_360",
+ "mod": "korumali",
+ "sablon_surumu": "v3",
+ "gecikme": 0.8,
+ "min_ara": 4.0,
+ "cumle_sayisi": 4,
+ "tur_dagilimi": {
+  "olay": 3,
+  "olay_grup": 1,
+  "pencere": 0
+ },
+ "olay_sayisi": 8,
+ "temsil_edilen_olay": 5,
+ "kapsama": 0.625,
+ "olay_basina_cumle": 0.5,
+ "cumle_olay_farki_ort_sn": 1.18,
+ "cumle_olay_farki_maks_sn": 2.32,
+ "min_aralik_sn": 4.0,
+ "min_ara_ihlali": 0,
+ "kaynak_dagilimi": {
+  "sablon_v3_geri_donus": 1,
+  "llm_gemma3:4b_v3": 3
+ },
+ "llm": {
+  "model": "gemma3:4b",
+  "yukleme_sn": 8.92,
+  "isinma_sn": 2.75,
+  "cumle_sn": [
+   8.26,
+   2.75,
+   2.79,
+   2.95
+  ],
+  "geri_donus": 1,
+  "deneme_sayisi": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "yeniden_deneme_toplam": 2,
+  "sablon_surumu": "v3"
+ }
+}
