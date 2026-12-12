@@ -1,0 +1,210 @@
+{
+ "backend": "piper",
+ "etiket": null,
+ "python": "piper_venv/Scripts/python.exe",
+ "model": "piper_modelleri/tr_TR-dfki-medium.onnx",
+ "ayar": {
+  "noise_scale": 0.667,
+  "noise_w_scale": 0.0,
+  "length_scale": 1
+ },
+ "telaffuz": {
+  "sozluk": "telaffuz_sozlugu.json",
+  "degisen_cumle": 8,
+  "bilinmeyen_kelime": 8,
+  "bilinmeyen_log": "demo_engjpn_1200_1380/anlatim/telaffuz_bilinmeyen_piper.json"
+ },
+ "sample_rate": 22050,
+ "girdi": "demo_engjpn_1200_1380/anlatim/anlatim_zaman_cizelgesi.json",
+ "cumle": 22,
+ "yukleme_sn": 2.0,
+ "uretim_ort_sn": 0.557,
+ "uretim_ort_ilk_haric_sn": 0.424,
+ "uretim_maks_sn": 3.342,
+ "uretim_toplam_sn": 12.25,
+ "ses_toplam_sn": 92.48,
+ "rtf_ort": 0.132,
+ "tepe_ram_mib": 324.6,
+ "gpu_once_mib": 0,
+ "gpu_model_yuklu_mib": 0,
+ "gpu_tepe_mib": 0,
+ "gpu_sonra_mib": 0,
+ "cumleler": [
+  {
+   "no": 1,
+   "id": "v01",
+   "uretim_sn": 3.342,
+   "sure_sn": 4.226,
+   "rtf": 0.791,
+   "gpu_mib": 0
+  },
+  {
+   "no": 2,
+   "id": "v02",
+   "uretim_sn": 0.468,
+   "sure_sn": 4.098,
+   "rtf": 0.114,
+   "gpu_mib": 0
+  },
+  {
+   "no": 3,
+   "id": "v03",
+   "uretim_sn": 0.46,
+   "sure_sn": 3.947,
+   "rtf": 0.117,
+   "gpu_mib": 0
+  },
+  {
+   "no": 4,
+   "id": "v04",
+   "uretim_sn": 0.574,
+   "sure_sn": 4.865,
+   "rtf": 0.118,
+   "gpu_mib": 0
+  },
+  {
+   "no": 5,
+   "id": "v05",
+   "uretim_sn": 0.403,
+   "sure_sn": 3.181,
+   "rtf": 0.127,
+   "gpu_mib": 0
+  },
+  {
+   "no": 6,
+   "id": "v06",
+   "uretim_sn": 0.457,
+   "sure_sn": 5.155,
+   "rtf": 0.089,
+   "gpu_mib": 0
+  },
+  {
+   "no": 7,
+   "id": "v07",
+   "uretim_sn": 0.425,
+   "sure_sn": 4.133,
+   "rtf": 0.103,
+   "gpu_mib": 0
+  },
+  {
+   "no": 8,
+   "id": "v08",
+   "uretim_sn": 0.345,
+   "sure_sn": 3.367,
+   "rtf": 0.103,
+   "gpu_mib": 0
+  },
+  {
+   "no": 9,
+   "id": "v09",
+   "uretim_sn": 0.395,
+   "sure_sn": 3.924,
+   "rtf": 0.101,
+   "gpu_mib": 0
+  },
+  {
+   "no": 10,
+   "id": "v10",
+   "uretim_sn": 0.422,
+   "sure_sn": 4.609,
+   "rtf": 0.091,
+   "gpu_mib": 0
+  },
+  {
+   "no": 11,
+   "id": "v11",
+   "uretim_sn": 0.358,
+   "sure_sn": 3.587,
+   "rtf": 0.1,
+   "gpu_mib": 0
+  },
+  {
+   "no": 12,
+   "id": "v12",
+   "uretim_sn": 0.405,
+   "sure_sn": 3.947,
+   "rtf": 0.103,
+   "gpu_mib": 0
+  },
+  {
+   "no": 13,
+   "id": "v13",
+   "uretim_sn": 0.41,
+   "sure_sn": 4.133,
+   "rtf": 0.099,
+   "gpu_mib": 0
+  },
+  {
+   "no": 14,
+   "id": "v14",
+   "uretim_sn": 0.351,
+   "sure_sn": 3.309,
+   "rtf": 0.106,
+   "gpu_mib": 0
+  },
+  {
+   "no": 15,
+   "id": "v15",
+   "uretim_sn": 0.393,
+   "sure_sn": 3.901,
+   "rtf": 0.101,
+   "gpu_mib": 0
+  },
+  {
+   "no": 16,
+   "id": "v16",
+   "uretim_sn": 0.437,
+   "sure_sn": 5.399,
+   "rtf": 0.081,
+   "gpu_mib": 0
+  },
+  {
+   "no": 17,
+   "id": "v17",
+   "uretim_sn": 0.447,
+   "sure_sn": 4.981,
+   "rtf": 0.09,
+   "gpu_mib": 0
+  },
+  {
+   "no": 18,
+   "id": "v18",
+   "uretim_sn": 0.412,
+   "sure_sn": 4.54,
+   "rtf": 0.091,
+   "gpu_mib": 0
+  },
+  {
+   "no": 19,
+   "id": "v19",
+   "uretim_sn": 0.417,
+   "sure_sn": 3.971,
+   "rtf": 0.105,
+   "gpu_mib": 0
+  },
+  {
+   "no": 20,
+   "id": "v20",
+   "uretim_sn": 0.412,
+   "sure_sn": 4.168,
+   "rtf": 0.099,
+   "gpu_mib": 0
+  },
+  {
+   "no": 21,
+   "id": "v21",
+   "uretim_sn": 0.406,
+   "sure_sn": 3.947,
+   "rtf": 0.103,
+   "gpu_mib": 0
+  },
+  {
+   "no": 22,
+   "id": "v22",
+   "uretim_sn": 0.515,
+   "sure_sn": 5.097,
+   "rtf": 0.101,
+   "gpu_mib": 0
+  }
+ ]
+}

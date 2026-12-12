@@ -1,0 +1,87 @@
+{
+ "tarih": "2026-12-12T22:44:04",
+ "video": "C:\\Users\\gorur\\desktop\\futbol-ai-tez\\videolar\\england_japan_tactical_1080p.mp4",
+ "video_boyut": 1847978840,
+ "cozunurluk": [
+  1920,
+  1080
+ ],
+ "fps": 25.0,
+ "aralik_sn": [
+  1200.0,
+  1380.0
+ ],
+ "kareler": [
+  30000,
+  34500
+ ],
+ "top_modeli": {
+  "ad": "B2",
+  "yol": "C:\\Users\\gorur\\desktop\\futbol-ai-tez\\runs\\top_b\\egitim_b2\\weights\\best.pt",
+  "sinif": 0,
+  "sha": "a314d4a642ceeffe37adc34ebb6084ddc23a5f215dc5f8e39ae14dd257c4812e",
+  "kural": "TOP_MODEL_SECIM_KURALI.md",
+  "esik_px": 1000
+ },
+ "A": {
+  "sabit_sn": 2.0,
+  "sabit_m": 1.5,
+  "sabit_oyuncusuz": true,
+  "oyuncusuz_sn": 4.0,
+  "yasak_sn": 60.0,
+  "yasak_m": 2.0,
+  "yakalama_oyuncu": true,
+  "oyuncu_px": 100.0
+ },
+ "m3": {
+  "taban": "M1_knn",
+  "loo": {
+   "M1_knn": 0.962,
+   "M1_lr": 0.962,
+   "M2_knn": 0.962,
+   "M2_lr": 0.962
+  },
+  "kurulum": "C:\\Users\\gorur\\desktop\\futbol-ai-tez\\olcum_setleri\\kurulum_eng_jpn.json",
+  "kurulum_sha256_lf": "c3a090b14dad5ba4e025e233397ba2651f52b637d82e83772b1547aefa45d5a2",
+  "kurulum_donmus": true,
+  "kurulum_sayim": {
+   "A_takimi": 5,
+   "B_takimi": 5,
+   "A_kaleci": 5,
+   "B_kaleci": 5,
+   "hakem": 5,
+   "yanlis_tespit": 1
+  },
+  "eksik_sinif": [],
+  "pencere_sn": 2.0,
+  "ham_iz": 808,
+  "bolunmus_iz": 878,
+  "yanlis_tespit_atilan_kutu": 162
+ },
+ "top_aday": 5718,
+ "top_secilen_kare": 2194,
+ "olay": 21,
+ "olay_tip": {
+  "PAS": 16,
+  "TOP KAYBI": 5
+ },
+ "sure_sn": {
+  "kare_dongusu": 6870.5,
+  "toplam": 6959.7
+ },
+ "bos_kutu_kare": 0,
+ "m3_taban_degerlendirme": "M1_knn",
+ "eksik_kurulum_izinli": false,
+ "m3_hakem_oyuncuya_cevrilen_iz": [],
+ "events_v2_m3_roller": true,
+ "takimli_kaleci_iz": 146,
+ "kod_sha256": {
+  "analiz.py": "64cc0d5384fe8ba6778493fc1c0098fdbdcfc35ee577456b8968aa436de744e9",
+  "events_v2.py": "4040af91d06efe910a8193d47bb1df9ffca36ef797d9e6bf285439298be4aa60",
+  "olcum23_iz.py": "fc6e5812b1003f668d535c684105f1517dd0512cda8468e2c326d3a46487caea",
+  "olcum23_top.py": "32be149b7927c52018e90734b499489419569ef667b3d379c26dcd7b1cac7dc2",
+  "takim_siniflandirici.py": "cf9babedcec4fcdd4674dc68d5483bbe28a10b73d5ca386ab6b529ac6a338d83"
+ },
+ "git": "d5ea1c4",
+ "git_kirli": []
+}

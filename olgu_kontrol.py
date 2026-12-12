@@ -18,7 +18,8 @@ from langdetect import DetectorFactory, detect_langs
 
 DetectorFactory.seed = 0
 HERE = os.path.dirname(os.path.abspath(__file__))
-cfg = json.load(open(os.path.join(HERE, "config_takimlar.json"), encoding="utf-8"))
+import takim_config  # noqa: E402
+cfg = takim_config.yukle()   # vars. config_takimlar.json; MN_TAKIM_CONFIG ile baska mac
 IZINLI = set(cfg.values())
 BASKA_TAKIM = r"real madrid|madrid|atl[eé]tico|sevilla|valencia|villarreal|getafe|betis|athletic|bilbao|girona|celta|osasuna|barça|barca|blaugrana|cul[eé]|katalan\w*|perikolar|periko\w*|galatasaray|fenerbah[cç]e|be[sş]ikta[sş]|trabzonspor|[aA] tak[ıi]m[ıi]?|[bB] tak[ıi]m[ıi]?|ev sahibi|deplasman\w*|konuk takım\w*"
 YASAK = r"\bgol\w*|\bskor\w*|\bberabere\w*|\bfark[ıi]\b|numaral[ıi]|\bnumara\w*|\bforma\w*|\bdakika\w*|\bhız\w*|\bsürat\w*|\bkm\b|\bm/s\w*|saat başına|\bpenalt[ıi]\w*|\bkart\w*|\bofsayt\w*|\bkorner\w*|\bhakem\w*|\btaraftar\w*|\bseyirci\w*|\bkaleci\w*|\bteknik direktör\w*|\bforvet\w*|\bdefans\w*|\bortasaha\w*"

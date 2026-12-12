@@ -98,3 +98,31 @@ Neden: M3 rolleri ve takımları belirliyor, ama v2.1 olay motoru (a) kalecileri
 1. Kilitli aralıklar insan tarafından etiketlenir: `olay_etiket_test.py` (`TEST_KILIDI_ETIKET.md`). Çıktı `gercek_olaylar_engjpn_test.csv`, SHA-256'sı ile commit'lenir.
 2. **Etiketleme bitip commit'lenmeden `analiz.py` kilitli aralıklarda çalıştırılmaz.** `kilit_kontrol` zaten durdurur; kilidin açılması ayrı bir belge ve karar gerektirir (`TEST_KILIDI.md` kural 2–3).
 3. **Kapandı (2026-12-12): `TEST_KILIDI_PUANLAMA.md`** (kilit açma koşulu, puanlama kuralı, v2.1–v3 karşılaştırması). Eski not: Depoda kilidi açan bir yol ve etiketleri puanlayan bir betik yok. Testten önce, kilit açma koşulu ve puanlama kuralı (tolerans, tip eşleşmesi, takım belirsiz olayların sayılışı, aralık başına rapor) yeni bir belgeyle ön kayda alınmalı. Kilit açıldıktan sonra kodu değiştirmek ön kaydı bozar.
+
+## Anlatım: `--anlatim` (2026-12-13; algılama değişmedi)
+
+Nihai test kullanıldıktan sonra eklendi. Algılama ve olay adımlarına dokunmaz; `olaylar.csv` ve `analiz_bilgi.json` yazıldıktan sonra yalnız bitmiş çıktıları okur. Kod: `anlatim_hatti.py` (tek başına da çalışır: `anlatim_hatti.py <cikti_klasoru>`).
+
+```
+.venv\Scripts\python.exe analiz.py <video> --kurulum <kurulum_json> --aralik <bas> <bit> --cikti <klasor> --anlatim [--anlatim-mod korumali|sablon] [--anlatim-model gemma3:4b] [--takim-adlari "İngiltere,Japonya"]
+```
+
+| Adım | Betik (ayarları değişmedi) | Çıktı (`<cikti>/anlatim/`) |
+|---|---|---|
+| 1 | `olay_zenginlestir.py` (konum, mesafe, bölge, güven) | `olaylar_zengin.json` |
+| 2 | `spiker_ozet.py` (10 sn pencere özetleri, sahiplik oranı) | `pencere_ozet.json` |
+| 3 | `spiker_akis.py --sablon v3 --mod korumali` (olay-önce şablon + Ollama gemma3:4b, doğrulama, şablona geri dönüş; varsayılan gecikme 0,2 sn, grup zamanı "son") | `anlatim_zaman_cizelgesi.json` |
+| 4 | `tts_uret.py --backend piper` (telaffuz sözlüğü + tr_TR-dfki-medium, CPU) | `tts_cikti_piper/`, `anlatim_zaman_cizelgesi_piper.json` |
+| 5 | `video_birlestir.py` (aralık kesimi, ses karışımı, orijinal ses %25, .vtt) | `anlatim_ham.mp4`, `anlatim_ham.vtt` |
+| 6 | ffmpeg `subtitles` (altyazı videoya yakılır) | `anlatimli.mp4`, özet `anlatim_bilgi.json` |
+
+Hatta yapılan değişiklikler (yalnız anlatım tarafı):
+- Takım adları: `takim_config.py`. `MN_TAKIM_CONFIG` ortam değişkeni verilmezse `config_takimlar.json` (Barcelona/Espanyol) kullanılır ve LLM istemi, few-shot örnekleri ve şablon çıktısı birebir aynı kalır (sınandı: `spiker_akis.py` varsayılan çıktısı izlenen `anlatim_zaman_cizelgesi.json` ile aynı, 18/18 cümle). `--anlatim` adları kurulum json'undaki `takim_A`/`takim_B`'den ya da `--takim-adlari`'ndan alır; istem ve örneklerdeki geliştirme adları bunlarla değiştirilir.
+- `tts_uret.py --cikti-dir`: çıktılar proje kökü yerine verilen klasöre yazılır (verilmezse eski davranış).
+- `--anlatim` koşulları (25 fps, tam saniye aralık) GPU işinden önce denetlenir; aralık test kilidine değerse anlatım da durur.
+
+**Demo (kilitsiz, İng–Jap 1. devre 20:00–23:00, 1200–1380 sn):** `demo_engjpn_1200_1380/` (analiz çıktısı izlenmez; anlatım metinleri ve özetler izlenir, mp4 dosyaları yerelde).
+- Analiz: 21 olay (16 PAS, 5 TOP KAYBI), 116 dk (0,6–0,7 kare/sn; bu koşuda makine yüklüydü).
+- Anlatım: 22 cümle (9 olay, 4 pas grubu, 9 pencere özeti), 19'u LLM, 3'ü şablona geri dönüş; videoya 21'i girdi (1'i önceki sesle çakıştığı için atıldı). Süre 264 sn: LLM 181 sn (yükleme 63 + ısınma 35 dahil), Piper 29 sn (RTF 0,13), birleştirme 27 sn, altyazı 25 sn.
+- Çıktı: `demo_engjpn_1200_1380/anlatim/anlatimli.mp4` (183 sn, h264 + aac, altyazı yakılı).
+- Bu demo bir ölçüm değildir; anlatım metinleri insan tarafından puanlanmadı. Bazı LLM cümleleri doğru ama yavan ("İngiltere bu bölümde 0 pas yaptı…"), bazılarında temkinli ifade düşmüş; bu teste göre ayar yapılmadı.

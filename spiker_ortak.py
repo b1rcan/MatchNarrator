@@ -10,7 +10,8 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 T0, T1, MIN_ARA, GECIKME = 60.0, 150.0, 4.0, 0.5
-cfg = json.load(open(os.path.join(HERE, "config_takimlar.json"), encoding="utf-8"))
+import takim_config  # noqa: E402
+cfg = takim_config.yukle()   # vars. config_takimlar.json; MN_TAKIM_CONFIG ile baska mac
 REC = json.load(open(os.path.join(HERE, "olaylar_zengin.json"), encoding="utf-8"))
 WIN = json.load(open(os.path.join(HERE, "pencere_ozet.json"), encoding="utf-8"))
 

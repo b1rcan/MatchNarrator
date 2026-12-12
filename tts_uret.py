@@ -36,6 +36,13 @@ def yol(p):
     return p if os.path.isabs(p) else os.path.join(HERE, p)
 
 
+def kok(a):
+    """Cikti kok klasoru: --cikti-dir (verilirse) ya da proje klasoru (eski davranis)."""
+    d = yol(a.cikti_dir) if getattr(a, "cikti_dir", None) else HERE
+    os.makedirs(d, exist_ok=True)
+    return d
+
+
 def sonek(a):
     return f"_{a.etiket}" if a.etiket else ""
 
@@ -164,7 +171,7 @@ def hazirla(a):
             k["kac_kez"] += 1
             k["cumle_basi"] = k["cumle_basi"] and basta          # yalniz cumle basinda gorulduyse True (buyuk harf yazim kuralindan olabilir)
     liste = sorted(bil.values(), key=lambda x: (x["cumle_basi"], -x["kac_kez"], x["kelime"]))
-    bp = os.path.join(HERE, f"telaffuz_bilinmeyen_{a.backend}{sonek(a)}.json")
+    bp = os.path.join(kok(a), f"telaffuz_bilinmeyen_{a.backend}{sonek(a)}.json")
     json.dump(dict(_aciklama="Sozlukte olmayan, buyuk harfle baslayan kelimeler (olasi yabanci/ozel ad). cumle_basi=True: yalniz cumle basinda goruldu "
                              "(cogunlukla siradan kelime). Gerekirse telaffuz_sozlugu.json 'kelimeler' ya da 'bilinen_ozel_adlar' alanina ekleyin.",
                    sozluk=goreli(yol(a.sozluk)), girdi=goreli(yol(a.girdi)), kelimeler=liste),
@@ -176,7 +183,7 @@ def hazirla(a):
 
 
 def ic(a, cizelge, tel_bilgi):
-    out_dir = os.path.join(HERE, f"tts_cikti_{a.backend}{sonek(a)}")
+    out_dir = os.path.join(kok(a), f"tts_cikti_{a.backend}{sonek(a)}")
     os.makedirs(out_dir, exist_ok=True)
     if a.backend == "chatterbox":
         ollama_ps_uyari()
@@ -208,8 +215,8 @@ def ic(a, cizelge, tel_bilgi):
                ses_toplam_sn=round(sum(k["sure_sn"] for k in kayit), 2),
                rtf_ort=round(sum(u) / max(sum(k["sure_sn"] for k in kayit), 1e-9), 3),
                tepe_ram_mib=tepe_ram_mib(), gpu_once_mib=g0, gpu_model_yuklu_mib=g_yuk, gpu_tepe_mib=g_tepe, gpu_sonra_mib=nvsmi(), cumleler=kayit)
-    cp = os.path.join(HERE, f"anlatim_zaman_cizelgesi_{a.backend}{sonek(a)}.json")
-    lp = os.path.join(HERE, f"tts_uret_{a.backend}{sonek(a)}_log.json")
+    cp = os.path.join(kok(a), f"anlatim_zaman_cizelgesi_{a.backend}{sonek(a)}.json")
+    lp = os.path.join(kok(a), f"tts_uret_{a.backend}{sonek(a)}_log.json")
     json.dump(cizelge, open(cp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(log, open(lp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps({k: v for k, v in log.items() if k != "cumleler"}, ensure_ascii=False), flush=True)
@@ -222,6 +229,7 @@ def main():
     ap.add_argument("--backend", choices=["chatterbox", "piper"], required=True)
     ap.add_argument("--girdi", default="anlatim_zaman_cizelgesi.json")
     ap.add_argument("--etiket", default=None, help="cikti adi soneki (mevcut ciktilari ezmemek icin): tts_cikti_<backend>_<etiket>/ ...")
+    ap.add_argument("--cikti-dir", default=None, help="ciktilarin yazilacagi klasor (vars. proje klasoru); analiz.py --anlatim kullanir")
     ap.add_argument("--sozluk", default="telaffuz_sozlugu.json", help="telaffuz sozlugu (JSON)")
     ap.add_argument("--sozluk-yok", action="store_true", help="telaffuz katmanini kapat (konusma_metni = metin)")
     ap.add_argument("--piper-model", default=os.path.join("piper_modelleri", "tr_TR-dfki-medium.onnx"))

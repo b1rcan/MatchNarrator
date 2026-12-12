@@ -39,6 +39,9 @@ FEWSHOT = [
     ("Son on saniyede topa daha çok Espanyol sahip olmuş gibi görünüyor.", "Bu on saniyede top çoğunlukla Espanyol'da kalmış gibi görünüyor."),
     ("Barcelona sahanın ortasında topu yaklaşık 9 metre taşımış gibi duruyor.", "Barcelona sahanın ortasında topu yaklaşık 9 metre götürmüş gibi duruyor."),
 ]
+import takim_config  # noqa: E402  (MN_TAKIM_CONFIG verilmezse metinler degismez)
+SISTEM_KORUMALI = takim_config.uyarla(SISTEM_KORUMALI)
+FEWSHOT = [(takim_config.uyarla(a), takim_config.uyarla(b)) for a, b in FEWSHOT]
 TAKIMLAR = list(ok.IZINLI)
 HEDGE = ok.HEDGE
 

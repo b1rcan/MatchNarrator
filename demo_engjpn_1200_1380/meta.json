@@ -1,0 +1,9 @@
+{
+  "video": "C:\\Users\\gorur\\desktop\\futbol-ai-tez\\videolar\\england_japan_tactical_1080p.mp4",
+  "tracker": "botsort.yaml",
+  "fps": 25.0,
+  "start_frame": 30000,
+  "end_frame": 34500,
+  "width": 1920,
+  "height": 1080
+}

@@ -21,7 +21,8 @@ Adimlar (hepsi mevcut, ON KAYITLI parcalar; v2.1 olay motoru parametrelerine DOK
 TEST KILIDI: aralik kilitli araliga degerse hicbir sey okunmadan durur (test_kilidi.kilit_kontrol); her kare ayrica
 kare_kilitli ile denetlenir. Kurulum ornek kareleri de ayni denetimden gecer.
 
-Anlatim hatti (spiker/TTS/video birlestirme) bu dalda (v3-temel) yok; bu betik olaylar.csv'de durur.
+--anlatim: olaylar.csv'den sonra anlatim_hatti.uret (korumali spiker -> telaffuz -> Piper -> altyazili mp4) ->
+<cikti>/anlatim/anlatimli.mp4. Algilama/olay adimlari --anlatim'dan ETKILENMEZ (anlatim yalniz bitmis ciktilari okur).
 """
 import argparse
 import datetime
@@ -73,6 +74,10 @@ def ayristir():
     ap.add_argument("--aralik", nargs=2, type=float, required=True, metavar=("BAS", "BIT"), help="video saniyesi [bas, bit)")
     ap.add_argument("--cikti", required=True, help="cikti klasoru (bos ya da yok olmali)")
     ap.add_argument("--uzerine", action="store_true", help="dolu cikti klasorunun ustune yaz")
+    ap.add_argument("--anlatim", action="store_true", help="olaylardan sonra anlatimli altyazili mp4 uret (<cikti>/anlatim/anlatimli.mp4)")
+    ap.add_argument("--anlatim-mod", choices=["korumali", "sablon"], default="korumali", help="spiker metni: korumali LLM (Ollama) ya da sablon")
+    ap.add_argument("--anlatim-model", default="gemma3:4b", help="korumali modda Ollama modeli")
+    ap.add_argument("--takim-adlari", default=None, help='anlatim icin "A_adi,B_adi" (vars. kurulum json takim_A/takim_B)')
     ap.add_argument("--eksik-kurulum", action="store_true",
                     help="5'ten az ornekli kurulum sinifina izin ver (takim_degerlendir.py ile ayni kural; kayda gecer)")
     a = ap.parse_args()
@@ -167,6 +172,10 @@ def main():
     if end_f <= start_f:
         raise SystemExit("HATA: aralik video disinda")
     kilit_kontrol(video, start_f / fps, end_f / fps, "analiz.py")          # kilitliyse hicbir sey okunmadan durur
+    if a.anlatim and (abs(fps - 25.0) > 1e-6 or start_f % 25 or end_f % 25):   # anlatim kosullari GPU isinden ONCE
+        raise SystemExit("HATA: --anlatim 25 fps video ve tam saniye aralik ister (olay_zenginlestir/spiker_ozet sabitleri)")
+    if a.anlatim and a.takim_adlari and len(a.takim_adlari.split(",")) != 2:
+        raise SystemExit('HATA: --takim-adlari "A_adi,B_adi" biciminde olmali')
 
     if os.path.isdir(cikti) and os.listdir(cikti) and not a.uzerine:
         raise SystemExit(f"HATA: {cikti} bos degil (--uzerine ile ustune yazilir)")
@@ -361,6 +370,9 @@ def main():
     json.dump(bilgi, open(os.path.join(cikti, "analiz_bilgi.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"BITTI: {os.path.join(cikti, 'olaylar.csv')} | {len(ev)} olay {bilgi['olay_tip']} | "
           f"{bilgi['sure_sn']['toplam'] / 60:.1f} dk", flush=True)
+    if a.anlatim:
+        import anlatim_hatti
+        anlatim_hatti.uret(cikti, a.anlatim_mod, a.anlatim_model, a.takim_adlari, uzerine=a.uzerine)
 
 
 if __name__ == "__main__":

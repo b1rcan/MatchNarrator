@@ -1,0 +1,378 @@
+[
+ {
+  "t_sn": 1210.2,
+  "metin": "Son on saniyede top çoğunlukla İngiltere'ye geçmiş gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v01",
+  "tur": "pencere",
+  "kaynak_olay_ids": [],
+  "olay_t_sn": null,
+  "olay_ilk_t_sn": null,
+  "zaman_referansi": "pencere",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1215.16,
+  "metin": "Pas, İngiltere topu takım arkadaşına ulaştırmış gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PAS",
+  "id": "v02",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "analiz_30374"
+  ],
+  "olay_t_sn": 1214.96,
+  "olay_ilk_t_sn": 1214.96,
+  "zaman_referansi": "olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1220.2,
+  "metin": "Bu bölümde top ağırlıklı olarak İngiltere tarafında kalmış gibi.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v03",
+  "tur": "pencere",
+  "kaynak_olay_ids": [
+   "analiz_30374"
+  ],
+  "olay_t_sn": null,
+  "olay_ilk_t_sn": null,
+  "zaman_referansi": "pencere",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1231.04,
+  "metin": "Pas, İngiltere sahanın uç bölgelerinden birinde topu aktarmış gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PAS",
+  "id": "v04",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "analiz_30771"
+  ],
+  "olay_t_sn": 1230.84,
+  "olay_ilk_t_sn": 1230.84,
+  "zaman_referansi": "olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1243.72,
+  "metin": "3 pas art arda, İngiltere yapmış gibi görünüyor.",
+  "kaynak": "sablon_v3_geri_donus",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v05",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "analiz_31030",
+   "analiz_31069",
+   "analiz_31088"
+  ],
+  "olay_t_sn": 1243.52,
+  "olay_ilk_t_sn": 1241.2,
+  "zaman_referansi": "son_olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1250.2,
+  "metin": "Son on saniyede İngiltere 3 pas yapmış, Japonya 0 pas yapmış gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v06",
+  "tur": "pencere",
+  "kaynak_olay_ids": [
+   "analiz_31030",
+   "analiz_31069",
+   "analiz_31088"
+  ],
+  "olay_t_sn": null,
+  "olay_ilk_t_sn": null,
+  "zaman_referansi": "pencere",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1259.6,
+  "metin": "Pas, İngiltere topu yaklaşık 22 metre taşımış gibi duruyor.",
+  "kaynak": "sablon_v3_geri_donus",
+  "olay_tipi": "PAS",
+  "id": "v07",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "analiz_31485"
+  ],
+  "olay_t_sn": 1259.4,
+  "olay_ilk_t_sn": 1259.4,
+  "zaman_referansi": "olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1268.08,
+  "metin": "2 pasla İngiltere topu dolaştırıyor gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v08",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "analiz_31605",
+   "analiz_31697"
+  ],
+  "olay_t_sn": 1267.88,
+  "olay_ilk_t_sn": 1264.2,
+  "zaman_referansi": "son_olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1276.04,
+  "metin": "2 pas kısa sürede görüldü, top İngiltere oyuncularında gibi.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v09",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "analiz_31827",
+   "analiz_31896"
+  ],
+  "olay_t_sn": 1275.84,
+  "olay_ilk_t_sn": 1273.08,
+  "zaman_referansi": "son_olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1280.04,
+  "metin": "Pas, İngiltere oyunu orta alanda, kanat tarafında sürdürüyor gibi görünüyor.",
+  "kaynak": "sablon_v3_geri_donus",
+  "olay_tipi": "PAS",
+  "id": "v10",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "analiz_31971"
+  ],
+  "olay_t_sn": 1278.84,
+  "olay_ilk_t_sn": 1278.84,
+  "zaman_referansi": "olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1285.32,
+  "metin": "Pasla top, İngiltere oyuncusunun ayağına ulaşmış gibi.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PAS",
+  "id": "v11",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "analiz_32128"
+  ],
+  "olay_t_sn": 1285.12,
+  "olay_ilk_t_sn": 1285.12,
+  "zaman_referansi": "olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1290.2,
+  "metin": "Bu bölümde top ağırlıklı olarak İngiltere tarafında kalmış gibi.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v12",
+  "tur": "pencere",
+  "kaynak_olay_ids": [
+   "analiz_32128"
+  ],
+  "olay_t_sn": null,
+  "olay_ilk_t_sn": null,
+  "zaman_referansi": "pencere",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1298.36,
+  "metin": "Top kaybı, İngiltere topu kaptırmış, Japonya almış gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "TOP KAYBI",
+  "id": "v13",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "analiz_32454"
+  ],
+  "olay_t_sn": 1298.16,
+  "olay_ilk_t_sn": 1298.16,
+  "zaman_referansi": "olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1303.8,
+  "metin": "Top kaybı, top Japonya oyuncusuna geçmiş gibi duruyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "TOP KAYBI",
+  "id": "v14",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "analiz_32590"
+  ],
+  "olay_t_sn": 1303.6,
+  "olay_ilk_t_sn": 1303.6,
+  "zaman_referansi": "olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1310.2,
+  "metin": "Bu on saniyede top çoğunlukla Japonya'da kalmış gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v15",
+  "tur": "pencere",
+  "kaynak_olay_ids": [
+   "analiz_32590"
+  ],
+  "olay_t_sn": null,
+  "olay_ilk_t_sn": null,
+  "zaman_referansi": "pencere",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1318.12,
+  "metin": "2 pas, Japonya sahanın uç bölgelerinden birinde, kanat tarafında yapmış gibi duruyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PAS_GRUP",
+  "id": "v16",
+  "tur": "olay_grup",
+  "kaynak_olay_ids": [
+   "analiz_32880",
+   "analiz_32948"
+  ],
+  "olay_t_sn": 1317.92,
+  "olay_ilk_t_sn": 1315.2,
+  "zaman_referansi": "son_olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1322.2,
+  "metin": "İngiltere bu bölümde 0 pas yaptı, top kaybı sayısı 0 olarak devam ediyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v17",
+  "tur": "pencere",
+  "kaynak_olay_ids": [
+   "analiz_32880",
+   "analiz_32948"
+  ],
+  "olay_t_sn": null,
+  "olay_ilk_t_sn": null,
+  "zaman_referansi": "pencere",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1332.56,
+  "metin": "Top kaybı, Japonya sahanın ortasında topu ele geçirmiş gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "TOP KAYBI",
+  "id": "v18",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "analiz_33309"
+  ],
+  "olay_t_sn": 1332.36,
+  "olay_ilk_t_sn": 1332.36,
+  "zaman_referansi": "olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1341.6,
+  "metin": "Top kaybı, Japonya burada topu rakibe kaptırmış gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "TOP KAYBI",
+  "id": "v19",
+  "tur": "olay",
+  "kaynak_olay_ids": [
+   "analiz_33535"
+  ],
+  "olay_t_sn": 1341.4,
+  "olay_ilk_t_sn": 1341.4,
+  "zaman_referansi": "olay",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1350.2,
+  "metin": "Son on saniyede topa daha çok İngiltere sahip olmuş gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v20",
+  "tur": "pencere",
+  "kaynak_olay_ids": [
+   "analiz_33535"
+  ],
+  "olay_t_sn": null,
+  "olay_ilk_t_sn": null,
+  "zaman_referansi": "pencere",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1360.2,
+  "metin": "Bu bölümde top ağırlıklı olarak İngiltere tarafında kalmış gibi.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v21",
+  "tur": "pencere",
+  "kaynak_olay_ids": [],
+  "olay_t_sn": null,
+  "olay_ilk_t_sn": null,
+  "zaman_referansi": "pencere",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ },
+ {
+  "t_sn": 1370.2,
+  "metin": "On saniyelik bölümde İngiltere 0, Japonya 0 pas yaptı, gibi görünüyor.",
+  "kaynak": "llm_gemma3:4b_v3",
+  "olay_tipi": "PENCERE_OZETI",
+  "id": "v22",
+  "tur": "pencere",
+  "kaynak_olay_ids": [],
+  "olay_t_sn": null,
+  "olay_ilk_t_sn": null,
+  "zaman_referansi": "pencere",
+  "sablon_surumu": "v3",
+  "gecikme": 0.2,
+  "grup_zaman": "son"
+ }
+]

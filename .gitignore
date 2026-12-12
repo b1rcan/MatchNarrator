@@ -73,3 +73,6 @@ tts_cikti_*/
 
 # arayuz uretim loglari (arka plan sureci)
 arayuz_calisma/
+
+# analiz.py --anlatim demo ciktisi (buyuk CSV/mp4 yerelde; ozetler git add -f ile izlenir)
+demo_engjpn_*/

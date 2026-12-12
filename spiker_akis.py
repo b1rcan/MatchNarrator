@@ -36,6 +36,8 @@ FEWSHOT_V3 = [                                     # v3 (olay-once) sablon ornek
     ("Son on saniyede topa daha çok Espanyol sahip olmuş gibi görünüyor.", "Bu on saniyede top çoğunlukla Espanyol'da kalmış gibi görünüyor."),
     ("Pas, Barcelona sahanın ortasında topu yaklaşık 9 metre taşımış gibi duruyor.", "Pas, Barcelona sahanın ortasında topu yaklaşık 9 metre götürmüş gibi duruyor."),
 ]
+import takim_config  # noqa: E402  (MN_TAKIM_CONFIG verilmezse ornekler degismez)
+FEWSHOT_V3 = [(takim_config.uyarla(a), takim_config.uyarla(b)) for a, b in FEWSHOT_V3]
 
 
 V3_GECIKME = 0.2          # --sablon v3 varsayilan gecikme: OLCUM_19 taramasi, YALNIZ gelistirmede secildi (zamanlama_v4_sonuc.json; 'son' izgarasinda en iyi)

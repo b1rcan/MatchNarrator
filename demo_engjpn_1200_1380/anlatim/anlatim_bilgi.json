@@ -1,0 +1,44 @@
+{
+ "tarih": "2026-12-13T00:21:08",
+ "analiz_cikti": "C:\\Users\\gorur\\desktop\\futbol-ai-tez\\demo_engjpn_1200_1380",
+ "video": "C:\\Users\\gorur\\desktop\\futbol-ai-tez\\videolar\\england_japan_tactical_1080p.mp4",
+ "aralik_sn": [
+  1200.0,
+  1380.0
+ ],
+ "takimlar": {
+  "A": "İngiltere",
+  "B": "Japonya"
+ },
+ "mod": "korumali",
+ "model": "gemma3:4b",
+ "sablon": "v3",
+ "cumle": 22,
+ "kaynak_dagilimi": {
+  "llm_gemma3:4b_v3": 19,
+  "sablon_v3_geri_donus": 3
+ },
+ "tur_dagilimi": {
+  "olay": 9,
+  "olay_grup": 4,
+  "pencere": 9
+ },
+ "videoya_giren_cumle": 21,
+ "atilan_cumle": 1,
+ "cikti": {
+  "video": "C:\\Users\\gorur\\desktop\\futbol-ai-tez\\demo_engjpn_1200_1380\\anlatim\\anlatimli.mp4",
+  "ham_video": "C:\\Users\\gorur\\desktop\\futbol-ai-tez\\demo_engjpn_1200_1380\\anlatim\\anlatim_ham.mp4",
+  "altyazi": "C:\\Users\\gorur\\desktop\\futbol-ai-tez\\demo_engjpn_1200_1380\\anlatim\\anlatim_ham.vtt",
+  "cizelge": "C:\\Users\\gorur\\desktop\\futbol-ai-tez\\demo_engjpn_1200_1380\\anlatim\\anlatim_zaman_cizelgesi_piper.json"
+ },
+ "sure_sn": {
+  "1_olay_zenginlestir": 1.3,
+  "2_spiker_ozet": 0.9,
+  "3_spiker_akis": 180.9,
+  "4_tts_uret": 28.6,
+  "5_video_birlestir": 26.7,
+  "6_altyazi": 25.4,
+  "toplam": 263.8
+ },
+ "git": "d5ea1c4"
+}
