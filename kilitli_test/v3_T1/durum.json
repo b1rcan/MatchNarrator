@@ -1,0 +1,35 @@
+{
+ "sistem": "v3",
+ "aralik_adi": "T1",
+ "aralik": [
+  3600.0,
+  3780.0
+ ],
+ "deneme": 1,
+ "gecmis": [],
+ "baslangic": "2026-12-12T18:55:25",
+ "on_kayit_commit": "f3d1bc1230d38a552cd26ad632a38bb2ced6b4a5",
+ "head": "08b362b3eece238fee0a0b87a91605a4b714bfcf",
+ "etiket_commit": "08b362b3eece238fee0a0b87a91605a4b714bfcf",
+ "etiket_commit_f0": "daf8d7942e28ae2366cdf30e8a4128aad39d4929",
+ "etiket_sayisi": {
+  "T1": 40,
+  "T2": 37
+ },
+ "oyun_disi_kesit": 4,
+ "etiket_sha256_lf": {
+  "gercek_olaylar_engjpn_test.csv": "e026c7db2104810c0a359b1cb24e2546a4681e663371970864540b9eec024740",
+  "oyun_disi_engjpn_test.csv": "cd78c6531bff91b002bc19f0b73d50b5fc6fffa6ecd57cc66d7b97aa0615903d"
+ },
+ "surum": {
+  "python": "3.12.10",
+  "torch": "2.11.0+cu128",
+  "ultralytics": "8.4.175"
+ },
+ "durum": "bitti",
+ "cikis_kodu": 0,
+ "dogrulama_hatalari": [],
+ "uyarilar": [],
+ "bitis": "2026-12-12T19:22:41",
+ "olaylar_sha256_lf": "43743c8800d4807abfd4b5ce03ad599d373a1396ddd31ffcded8acda0eb22053"
+}
