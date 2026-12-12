@@ -1,0 +1,1370 @@
+{
+ "kural": {
+  "tol": 1.0,
+  "n_boot": 1000,
+  "tohum": 0,
+  "eslesme": "birebir, en yakin cift once, tip ayni",
+  "degisim": "her zaman FP"
+ },
+ "kapsam": {
+  "T1": {
+   "A": {
+    "etiket": 40,
+    "etiket_oyun_disi_icinde": 0,
+    "sistem": {
+     "v21": {
+      "tahmin": 12,
+      "degisim": 0,
+      "tablo": [
+       {
+        "grup": "GENEL",
+        "TP": 7,
+        "FP": 5,
+        "FN": 33,
+        "P": 0.583,
+        "R": 0.175,
+        "F1": 0.269,
+        "F1_CI95_alt": 0.125,
+        "F1_CI95_ust": 0.421
+       },
+       {
+        "grup": "PAS",
+        "TP": 6,
+        "FP": 4,
+        "FN": 26,
+        "P": 0.6,
+        "R": 0.188,
+        "F1": 0.286,
+        "F1_CI95_alt": 0.105,
+        "F1_CI95_ust": 0.436
+       },
+       {
+        "grup": "TOP KAYBI",
+        "TP": 1,
+        "FP": 1,
+        "FN": 7,
+        "P": 0.5,
+        "R": 0.125,
+        "F1": 0.2,
+        "F1_CI95_alt": 0.0,
+        "F1_CI95_ust": 0.5
+       }
+      ],
+      "zaman_farki": {
+       "n": 7,
+       "medyan": -0.08000000000038199,
+       "ort": -0.11428571428580524,
+       "std": 0.11414276774542795,
+       "mutlak_ort": 0.13714285714305724
+      },
+      "tip_karisikligi": [
+       [
+        "62:10.40",
+        "PAS",
+        "TOP KAYBI",
+        "62:10.20"
+       ]
+      ]
+     },
+     "v3": {
+      "tahmin": 23,
+      "degisim": 0,
+      "tablo": [
+       {
+        "grup": "GENEL",
+        "TP": 10,
+        "FP": 13,
+        "FN": 30,
+        "P": 0.435,
+        "R": 0.25,
+        "F1": 0.317,
+        "F1_CI95_alt": 0.172,
+        "F1_CI95_ust": 0.464
+       },
+       {
+        "grup": "PAS",
+        "TP": 10,
+        "FP": 5,
+        "FN": 22,
+        "P": 0.667,
+        "R": 0.312,
+        "F1": 0.426,
+        "F1_CI95_alt": 0.238,
+        "F1_CI95_ust": 0.577
+       },
+       {
+        "grup": "TOP KAYBI",
+        "TP": 0,
+        "FP": 8,
+        "FN": 8,
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "F1_CI95_alt": 0.0,
+        "F1_CI95_ust": 0.0
+       }
+      ],
+      "zaman_farki": {
+       "n": 10,
+       "medyan": -0.11999999999989086,
+       "ort": -0.10799999999994725,
+       "std": 0.15090836071367644,
+       "mutlak_ort": 0.1639999999998963
+      },
+      "tip_karisikligi": [
+       [
+        "61:39.56",
+        "PAS",
+        "TOP KAYBI",
+        "61:39.56"
+       ],
+       [
+        "62:49.56",
+        "PAS",
+        "TOP KAYBI",
+        "62:49.68"
+       ],
+       [
+        "61:53.76",
+        "PAS",
+        "TOP KAYBI",
+        "61:54.08"
+       ],
+       [
+        "61:09.04",
+        "PAS",
+        "TOP KAYBI",
+        "61:08.48"
+       ],
+       [
+        "61:18.84",
+        "TOP KAYBI",
+        "PAS",
+        "61:19.56"
+       ],
+       [
+        "61:56.24",
+        "TOP KAYBI",
+        "PAS",
+        "61:57.24"
+       ]
+      ]
+     }
+    },
+    "fark_v3_eksi_v21": [
+     {
+      "grup": "GENEL",
+      "F1_taban": 0.269,
+      "F1_ayar": 0.317,
+      "fark": 0.048,
+      "CI_alt": -0.153,
+      "CI_ust": 0.251,
+      "P_fark_pozitif": 0.67
+     },
+     {
+      "grup": "PAS",
+      "F1_taban": 0.286,
+      "F1_ayar": 0.426,
+      "fark": 0.14,
+      "CI_alt": -0.092,
+      "CI_ust": 0.36,
+      "P_fark_pozitif": 0.87
+     },
+     {
+      "grup": "TOP KAYBI",
+      "F1_taban": 0.2,
+      "F1_ayar": 0.0,
+      "fark": -0.2,
+      "CI_alt": -0.526,
+      "CI_ust": 0.0,
+      "P_fark_pozitif": 0.0
+     }
+    ]
+   },
+   "B": {
+    "etiket": 40,
+    "etiket_oyun_disi_icinde": 0,
+    "sistem": {
+     "v21": {
+      "tahmin": 12,
+      "degisim": 0,
+      "tablo": [
+       {
+        "grup": "GENEL",
+        "TP": 7,
+        "FP": 5,
+        "FN": 33,
+        "P": 0.583,
+        "R": 0.175,
+        "F1": 0.269,
+        "F1_CI95_alt": 0.125,
+        "F1_CI95_ust": 0.421
+       },
+       {
+        "grup": "PAS",
+        "TP": 6,
+        "FP": 4,
+        "FN": 26,
+        "P": 0.6,
+        "R": 0.188,
+        "F1": 0.286,
+        "F1_CI95_alt": 0.105,
+        "F1_CI95_ust": 0.436
+       },
+       {
+        "grup": "TOP KAYBI",
+        "TP": 1,
+        "FP": 1,
+        "FN": 7,
+        "P": 0.5,
+        "R": 0.125,
+        "F1": 0.2,
+        "F1_CI95_alt": 0.0,
+        "F1_CI95_ust": 0.5
+       }
+      ],
+      "zaman_farki": {
+       "n": 7,
+       "medyan": -0.08000000000038199,
+       "ort": -0.11428571428580524,
+       "std": 0.11414276774542795,
+       "mutlak_ort": 0.13714285714305724
+      },
+      "tip_karisikligi": [
+       [
+        "62:10.40",
+        "PAS",
+        "TOP KAYBI",
+        "62:10.20"
+       ]
+      ]
+     },
+     "v3": {
+      "tahmin": 22,
+      "degisim": 0,
+      "tablo": [
+       {
+        "grup": "GENEL",
+        "TP": 10,
+        "FP": 12,
+        "FN": 30,
+        "P": 0.455,
+        "R": 0.25,
+        "F1": 0.323,
+        "F1_CI95_alt": 0.175,
+        "F1_CI95_ust": 0.471
+       },
+       {
+        "grup": "PAS",
+        "TP": 10,
+        "FP": 5,
+        "FN": 22,
+        "P": 0.667,
+        "R": 0.312,
+        "F1": 0.426,
+        "F1_CI95_alt": 0.238,
+        "F1_CI95_ust": 0.577
+       },
+       {
+        "grup": "TOP KAYBI",
+        "TP": 0,
+        "FP": 7,
+        "FN": 8,
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "F1_CI95_alt": 0.0,
+        "F1_CI95_ust": 0.0
+       }
+      ],
+      "zaman_farki": {
+       "n": 10,
+       "medyan": -0.11999999999989086,
+       "ort": -0.10799999999994725,
+       "std": 0.15090836071367644,
+       "mutlak_ort": 0.1639999999998963
+      },
+      "tip_karisikligi": [
+       [
+        "61:39.56",
+        "PAS",
+        "TOP KAYBI",
+        "61:39.56"
+       ],
+       [
+        "62:49.56",
+        "PAS",
+        "TOP KAYBI",
+        "62:49.68"
+       ],
+       [
+        "61:53.76",
+        "PAS",
+        "TOP KAYBI",
+        "61:54.08"
+       ],
+       [
+        "61:09.04",
+        "PAS",
+        "TOP KAYBI",
+        "61:08.48"
+       ],
+       [
+        "61:18.84",
+        "TOP KAYBI",
+        "PAS",
+        "61:19.56"
+       ],
+       [
+        "61:56.24",
+        "TOP KAYBI",
+        "PAS",
+        "61:57.24"
+       ]
+      ]
+     }
+    },
+    "fark_v3_eksi_v21": [
+     {
+      "grup": "GENEL",
+      "F1_taban": 0.269,
+      "F1_ayar": 0.323,
+      "fark": 0.053,
+      "CI_alt": -0.15,
+      "CI_ust": 0.252,
+      "P_fark_pozitif": 0.685
+     },
+     {
+      "grup": "PAS",
+      "F1_taban": 0.286,
+      "F1_ayar": 0.426,
+      "fark": 0.14,
+      "CI_alt": -0.092,
+      "CI_ust": 0.36,
+      "P_fark_pozitif": 0.87
+     },
+     {
+      "grup": "TOP KAYBI",
+      "F1_taban": 0.2,
+      "F1_ayar": 0.0,
+      "fark": -0.2,
+      "CI_alt": -0.526,
+      "CI_ust": 0.0,
+      "P_fark_pozitif": 0.0
+     }
+    ]
+   }
+  },
+  "T2": {
+   "A": {
+    "etiket": 37,
+    "etiket_oyun_disi_icinde": 0,
+    "sistem": {
+     "v21": {
+      "tahmin": 19,
+      "degisim": 0,
+      "tablo": [
+       {
+        "grup": "GENEL",
+        "TP": 7,
+        "FP": 12,
+        "FN": 30,
+        "P": 0.368,
+        "R": 0.189,
+        "F1": 0.25,
+        "F1_CI95_alt": 0.115,
+        "F1_CI95_ust": 0.393
+       },
+       {
+        "grup": "PAS",
+        "TP": 7,
+        "FP": 1,
+        "FN": 22,
+        "P": 0.875,
+        "R": 0.241,
+        "F1": 0.378,
+        "F1_CI95_alt": 0.182,
+        "F1_CI95_ust": 0.571
+       },
+       {
+        "grup": "TOP KAYBI",
+        "TP": 0,
+        "FP": 11,
+        "FN": 8,
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "F1_CI95_alt": 0.0,
+        "F1_CI95_ust": 0.0
+       }
+      ],
+      "zaman_farki": {
+       "n": 7,
+       "medyan": -0.08000000000083674,
+       "ort": -0.1142857142858702,
+       "std": 0.08141603913587889,
+       "mutlak_ort": 0.1142857142858702
+      },
+      "tip_karisikligi": [
+       [
+        "80:02.92",
+        "PAS",
+        "TOP KAYBI",
+        "80:02.88"
+       ],
+       [
+        "82:18.24",
+        "PAS",
+        "TOP KAYBI",
+        "82:18.20"
+       ],
+       [
+        "82:21.76",
+        "PAS",
+        "TOP KAYBI",
+        "82:21.72"
+       ],
+       [
+        "82:58.24",
+        "PAS",
+        "TOP KAYBI",
+        "82:58.20"
+       ],
+       [
+        "82:59.12",
+        "PAS",
+        "TOP KAYBI",
+        "82:58.92"
+       ],
+       [
+        "80:10.72",
+        "PAS",
+        "TOP KAYBI",
+        "80:10.48"
+       ],
+       [
+        "82:47.84",
+        "PAS",
+        "TOP KAYBI",
+        "82:47.32"
+       ],
+       [
+        "82:16.04",
+        "PAS",
+        "TOP KAYBI",
+        "82:16.96"
+       ]
+      ]
+     },
+     "v3": {
+      "tahmin": 20,
+      "degisim": 0,
+      "tablo": [
+       {
+        "grup": "GENEL",
+        "TP": 10,
+        "FP": 10,
+        "FN": 27,
+        "P": 0.5,
+        "R": 0.27,
+        "F1": 0.351,
+        "F1_CI95_alt": 0.192,
+        "F1_CI95_ust": 0.508
+       },
+       {
+        "grup": "PAS",
+        "TP": 10,
+        "FP": 4,
+        "FN": 19,
+        "P": 0.714,
+        "R": 0.345,
+        "F1": 0.465,
+        "F1_CI95_alt": 0.263,
+        "F1_CI95_ust": 0.653
+       },
+       {
+        "grup": "TOP KAYBI",
+        "TP": 0,
+        "FP": 6,
+        "FN": 8,
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "F1_CI95_alt": 0.0,
+        "F1_CI95_ust": 0.0
+       }
+      ],
+      "zaman_farki": {
+       "n": 10,
+       "medyan": -0.09999999999990905,
+       "ort": -0.08799999999991996,
+       "std": 0.17054162085691787,
+       "mutlak_ort": 0.15200000000004366
+      },
+      "tip_karisikligi": [
+       [
+        "82:47.84",
+        "PAS",
+        "TOP KAYBI",
+        "82:47.32"
+       ],
+       [
+        "82:13.56",
+        "PAS",
+        "TOP KAYBI",
+        "82:12.68"
+       ]
+      ]
+     }
+    },
+    "fark_v3_eksi_v21": [
+     {
+      "grup": "GENEL",
+      "F1_taban": 0.25,
+      "F1_ayar": 0.351,
+      "fark": 0.101,
+      "CI_alt": -0.094,
+      "CI_ust": 0.275,
+      "P_fark_pozitif": 0.85
+     },
+     {
+      "grup": "PAS",
+      "F1_taban": 0.378,
+      "F1_ayar": 0.465,
+      "fark": 0.087,
+      "CI_alt": -0.156,
+      "CI_ust": 0.314,
+      "P_fark_pozitif": 0.761
+     },
+     {
+      "grup": "TOP KAYBI",
+      "F1_taban": 0.0,
+      "F1_ayar": 0.0,
+      "fark": 0.0,
+      "CI_alt": 0.0,
+      "CI_ust": 0.0,
+      "P_fark_pozitif": 0.0
+     }
+    ]
+   },
+   "B": {
+    "etiket": 37,
+    "etiket_oyun_disi_icinde": 0,
+    "sistem": {
+     "v21": {
+      "tahmin": 19,
+      "degisim": 0,
+      "tablo": [
+       {
+        "grup": "GENEL",
+        "TP": 7,
+        "FP": 12,
+        "FN": 30,
+        "P": 0.368,
+        "R": 0.189,
+        "F1": 0.25,
+        "F1_CI95_alt": 0.115,
+        "F1_CI95_ust": 0.393
+       },
+       {
+        "grup": "PAS",
+        "TP": 7,
+        "FP": 1,
+        "FN": 22,
+        "P": 0.875,
+        "R": 0.241,
+        "F1": 0.378,
+        "F1_CI95_alt": 0.182,
+        "F1_CI95_ust": 0.571
+       },
+       {
+        "grup": "TOP KAYBI",
+        "TP": 0,
+        "FP": 11,
+        "FN": 8,
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "F1_CI95_alt": 0.0,
+        "F1_CI95_ust": 0.0
+       }
+      ],
+      "zaman_farki": {
+       "n": 7,
+       "medyan": -0.08000000000083674,
+       "ort": -0.1142857142858702,
+       "std": 0.08141603913587889,
+       "mutlak_ort": 0.1142857142858702
+      },
+      "tip_karisikligi": [
+       [
+        "80:02.92",
+        "PAS",
+        "TOP KAYBI",
+        "80:02.88"
+       ],
+       [
+        "82:18.24",
+        "PAS",
+        "TOP KAYBI",
+        "82:18.20"
+       ],
+       [
+        "82:21.76",
+        "PAS",
+        "TOP KAYBI",
+        "82:21.72"
+       ],
+       [
+        "82:58.24",
+        "PAS",
+        "TOP KAYBI",
+        "82:58.20"
+       ],
+       [
+        "82:59.12",
+        "PAS",
+        "TOP KAYBI",
+        "82:58.92"
+       ],
+       [
+        "80:10.72",
+        "PAS",
+        "TOP KAYBI",
+        "80:10.48"
+       ],
+       [
+        "82:47.84",
+        "PAS",
+        "TOP KAYBI",
+        "82:47.32"
+       ],
+       [
+        "82:16.04",
+        "PAS",
+        "TOP KAYBI",
+        "82:16.96"
+       ]
+      ]
+     },
+     "v3": {
+      "tahmin": 20,
+      "degisim": 0,
+      "tablo": [
+       {
+        "grup": "GENEL",
+        "TP": 10,
+        "FP": 10,
+        "FN": 27,
+        "P": 0.5,
+        "R": 0.27,
+        "F1": 0.351,
+        "F1_CI95_alt": 0.192,
+        "F1_CI95_ust": 0.508
+       },
+       {
+        "grup": "PAS",
+        "TP": 10,
+        "FP": 4,
+        "FN": 19,
+        "P": 0.714,
+        "R": 0.345,
+        "F1": 0.465,
+        "F1_CI95_alt": 0.263,
+        "F1_CI95_ust": 0.653
+       },
+       {
+        "grup": "TOP KAYBI",
+        "TP": 0,
+        "FP": 6,
+        "FN": 8,
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "F1_CI95_alt": 0.0,
+        "F1_CI95_ust": 0.0
+       }
+      ],
+      "zaman_farki": {
+       "n": 10,
+       "medyan": -0.09999999999990905,
+       "ort": -0.08799999999991996,
+       "std": 0.17054162085691787,
+       "mutlak_ort": 0.15200000000004366
+      },
+      "tip_karisikligi": [
+       [
+        "82:47.84",
+        "PAS",
+        "TOP KAYBI",
+        "82:47.32"
+       ],
+       [
+        "82:13.56",
+        "PAS",
+        "TOP KAYBI",
+        "82:12.68"
+       ]
+      ]
+     }
+    },
+    "fark_v3_eksi_v21": [
+     {
+      "grup": "GENEL",
+      "F1_taban": 0.25,
+      "F1_ayar": 0.351,
+      "fark": 0.101,
+      "CI_alt": -0.094,
+      "CI_ust": 0.275,
+      "P_fark_pozitif": 0.85
+     },
+     {
+      "grup": "PAS",
+      "F1_taban": 0.378,
+      "F1_ayar": 0.465,
+      "fark": 0.087,
+      "CI_alt": -0.156,
+      "CI_ust": 0.314,
+      "P_fark_pozitif": 0.761
+     },
+     {
+      "grup": "TOP KAYBI",
+      "F1_taban": 0.0,
+      "F1_ayar": 0.0,
+      "fark": 0.0,
+      "CI_alt": 0.0,
+      "CI_ust": 0.0,
+      "P_fark_pozitif": 0.0
+     }
+    ]
+   }
+  },
+  "BIRLESIK": {
+   "A": {
+    "etiket": 77,
+    "etiket_oyun_disi_icinde": 0,
+    "sistem": {
+     "v21": {
+      "tahmin": 31,
+      "degisim": 0,
+      "tablo": [
+       {
+        "grup": "GENEL",
+        "TP": 14,
+        "FP": 17,
+        "FN": 63,
+        "P": 0.452,
+        "R": 0.182,
+        "F1": 0.259,
+        "F1_CI95_alt": 0.157,
+        "F1_CI95_ust": 0.365
+       },
+       {
+        "grup": "PAS",
+        "TP": 13,
+        "FP": 5,
+        "FN": 48,
+        "P": 0.722,
+        "R": 0.213,
+        "F1": 0.329,
+        "F1_CI95_alt": 0.192,
+        "F1_CI95_ust": 0.465
+       },
+       {
+        "grup": "TOP KAYBI",
+        "TP": 1,
+        "FP": 12,
+        "FN": 15,
+        "P": 0.077,
+        "R": 0.062,
+        "F1": 0.069,
+        "F1_CI95_alt": 0.0,
+        "F1_CI95_ust": 0.25
+       }
+      ],
+      "zaman_farki": {
+       "n": 14,
+       "medyan": -0.08000000000060936,
+       "ort": -0.11428571428583771,
+       "std": 0.09524981612862125,
+       "mutlak_ort": 0.12571428571446372
+      },
+      "tip_karisikligi": [
+       [
+        "80:02.92",
+        "PAS",
+        "TOP KAYBI",
+        "80:02.88"
+       ],
+       [
+        "82:18.24",
+        "PAS",
+        "TOP KAYBI",
+        "82:18.20"
+       ],
+       [
+        "82:21.76",
+        "PAS",
+        "TOP KAYBI",
+        "82:21.72"
+       ],
+       [
+        "82:58.24",
+        "PAS",
+        "TOP KAYBI",
+        "82:58.20"
+       ],
+       [
+        "82:59.12",
+        "PAS",
+        "TOP KAYBI",
+        "82:58.92"
+       ],
+       [
+        "62:10.40",
+        "PAS",
+        "TOP KAYBI",
+        "62:10.20"
+       ],
+       [
+        "80:10.72",
+        "PAS",
+        "TOP KAYBI",
+        "80:10.48"
+       ],
+       [
+        "82:47.84",
+        "PAS",
+        "TOP KAYBI",
+        "82:47.32"
+       ],
+       [
+        "82:16.04",
+        "PAS",
+        "TOP KAYBI",
+        "82:16.96"
+       ]
+      ]
+     },
+     "v3": {
+      "tahmin": 43,
+      "degisim": 0,
+      "tablo": [
+       {
+        "grup": "GENEL",
+        "TP": 20,
+        "FP": 23,
+        "FN": 57,
+        "P": 0.465,
+        "R": 0.26,
+        "F1": 0.333,
+        "F1_CI95_alt": 0.214,
+        "F1_CI95_ust": 0.438
+       },
+       {
+        "grup": "PAS",
+        "TP": 20,
+        "FP": 9,
+        "FN": 41,
+        "P": 0.69,
+        "R": 0.328,
+        "F1": 0.444,
+        "F1_CI95_alt": 0.333,
+        "F1_CI95_ust": 0.557
+       },
+       {
+        "grup": "TOP KAYBI",
+        "TP": 0,
+        "FP": 14,
+        "FN": 16,
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "F1_CI95_alt": 0.0,
+        "F1_CI95_ust": 0.0
+       }
+      ],
+      "zaman_farki": {
+       "n": 20,
+       "medyan": -0.11999999999989086,
+       "ort": -0.09799999999993361,
+       "std": 0.15706518928208885,
+       "mutlak_ort": 0.15799999999997
+      },
+      "tip_karisikligi": [
+       [
+        "61:39.56",
+        "PAS",
+        "TOP KAYBI",
+        "61:39.56"
+       ],
+       [
+        "62:49.56",
+        "PAS",
+        "TOP KAYBI",
+        "62:49.68"
+       ],
+       [
+        "61:53.76",
+        "PAS",
+        "TOP KAYBI",
+        "61:54.08"
+       ],
+       [
+        "82:47.84",
+        "PAS",
+        "TOP KAYBI",
+        "82:47.32"
+       ],
+       [
+        "61:09.04",
+        "PAS",
+        "TOP KAYBI",
+        "61:08.48"
+       ],
+       [
+        "61:18.84",
+        "TOP KAYBI",
+        "PAS",
+        "61:19.56"
+       ],
+       [
+        "82:13.56",
+        "PAS",
+        "TOP KAYBI",
+        "82:12.68"
+       ],
+       [
+        "61:56.24",
+        "TOP KAYBI",
+        "PAS",
+        "61:57.24"
+       ]
+      ]
+     }
+    },
+    "fark_v3_eksi_v21": [
+     {
+      "grup": "GENEL",
+      "F1_taban": 0.259,
+      "F1_ayar": 0.333,
+      "fark": 0.074,
+      "CI_alt": -0.059,
+      "CI_ust": 0.199,
+      "P_fark_pozitif": 0.858
+     },
+     {
+      "grup": "PAS",
+      "F1_taban": 0.329,
+      "F1_ayar": 0.444,
+      "fark": 0.115,
+      "CI_alt": -0.044,
+      "CI_ust": 0.271,
+      "P_fark_pozitif": 0.924
+     },
+     {
+      "grup": "TOP KAYBI",
+      "F1_taban": 0.069,
+      "F1_ayar": 0.0,
+      "fark": -0.069,
+      "CI_alt": -0.214,
+      "CI_ust": 0.0,
+      "P_fark_pozitif": 0.0
+     }
+    ]
+   },
+   "B": {
+    "etiket": 77,
+    "etiket_oyun_disi_icinde": 0,
+    "sistem": {
+     "v21": {
+      "tahmin": 31,
+      "degisim": 0,
+      "tablo": [
+       {
+        "grup": "GENEL",
+        "TP": 14,
+        "FP": 17,
+        "FN": 63,
+        "P": 0.452,
+        "R": 0.182,
+        "F1": 0.259,
+        "F1_CI95_alt": 0.157,
+        "F1_CI95_ust": 0.365
+       },
+       {
+        "grup": "PAS",
+        "TP": 13,
+        "FP": 5,
+        "FN": 48,
+        "P": 0.722,
+        "R": 0.213,
+        "F1": 0.329,
+        "F1_CI95_alt": 0.192,
+        "F1_CI95_ust": 0.465
+       },
+       {
+        "grup": "TOP KAYBI",
+        "TP": 1,
+        "FP": 12,
+        "FN": 15,
+        "P": 0.077,
+        "R": 0.062,
+        "F1": 0.069,
+        "F1_CI95_alt": 0.0,
+        "F1_CI95_ust": 0.25
+       }
+      ],
+      "zaman_farki": {
+       "n": 14,
+       "medyan": -0.08000000000060936,
+       "ort": -0.11428571428583771,
+       "std": 0.09524981612862125,
+       "mutlak_ort": 0.12571428571446372
+      },
+      "tip_karisikligi": [
+       [
+        "80:02.92",
+        "PAS",
+        "TOP KAYBI",
+        "80:02.88"
+       ],
+       [
+        "82:18.24",
+        "PAS",
+        "TOP KAYBI",
+        "82:18.20"
+       ],
+       [
+        "82:21.76",
+        "PAS",
+        "TOP KAYBI",
+        "82:21.72"
+       ],
+       [
+        "82:58.24",
+        "PAS",
+        "TOP KAYBI",
+        "82:58.20"
+       ],
+       [
+        "82:59.12",
+        "PAS",
+        "TOP KAYBI",
+        "82:58.92"
+       ],
+       [
+        "62:10.40",
+        "PAS",
+        "TOP KAYBI",
+        "62:10.20"
+       ],
+       [
+        "80:10.72",
+        "PAS",
+        "TOP KAYBI",
+        "80:10.48"
+       ],
+       [
+        "82:47.84",
+        "PAS",
+        "TOP KAYBI",
+        "82:47.32"
+       ],
+       [
+        "82:16.04",
+        "PAS",
+        "TOP KAYBI",
+        "82:16.96"
+       ]
+      ]
+     },
+     "v3": {
+      "tahmin": 42,
+      "degisim": 0,
+      "tablo": [
+       {
+        "grup": "GENEL",
+        "TP": 20,
+        "FP": 22,
+        "FN": 57,
+        "P": 0.476,
+        "R": 0.26,
+        "F1": 0.336,
+        "F1_CI95_alt": 0.216,
+        "F1_CI95_ust": 0.441
+       },
+       {
+        "grup": "PAS",
+        "TP": 20,
+        "FP": 9,
+        "FN": 41,
+        "P": 0.69,
+        "R": 0.328,
+        "F1": 0.444,
+        "F1_CI95_alt": 0.333,
+        "F1_CI95_ust": 0.557
+       },
+       {
+        "grup": "TOP KAYBI",
+        "TP": 0,
+        "FP": 13,
+        "FN": 16,
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0,
+        "F1_CI95_alt": 0.0,
+        "F1_CI95_ust": 0.0
+       }
+      ],
+      "zaman_farki": {
+       "n": 20,
+       "medyan": -0.11999999999989086,
+       "ort": -0.09799999999993361,
+       "std": 0.15706518928208885,
+       "mutlak_ort": 0.15799999999997
+      },
+      "tip_karisikligi": [
+       [
+        "61:39.56",
+        "PAS",
+        "TOP KAYBI",
+        "61:39.56"
+       ],
+       [
+        "62:49.56",
+        "PAS",
+        "TOP KAYBI",
+        "62:49.68"
+       ],
+       [
+        "61:53.76",
+        "PAS",
+        "TOP KAYBI",
+        "61:54.08"
+       ],
+       [
+        "82:47.84",
+        "PAS",
+        "TOP KAYBI",
+        "82:47.32"
+       ],
+       [
+        "61:09.04",
+        "PAS",
+        "TOP KAYBI",
+        "61:08.48"
+       ],
+       [
+        "61:18.84",
+        "TOP KAYBI",
+        "PAS",
+        "61:19.56"
+       ],
+       [
+        "82:13.56",
+        "PAS",
+        "TOP KAYBI",
+        "82:12.68"
+       ],
+       [
+        "61:56.24",
+        "TOP KAYBI",
+        "PAS",
+        "61:57.24"
+       ]
+      ]
+     }
+    },
+    "fark_v3_eksi_v21": [
+     {
+      "grup": "GENEL",
+      "F1_taban": 0.259,
+      "F1_ayar": 0.336,
+      "fark": 0.077,
+      "CI_alt": -0.057,
+      "CI_ust": 0.201,
+      "P_fark_pozitif": 0.867
+     },
+     {
+      "grup": "PAS",
+      "F1_taban": 0.329,
+      "F1_ayar": 0.444,
+      "fark": 0.115,
+      "CI_alt": -0.044,
+      "CI_ust": 0.271,
+      "P_fark_pozitif": 0.924
+     },
+     {
+      "grup": "TOP KAYBI",
+      "F1_taban": 0.069,
+      "F1_ayar": 0.0,
+      "fark": -0.069,
+      "CI_alt": -0.214,
+      "CI_ust": 0.0,
+      "P_fark_pozitif": 0.0
+     }
+    ]
+   }
+  }
+ },
+ "birincil": {
+  "grup": "GENEL",
+  "F1_taban": 0.259,
+  "F1_ayar": 0.333,
+  "fark": 0.074,
+  "CI_alt": -0.059,
+  "CI_ust": 0.199,
+  "P_fark_pozitif": 0.858
+ },
+ "birincil_yorum": "fark gosterilemedi (%95 araligi 0'i iceriyor)",
+ "etiket_sha256_lf": {
+  "gercek_olaylar_engjpn_test.csv": "e026c7db2104810c0a359b1cb24e2546a4681e663371970864540b9eec024740",
+  "oyun_disi_engjpn_test.csv": "cd78c6531bff91b002bc19f0b73d50b5fc6fffa6ecd57cc66d7b97aa0615903d"
+ },
+ "head": "42ef74146b882f61f2bf3ea9b0f0e5a68bc602d4",
+ "on_kayit_commit": "f3d1bc1230d38a552cd26ad632a38bb2ced6b4a5",
+ "etiket_commit": "08b362b3eece238fee0a0b87a91605a4b714bfcf",
+ "kosular": {
+  "v21_T1": {
+   "sistem": "v21",
+   "aralik_adi": "T1",
+   "aralik": [
+    3600.0,
+    3780.0
+   ],
+   "deneme": 1,
+   "gecmis": [],
+   "baslangic": "2026-12-12T17:36:07",
+   "on_kayit_commit": "f3d1bc1230d38a552cd26ad632a38bb2ced6b4a5",
+   "head": "08b362b3eece238fee0a0b87a91605a4b714bfcf",
+   "etiket_commit": "08b362b3eece238fee0a0b87a91605a4b714bfcf",
+   "etiket_commit_f0": "daf8d7942e28ae2366cdf30e8a4128aad39d4929",
+   "etiket_sayisi": {
+    "T1": 40,
+    "T2": 37
+   },
+   "oyun_disi_kesit": 4,
+   "etiket_sha256_lf": {
+    "gercek_olaylar_engjpn_test.csv": "e026c7db2104810c0a359b1cb24e2546a4681e663371970864540b9eec024740",
+    "oyun_disi_engjpn_test.csv": "cd78c6531bff91b002bc19f0b73d50b5fc6fffa6ecd57cc66d7b97aa0615903d"
+   },
+   "surum": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.175"
+   },
+   "durum": "bitti",
+   "cikis_kodu": 0,
+   "dogrulama_hatalari": [],
+   "uyarilar": [],
+   "bitis": "2026-12-12T18:16:35",
+   "olaylar_sha256_lf": "1927a5be934104282a9b3987a569ddfe6f975fdb57702561934eb7c4d41a4102"
+  },
+  "v21_T2": {
+   "sistem": "v21",
+   "aralik_adi": "T2",
+   "aralik": [
+    4800.0,
+    4980.0
+   ],
+   "deneme": 1,
+   "gecmis": [],
+   "baslangic": "2026-12-12T18:16:37",
+   "on_kayit_commit": "f3d1bc1230d38a552cd26ad632a38bb2ced6b4a5",
+   "head": "08b362b3eece238fee0a0b87a91605a4b714bfcf",
+   "etiket_commit": "08b362b3eece238fee0a0b87a91605a4b714bfcf",
+   "etiket_commit_f0": "daf8d7942e28ae2366cdf30e8a4128aad39d4929",
+   "etiket_sayisi": {
+    "T1": 40,
+    "T2": 37
+   },
+   "oyun_disi_kesit": 4,
+   "etiket_sha256_lf": {
+    "gercek_olaylar_engjpn_test.csv": "e026c7db2104810c0a359b1cb24e2546a4681e663371970864540b9eec024740",
+    "oyun_disi_engjpn_test.csv": "cd78c6531bff91b002bc19f0b73d50b5fc6fffa6ecd57cc66d7b97aa0615903d"
+   },
+   "surum": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.175"
+   },
+   "durum": "bitti",
+   "cikis_kodu": 0,
+   "dogrulama_hatalari": [],
+   "uyarilar": [],
+   "bitis": "2026-12-12T18:55:23",
+   "olaylar_sha256_lf": "bc907336a36011c54154f9c63bbec9ab861a6d61e3305ef4ac1e5e419255c57d"
+  },
+  "v3_T1": {
+   "sistem": "v3",
+   "aralik_adi": "T1",
+   "aralik": [
+    3600.0,
+    3780.0
+   ],
+   "deneme": 1,
+   "gecmis": [],
+   "baslangic": "2026-12-12T18:55:25",
+   "on_kayit_commit": "f3d1bc1230d38a552cd26ad632a38bb2ced6b4a5",
+   "head": "08b362b3eece238fee0a0b87a91605a4b714bfcf",
+   "etiket_commit": "08b362b3eece238fee0a0b87a91605a4b714bfcf",
+   "etiket_commit_f0": "daf8d7942e28ae2366cdf30e8a4128aad39d4929",
+   "etiket_sayisi": {
+    "T1": 40,
+    "T2": 37
+   },
+   "oyun_disi_kesit": 4,
+   "etiket_sha256_lf": {
+    "gercek_olaylar_engjpn_test.csv": "e026c7db2104810c0a359b1cb24e2546a4681e663371970864540b9eec024740",
+    "oyun_disi_engjpn_test.csv": "cd78c6531bff91b002bc19f0b73d50b5fc6fffa6ecd57cc66d7b97aa0615903d"
+   },
+   "surum": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.175"
+   },
+   "durum": "bitti",
+   "cikis_kodu": 0,
+   "dogrulama_hatalari": [],
+   "uyarilar": [],
+   "bitis": "2026-12-12T19:22:41",
+   "olaylar_sha256_lf": "43743c8800d4807abfd4b5ce03ad599d373a1396ddd31ffcded8acda0eb22053"
+  },
+  "v3_T2": {
+   "sistem": "v3",
+   "aralik_adi": "T2",
+   "aralik": [
+    4800.0,
+    4980.0
+   ],
+   "deneme": 1,
+   "gecmis": [],
+   "baslangic": "2026-12-12T19:22:43",
+   "on_kayit_commit": "f3d1bc1230d38a552cd26ad632a38bb2ced6b4a5",
+   "head": "08b362b3eece238fee0a0b87a91605a4b714bfcf",
+   "etiket_commit": "08b362b3eece238fee0a0b87a91605a4b714bfcf",
+   "etiket_commit_f0": "daf8d7942e28ae2366cdf30e8a4128aad39d4929",
+   "etiket_sayisi": {
+    "T1": 40,
+    "T2": 37
+   },
+   "oyun_disi_kesit": 4,
+   "etiket_sha256_lf": {
+    "gercek_olaylar_engjpn_test.csv": "e026c7db2104810c0a359b1cb24e2546a4681e663371970864540b9eec024740",
+    "oyun_disi_engjpn_test.csv": "cd78c6531bff91b002bc19f0b73d50b5fc6fffa6ecd57cc66d7b97aa0615903d"
+   },
+   "surum": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.175"
+   },
+   "durum": "bitti",
+   "cikis_kodu": 0,
+   "dogrulama_hatalari": [],
+   "uyarilar": [],
+   "bitis": "2026-12-12T19:40:00",
+   "olaylar_sha256_lf": "3ee4fbb7ab523f06fc274b0725cee5be7363073aec0e095aa875368707a34c20"
+  }
+ }
+}
