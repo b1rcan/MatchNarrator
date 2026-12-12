@@ -1,0 +1,41 @@
+{
+ "kisa_kayip_red_adaylarinin_1sn_icindeki_etiket": {
+  "TOP KAYBI": 2,
+  "PAS": 10,
+  "yok": 12
+ },
+ "etiket_TK": 16,
+ "fp_TK": 14,
+ "fn_kategori": {
+  "yanlis topa kilit": 5,
+  "zaman kaymasi (1-3 sn)": 3,
+  "tip karisikligi": 2,
+  "kisa sahiplik / olay filtresi": 2,
+  "sahiplik mesafesi disinda": 2,
+  "takim hatasi": 1,
+  "belirsiz sahip": 1
+ },
+ "fp_kategori": {
+  "tip karisikligi": 6,
+  "belirsiz sahip": 3,
+  "top yok": 2,
+  "zaman kaymasi (1-3 sn)": 1,
+  "takim hatasi": 1,
+  "diger": 1
+ },
+ "karsi_takim_yakin_esik": 1.0,
+ "tk_fp_karsi_yakin": 12,
+ "tp_olay_sayisi": 20,
+ "tp_karsi_yakin": 3,
+ "tk_aday_kararlari": {
+  "T1": {
+   "kabul:": 8,
+   "red:imkansiz_hiz": 1,
+   "red:kisa_kayip": 15
+  },
+  "T2": {
+   "kabul:": 6,
+   "red:kisa_kayip": 9
+  }
+ }
+}

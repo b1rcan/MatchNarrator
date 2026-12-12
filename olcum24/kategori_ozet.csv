@@ -1,0 +1,17 @@
+tur,kategori,T1,T2,BIRLESIK
+FN,belirsiz sahip,1,0,1
+FN,diger,0,1,1
+FN,kisa sahiplik / olay filtresi,9,6,15
+FN,sahiplik mesafesi disinda,2,6,8
+FN,takim hatasi,2,0,2
+FN,tip karisikligi,6,2,8
+FN,top yok,1,0,1
+FN,yanlis topa kilit,5,10,15
+FN,zaman kaymasi (1-3 sn),4,2,6
+FP,belirsiz sahip,1,3,4
+FP,diger,0,1,1
+FP,kisa sahiplik / olay filtresi,1,0,1
+FP,takim hatasi,1,0,1
+FP,tip karisikligi,6,2,8
+FP,top yok,1,2,3
+FP,zaman kaymasi (1-3 sn),3,2,5
