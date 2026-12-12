@@ -21,10 +21,10 @@ Kural 2, nihai testten önce etiketlerin dondurulmasını ister. Kilitli aralık
 - Zaman `m:ss.ss` mutlak video saatidir (dakika > 59 olabilir, ör. `60:01.04`); `sec` mutlak saniyedir (`3601.04`).
 
 ## İş akışı
-0. **Ön koşul:** analiz hattı (`analiz.py`, `events_v2.py`, `TOP_MODEL_SECIM_KURALI.md`, `ANALIZ_HATTI.md`) commit'li ve değiştirilmemiş olmalı. Araç bunu `git status` ile denetler, değilse açılmaz. Böylece test kareleri görüldükten sonra yöntem değiştirilemez.
+0. **Ön koşul:** analiz hattı (`analiz.py`, `events_v2.py`, `TOP_MODEL_SECIM_KURALI.md`, `ANALIZ_HATTI.md`) ve ön kayıt (`TEST_KILIDI_PUANLAMA.md`, `nihai_test.py`, `puanla_test.py`, `test_kilidi.py`, `degerlendir.py`) commit'li ve değiştirilmemiş olmalı. Araç bunu `git status` ile denetler, değilse açılmaz. Böylece test kareleri görüldükten sonra yöntem değiştirilemez.
 1. `python olay_etiket_test.py --insan-etiketi` (T1 sonra T2; `--aralik T1|T2` ile tek aralık). Tuşlar dosya başındaki docstring'de.
 2. `python olay_etiket_test.py --ozet` ile aralık başına sayıları ve oyun dışı kesitlerini (açık kesit kalmadığını) kontrol et.
 3. İki CSV'yi dondur: SHA-256 kaydı ve commit (komut `TEST_KILIDI_PUANLAMA.md`'de).
 4. Ancak bundan sonra sistem bu aralıklarda nihai testte tek sefer çalıştırılır. Etiketleme bitip CSV commit'lenmeden sistem bu aralıklarda çalıştırılmaz.
 
-**Açık (testten önce ayrıca ön kayıt gerekir):** `analiz.py` kilitli aralıkta her zaman durur ve depoda kilidi açan bir yol yok. Etiketleri puanlayan bir betik de yok. Nihai testten önce kilit açma koşulu (örneğin yalnız etiket CSV'si commit'li ve çalışma ağacı temizken) ve puanlama kuralı (tolerans, tip eşleşmesi, aralık başına rapor) yeni bir belgeyle yazılıp commit'lenmeli.
+**Kapandı (2026-12-12): `TEST_KILIDI_PUANLAMA.md`.** Eski not: `analiz.py` kilitli aralıkta her zaman durur ve depoda kilidi açan bir yol yok. Etiketleri puanlayan bir betik de yok. Nihai testten önce kilit açma koşulu (örneğin yalnız etiket CSV'si commit'li ve çalışma ağacı temizken) ve puanlama kuralı (tolerans, tip eşleşmesi, aralık başına rapor) yeni bir belgeyle yazılıp commit'lenmeli.

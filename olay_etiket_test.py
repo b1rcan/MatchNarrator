@@ -79,12 +79,32 @@ def video_dogrula():
         raise SystemExit(f"HATA: video boyutu kilit kaydindaki boyutla ayni degil: {VIDEO}")
 
 
-ON_KAYIT_KOD = ("analiz.py", "events_v2.py", "TOP_MODEL_SECIM_KURALI.md", "ANALIZ_HATTI.md")
+ON_KAYIT_KOD = ("analiz.py", "events_v2.py", "TOP_MODEL_SECIM_KURALI.md", "ANALIZ_HATTI.md",
+                "TEST_KILIDI_PUANLAMA.md", "nihai_test.py", "puanla_test.py", "test_kilidi.py", "degerlendir.py")
 
 
 def on_kayit_dogrula():
-    """TEST_KILIDI_ETIKET.md: etiketlemeden ONCE analiz hatti commit'li ve degistirilmemis olmali."""
+    """TEST_KILIDI_ETIKET.md / TEST_KILIDI_PUANLAMA.md: etiketlemeden ONCE analiz hatti ve on kayit (kilit acma
+    kosulu + puanlama kurali) commit'li ve degistirilmemis olmali; on kayit commit'inden (P = TEST_KILIDI_PUANLAMA.md'yi
+    ILK ekleyen commit) bu yana kod/veri/on kayit belgesi degismemis olmali (nihai_test.py K1 ile ayni kural).
+    Etiketler dondurulduysa (TEST_ETIKET_HASH.txt varsa) arac acilmaz."""
+    import fnmatch
     import subprocess
+    if os.path.exists(os.path.join(HERE, "TEST_ETIKET_HASH.txt")):
+        raise SystemExit("HATA: TEST_ETIKET_HASH.txt var: etiketler dondurulmus, etiketleme araci acilmaz "
+                         "(TEST_KILIDI_PUANLAMA.md). Yalniz --ozet kullanilabilir.")
+    p = subprocess.run(["git", "-C", HERE, "log", "--diff-filter=A", "--format=%H", "--", "TEST_KILIDI_PUANLAMA.md"],
+                       capture_output=True, text=True).stdout.split()
+    if not p:
+        raise SystemExit("HATA: TEST_KILIDI_PUANLAMA.md commit'li degil (on kayit yok)")
+    degisen = subprocess.run(["git", "-c", "core.quotepath=false", "-C", HERE, "diff", "--name-only", p[-1], "HEAD"],
+                             capture_output=True, text=True).stdout.split()
+    kalip = ("*.py", "*.json", "*.yaml", "*.yml", "TEST_KILIDI*.md", "TOP_MODEL_SECIM_KURALI*.md", "ANALIZ_HATTI.md",
+             "TAKIM_YONTEM_KILIDI.md")
+    yasak = [x for x in degisen if not x.startswith("kilitli_test/")
+             and any(fnmatch.fnmatchcase(x.rsplit("/", 1)[-1], k) for k in kalip)]
+    if yasak:
+        raise SystemExit(f"HATA: on kayittan ({p[-1][:7]}) sonra degisen kod/veri/belge: {yasak}")
     for ad in ON_KAYIT_KOD:
         izli = subprocess.run(["git", "-C", HERE, "ls-files", "--error-unmatch", ad], capture_output=True).returncode == 0
         kirli = subprocess.run(["git", "-C", HERE, "status", "--porcelain", "--", ad],
@@ -181,6 +201,9 @@ def yukle_od(yol, tablo):
     out = sorted(out, key=lambda x: (x[0], x[2]))
     for ad in tablo:
         ic = [x for x in out if x[2] == ad]
+        for x, y in zip(ic, ic[1:]):
+            if x[1] is None or y[0] <= x[1]:
+                raise SystemExit(f"HATA: {ad} araliginda cakisan oyun disi kesitleri: {fmt(x[0])} / {fmt(y[0])} ({yol})")
         aciklar = [x for x in ic if x[1] is None]
         if len(aciklar) > 1 or (aciklar and ic[-1][1] is not None):
             raise SystemExit(f"HATA: {ad} araliginda birden fazla ya da sonda olmayan acik oyun disi kesiti ({yol})")
@@ -202,10 +225,12 @@ def od_bas(kesit, t, aralik):
 
 
 def od_bit(kesit, t, aralik):
-    """Acik kesiti t'de kapat. t <= baslangic ise None (reddedildi; once ileri sar)."""
+    """Acik kesiti t'de kapat. t <= baslangic ise ya da [bas, t] kayitli bir kesitle cakisiyorsa None (reddedildi)."""
     acik = od_acik(kesit, aralik)
     t = round(t, 2)
     if acik is None or t <= acik[0]:
+        return None
+    if any(x[2] == aralik and x[1] is not None and x[0] <= t and acik[0] <= x[1] for x in kesit):
         return None
     kesit[kesit.index(acik)] = (acik[0], t, aralik)
     return (acik[0], t, aralik)
@@ -307,7 +332,7 @@ def gui(tablo, adlar, labels, yol, kesit, yol_od):
         f0 = int(baslangic_sn(ad, tablo, labels, ilerleme) * fps)
         f0 = min(max(bas, f0), bit - 2)
         cap.set(cv2.CAP_PROP_POS_FRAMES, f0)
-        state.update(ad=ad, bas=bas, bit=bit, f=f0, frame=None)
+        state.update(ad=ad, bas=bas, bit=bit, f=f0 - 1, frame=None)      # f = son gosterilen kare; ilk okuma f0
 
     aralik_ac(idx)
     speed_i, playing, flash, flash_left = 1, True, "", 0
@@ -318,7 +343,7 @@ def gui(tablo, adlar, labels, yol, kesit, yol_od):
         ad, bas, bit = state["ad"], state["bas"], state["bit"]
         f, frame = state["f"], state["frame"]
         if playing or frame is None:
-            if f < bit - 1 and bas <= f:         # okunacak kare her zaman aralik icinde
+            if f + 1 < bit and bas <= f + 1:     # okunacak kare (f + 1) her zaman aralik icinde
                 ok, fr = cap.read()
                 if ok:
                     frame, f = fr, f + 1
@@ -373,7 +398,7 @@ def gui(tablo, adlar, labels, yol, kesit, yol_od):
         elif key == ord("o"):
             if od_acik(kesit, ad):
                 k_ = od_bit(kesit, t, ad)
-                msg = f"oyun disi BITTI {fmt(k_[0])} - {fmt(k_[1])}" if k_ else "RED: bitis baslangictan sonra olmali"
+                msg = f"oyun disi BITTI {fmt(k_[0])} - {fmt(k_[1])}" if k_ else "RED: bitis baslangictan sonra olmali, baska kesitle cakismamali"
             else:
                 k_ = od_bas(kesit, t, ad)
                 msg = f"oyun disi BASLADI {fmt(t)}" if k_ else "RED: bu an kayitli bir oyun disi kesitinin icinde"
