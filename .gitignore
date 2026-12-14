@@ -76,3 +76,22 @@ arayuz_calisma/
 
 # analiz.py --anlatim demo ciktisi (buyuk CSV/mp4 yerelde; ozetler git add -f ile izlenir)
 demo_engjpn_*/
+
+# yerel ara ciktilar: olcum onbellekleri, kilitli test ara dosyalari, arayuz kosu ciktilari
+# (izlenen durum.json, olaylar.csv, puanlama.* ve olcum sonuc dosyalari etkilenmez)
+olcum22_top/onbellek/
+olcum23_top/oyuncu/
+olcum23_top/aday_b2/
+olcum23_top/zor_negatif/*.pkl
+olcum23_top/zor_negatif/*.pkl.ara
+olcum23_top/egitim_log.txt
+olcum23_top/oyuncu_log.txt
+kilitli_test/*/log.txt
+kilitli_test/v3_T*/analiz_bilgi.json
+kilitli_test/v3_T*/events_v2_log.txt
+kilitli_test/v3_T*/izler_m3.csv
+kilitli_test/v3_T*/top_izi.csv
+kilitli_test/puanlama_girdi/
+/*_ui_olayonce_*.json
+/*_ui_olayonce_*.vtt
+sentetik/
